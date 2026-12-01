@@ -1,1192 +1,1514 @@
-# Estonian translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:18+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Estonian\n"
-"Language: et\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 päeva"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 päeva"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 päeva"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 päeva"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Valuuta konverter"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Kuva valuuta konverteri vidin reaalajas vahetuskursiga."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "valuuta"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "konverter"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "vahetus"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "kurss"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "raha"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Valuutad"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Lukusta Valuuta Valik"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Kaitse kasutajad valuutade muutmise eest"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Eelseadistus"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Kohandatud valuutad (koma eraldatud)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "nt, EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "nt, USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Vaikimisi periood"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Tausta valimine määrab ka sobiva aktsentvärvi. Aktsenti saad siiski allpool muuta."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Tühjenda, et tekst muutuks automaatselt tumedaks või valgeks."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Keel"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Näita lippe"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Näita silte"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Näita \"Alates\" ja \"Kuni\" silte valuuta rippmenüüde kohal"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Näita vahetusnuppu"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Klõpsatav bränding"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Tehke \"Powered by Currency.Wiki\" klõpsatavaks"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Näita valuutasümbolit"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Kuva valuutasümbol ISO koodi asemel"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Lisage oma WordPressi saidile ilus, kohandatav valuutavahetuse vidin. Reaalajas vahetuskursid, 16 vidina stiili, 170+ valuutat. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Valuuta konverteri vidin"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Seaded"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Lisage oma WordPressi saidile ilus, kohandatav valuuta konverteri vidin. Reaalajas vahetuskurss, 11 vidina stiili, 170+ valuutat. Toetab Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Valuuta komplekt"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
-msgstr "Valuuta konverter"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Abi ja tugi"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Kuva valuuta konverteri vidin reaalajas vahetuskursiga."
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Saage abi Currency Kitiga"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "valuuta"
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Dokumentatsioon"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "konverter"
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Tutvuge, kuidas kasutada Currency Kiti, et lisada oma WordPressi saidile kauneid valuutavahetuse vidinaid."
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "vahetus"
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Kasutage <strong>[currencywiki_converter]</strong> lühikoodi, et lisada vidinaid postitustele ja lehtedele"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "kurss"
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Kohandage vidina stiili, teemat ja värve juhtpaneelilt"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "raha"
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Kasutage Currency Kiti plokki Gutenberg'i redigeerijas visuaalseks redigeerimiseks"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Kopeerige manustuskood, et kasutada seda välistel veebisaitidel"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Korduma kippuvad küsimused"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Kuidas lisada valuutavahetust oma lehele?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Kasutage lühikoodi [currencywiki_converter] või lisage Currency Kiti plokk Gutenberg'i redigeerijas."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Kas ma saan vidina värve kohandada?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Jah! Minge Currency Kit → Juhtpaneel ja valige oma eelistatud aktsentvärv värvipaletist."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Kui tihti vahetuskursse uuendatakse?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Vahetuskursse uuendatakse reaalajas Currency.Wiki API-st."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Kas vajate rohkem abi?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Võtke ühendust meie tugimeeskonnaga või külastage meie dokumentatsiooni lisainformatsiooni saamiseks."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Saage tuge"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Seaded"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Kuva valuutavahetus oma külgribal. (Pärand V2 vidin - kaaluge Gutenberg'i ploki kasutamist selle asemel)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Valuutavahetuse vidin (pärand)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Pärand vidin"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "See on pärand V2 vidin. Rohkemate funktsioonide ja parema kohandamise jaoks kasutage uut valuutavahetuse plokki Gutenberg'i redigeerijas."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Pealkiri:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Alustav valuuta:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "Sihtvaluuta:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Täiendavad seaded"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
+msgstr "Valuutavahetaja"
+
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Sulge valuutavahetaja"
+
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Ava valuutavahetaja"
+
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Kopeeritud"
+
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Kopeeri"
+
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Sul ei ole selleks õigusi."
+
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Sinu valuutavahetaja ei ole veel sinu saidil."
+
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Lisa see ühe klikiga: hõljuv nupp igal lehel, blogipostituste all või külgribal."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Vali, kus see kuvatakse"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Lisan selle ise"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Sul ei ole selleks luba."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Aitäh, et kasutad Currency Converter Widgetit."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Kui see on olnud sinu saidil kasulik, aitab lühike arvustus WordPress.org-is ka teistel seda leida. See võtab umbes minuti."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Jäta arvustus"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Võib-olla hiljem"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Olen juba teinud"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Küsi tugifoorumis"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Midagi ei tööta?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Sinu valuutavahetaja on aktiivne."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "See lisati sinu valitud vidinaalale; liiguta või eemalda see Välimus → Vidinad alt."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Sinu seaded on salvestatud."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Lisa Currency Converter plokk ükskõik millisele lehele või kleebi allolev lühikood."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Vaata oma saiti"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Lülita sisse hõljuv nupp või kuva see postituste all jaotises „Kus see kuvatakse” või lisa plokk ükskõik millisele lehele."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Peida"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Puudub vajalik funktsioon"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "See ei sobi minu saidi kujundusega"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Ma ei saanud aru, kuidas seda oma saidile lisada"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "See ei töötanud või näitas viga"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Soovisin teisendada poe hindu, mitte näidata konverterit"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Deaktiveerin selle ainult ajutiselt"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Midagi muud"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Enne lahkumist – mis pani sind selle deaktiveerima?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Üks klikk aitab meil parandada olulist. See on vabatahtlik."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Soovid midagi lisada? (vabatahtlik)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Millist funktsiooni või milline see peaks välja nägema?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Saatmisel jagatakse sinu vastust, kui kaua plugin oli paigaldatud, kas konverter oli saidil ning sinu plugina, WordPressi ja saidi keele versioone Currency.Wiki-ga. Saidi aadressi, e-posti ega isikuandmeid ei jagata."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Saada ja deaktiveeri"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Jäta vahele ja deaktiveeri"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Tühista"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Deaktiveerin…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Aitäh, et kasutasid Currency Converter Widgetit"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Kaunid valuuta konverteri vidinad WordPressile"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Seadistamise juhend"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Edasijõudnud ehitaja"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Vidina stiil"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Valuutad"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Uus"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Diagrammi seaded"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Välimus"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Kuvamisvalikud"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Numbriformaat"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Stiil"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Kompaktne"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Mini"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Ruut"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Pikk"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Reas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Mini diagramm"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Mini + diagramm"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Mitme konverter"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Mitme laienev"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Mitme fikseeritud"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Vahetuskurss"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Vahetuskurss + klassikaline"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Vahetuskursside - Kompaktne"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Kursid Kompaktne"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Kurside Vaataja"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Kuvada Graafikud"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Kuvada Graafikud - Kompaktne"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Kurside Vaataja Kompaktne"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Kitsas Küljepaneel + Klassikaline"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Suurus"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Väike"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Keskmine"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Suur"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Kohandatud"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Vaikimisi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Laius (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Kõrgus (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Kohandatud Mõõtmed"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Laius (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Kõrgus (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Valuuta seaded"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Alates Valuuta"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "Kuni Valuuta"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Vaikimisi Summa"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Lukusta Valuuta Valik"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Lukusta valuutad (kasutajad ei saa muuta)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Kaitse kasutajad valuutade muutmise eest"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Kuvada Valuutad"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Eelseadistus"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "Top 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "Top 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "Top 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Kõik Valuutad"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Kõik (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Kõik"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Max 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Kohandatud valuutad (koma eraldatud)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "Top 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "nt, EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "Top 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "nt, USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Kohandatud"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Valige kuni 10 valuutat."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Kõik"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Max 10 valuutat Multi-Converter jaoks"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Lisa valuuta rippmenüü"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Rippmenüü valuutad"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Valuutad, mis on saadaval \\"+ Lisa valuuta\\" rippmenüüs"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "3 parimat (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Populaarseimad valuutad"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Populaarseimad valuutad: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Otsi valuutasid..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d valuutat saadaval"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Valige kuni 10 valuutat."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Lisa valuuta rippmenüü"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Valuutad, mis on saadaval \"+ Lisa valuuta\" rippmenüüs"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "Top 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Kõik (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "10 parimat valuutat: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "20 parimat valuutat, sealhulgas BRL, KRW, SGD, HKD, NZD jne."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Kõik 170+ valuutat koos otsingufunktsiooniga"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Kohandatud valuutade valik"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Vaikimisi periood"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Rippmenüü valuutad"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Periood"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Populaarseimad valuutad: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 päeva"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Välimus"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 päeva"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 päeva"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 päeva"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Teema"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Hele"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Tume"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Automaatne"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Automaatne (süsteem)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Automaatne (brauser)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Aktsentvärv"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Keel"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Kohandatud värv"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Vidina keel"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Näita lippe"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Vali oma saidi värvid. Piirjooned, pehmem tekst ja nupu tekst arvutatakse nende põhjal, et kõik oleks loetav."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Taust"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Värvid sinu teemast"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "Sinu teemast:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Tausta valimine määrab ka sobiva aktsendi. Aktsenti saad siiski üleval muuta."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Tekst"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Automaatne"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Automaatne valib tumeda või valge teksti, olenevalt sellest, kumb on taustal paremini loetav."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Nurgad"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Ruut"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Pehme"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Ümar"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Eriti ümar"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Font"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Puhas sans-serif"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Serif"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Ümar"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Minu saidi font"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Kasutatakse teie lehtedel. See eelvaade näitab sans-serif fonti."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Vari"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Ääris"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Gradient"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Kuvamisvalikud"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Näita riigilippe"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Näita silte"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Näita silte (Alates/Kuni)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Näita \\"Alates\\" ja \\"Kuni\\" silte valuuta rippmenüüde kohal"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Näita vahetusnuppu"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Näita vahetusnuppu"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Näita brändingut"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Näita brändingut"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Klõpsatav bränding"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Tehke \\"Powered by Currency.Wiki\\" klõpsatavaks"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Näita \\"Powered by Currency.Wiki\\" linki"
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Tootja Currency.Wiki\" kuvatakse alati. Selle valiku keelamine eemaldab ainult klikitava lingi."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Näita valuutasümbolit"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Kuva valuutasümbol ISO koodi asemel"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Valuuta kuvamisvormaat"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO kood"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Sümbol"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Valige, kuidas valuutad vidinas kuvatakse. ISO koodid (USD, EUR) on universaalsed, samas kui sümbolid ($, €) võivad kasutajatele tuttavamad olla."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Näita \"Powered by Currency.Wiki\" linki"
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Tootja Currency.Wiki\" kuvatakse alati. Selle valiku keelamine eemaldab ainult klikitava lingi."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Numbriformaat"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Automaatne (brauser)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Kohandatud kümnendkohad"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (USA)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Diagrammi seaded"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "USA (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Periood"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (EL)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "EL (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (Prantsuse)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Prantsuse (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (India)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "India (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Valuuta konverteri vidina seaded"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Kaunid valuuta konverteri vidinad WordPressile"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Edasijõudnud ehitaja"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Dokumentatsioon"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Valuuta seaded"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Kiire alguse eelseaded"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Lihtne"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Minimaalne"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Külgriba"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Mitme valuuta"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Diagramm"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Lukusta valuuta valik"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Kuva valuuta lipud"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Kuva valuuta sildid"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Aktiveeri brändingu link"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Salvesta seaded"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Reaalajas eelvaade"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Kus see kuvatakse"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Hõljuv nupp igal lehel"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Ümmargune nupp nurgas, mis avab konverteri. Kasutab ülaltoodud seadeid."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "All paremal"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "All vasakul"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Kaugus allservast"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Kaugus küljest"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Tõsta ülespoole, kui see katab vestlusnupu või küpsiste ribaga."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Nupu eelvaade teie lehtedel. Proovimiseks klõpsake seda."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Iga blogipostituse all"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Postitused, mis juba sisaldavad konverterit, jäetakse vahele."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Ainult postitused"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Postitused ja lehed"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Lisa vidina alale"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Lisatakse üks kord. Hiljem saate selle liigutada või eemaldada menüüs Välimus → Vidinad."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Valige vidina ala"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Salvesta paigutus"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Ühe lehe jaoks kasutage allolevat lühikoodi või plokki."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Lühikood"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Kopeeri"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Kopeeritud!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Kopeeri see lühikood ja kleebi see igasse postitusse, lehte või vidina ala:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Teema ühilduvus:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Mõned WordPressi teemad võivad konflikti minna vidina skriptiga. Kui koged kuvamisprobleeme, proovi kasutada iframe režiimi:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Iframe piirangud:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Rippmenüüd on sisaldatud vidina alasse"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Pikad valuuta nimekirjad võivad vajada kerimist vidina sees"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Parim lukustatud valuuta kuvamiseks või vaatamisstiilis vidinate jaoks"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Parim lukustatud valuutade või vaatamisstiilis vidinate jaoks"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Lühikoodi näited"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Põhi:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Lühike alias:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Kohandatud valuutad:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Tumedat teemat:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Mini stiil:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "Koos diagrammiga:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Embed kood (välistes saitides)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Kasutamiseks mitte-WordPressi veebisaitidel (HTML, Shopify, Wix jne) kasutage allolevat koodi:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Skript (soovitatav)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (tagavaraks)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Skripti embed (soovitatav)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Täisfunktsionaalne vidin, millel on rippmenüüd, mis kuvatakse ümbritseva sisu ees. Parim interaktiivseks valuuta valimiseks."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe embed (tagavaravõimalus)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Kasutage seda, kui skripti embed põhjustab teie veebisaidiga konflikte. Töötab isoleeritud liivakastis."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Piirangud:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Pikad valuutade loendid nõuavad vidina sees kerimist"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Parim lukustatud valuutade või vaatamisstiilis vidinate jaoks"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Gutenbergi plokk"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Saate vidina lisada ka Gutenbergi plokiredaktori abil:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Avage plokiredaktor igas postituses või lehelt"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Klõpsake nuppu +, et lisada uus plokk"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "Otsige \\"Valuuta konverter\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "Otsige \"Valuuta konverter\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Konfigureerige vidin ploki seadepaneeli kõrval"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Vajate abi?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Külastage meie dokumentatsiooni või võtke ühendust toega abi saamiseks."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Vaata dokumentatsiooni"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Kas naudite valuuta konverteri vidinat?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Teie tagasiside aitab meil paraneda! See võtab vaid hetke."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Hinnake nüüd"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Võib-olla hiljem"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Lükka tagasi"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Abi ja tugi"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Saage abi Currency Kitiga"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Tutvuge, kuidas kasutada Currency Kiti, et lisada oma WordPressi saidile kauneid valuutavahetuse vidinaid."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Kasutage <strong>[currencywiki_converter]</strong> lühikoodi, et lisada vidinaid postitustele ja lehtedele"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Kohandage vidina stiili, teemat ja värve juhtpaneelilt"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Kasutage Currency Kiti plokki Gutenberg'i redigeerijas visuaalseks redigeerimiseks"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Kopeerige manustuskood, et kasutada seda välistel veebisaitidel"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Korduma kippuvad küsimused"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Kuidas lisada valuutavahetust oma lehele?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Kasutage lühikoodi [currencywiki_converter] või lisage Currency Kiti plokk Gutenberg'i redigeerijas."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Kas ma saan vidina värve kohandada?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Jah! Minge Currency Kit → Juhtpaneel ja valige oma eelistatud aktsentvärv värvipaletist."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Kui tihti vahetuskursse uuendatakse?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Vahetuskursse uuendatakse reaalajas Currency.Wiki API-st."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Kas vajate rohkem abi?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Võtke ühendust meie tugimeeskonnaga või külastage meie dokumentatsiooni lisainformatsiooni saamiseks."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Saage tuge"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Kuva valuutavahetus oma külgribal. (Pärand V2 vidin - kaaluge Gutenberg'i ploki kasutamist selle asemel)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Valuutavahetuse vidin (pärand)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Pärand vidin"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "See on pärand V2 vidin. Rohkemate funktsioonide ja parema kohandamise jaoks kasutage uut valuutavahetuse plokki Gutenberg'i redigeerijas."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Pealkiri:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Alustav valuuta:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "Sihtvaluuta:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Täiendavad seaded"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Summa"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Kust"
-
-#: Widget Frontend
-msgid "To"
-msgstr "Kuhu"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Tulemus"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Vaheta valuutasid"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Toetab Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Lisa valuuta"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count :max valuutat"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Viimati uuendatud:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7P"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14P"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30P"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90P"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "POPULAARNE"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Otsi valuutat..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Eemalda"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Inglise"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Hispaania"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Prantsuse"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Saksa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Itaalia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Portugali"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Portugali (Brasiilia)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Venemaa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Jaapani"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Hiina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Hiina (Lihtsustatud)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Hiina (Traditsiooniline)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Araabia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Hindi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Bengali"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Korea"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Hollandi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Poola"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Türgi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "Vietnami"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "Tai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "Indoneesia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "Malai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "Ukraina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "Tšehhi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "Kreeka"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "Hebrrea"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "Ungari"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "Rumeenia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "Rootsi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "Taani"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "Soome"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "Norra"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "Slovaki"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "Bulgaaria"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "Horvaatia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "Serbia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "Sloveenia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "Filipiinid"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "Aafrikaans"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "Amhari"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "Bosnia"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "Birma"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "Eesti"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "Gruusia"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "Islandi"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "Iiri"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "Kasahhi"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "Khmeeri"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "Läti"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "Leedu"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "Maltakeelne"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "Mongoli"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "Nepali"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "Persia"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "Singhali"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "Swaheli"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "Tamili"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "Telugu"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "Urdu"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "Usbeki"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "Armeenia"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Reaalajas eelvaade"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Kõik vidina stiilid — reaalajas eelvaade"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Iga stiil reaalajas kursiga, mis uuendub otse teie brauseris. Iga eelvaade kasutab erinevat aktsentvärvi, et näeksite, kuidas ükskõik milline värv sobib — vali oma Välimus alt üleval."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Seda tekstivärvi võib sellel taustal olla raske lugeda."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Aktsentvärv on taustaga sarnane, seega kasutatakse tulemustes tekstivärvi."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "Sinine"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "Roheline"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "Lilla"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "Punane"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "Roheline"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "Kollane"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "Punane"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "Roosa"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "Kivi"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "Roosa"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Seadistage oma valuutavahetaja"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Seadistage oma konverter kolme sammuga"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Seadistuse edenemine"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Stiil"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Välimus"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Vali stiil"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Seda saab igal ajal muuta. Reaalajas eelvaade näitab teie valikut päris kursiga."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Sobitage see oma saidiga"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Järgi külastaja seadme teemat"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Aktsentvärv"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "Esimesed värvid tulevad teie teemast."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Konverteeri alates"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Konverteeri kuni"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Külastajad saavad siiski valida ükskõik millise 170+ valuutast. Rohkem valikuid (keel, numbrivorming, graafiku periood) on seadete lehel."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Kus see peaks ilmuma?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Valige üks või mitu. Saate need hiljem seadete lehel välja lülitada."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Väike ümmargune nupp nurgas. Külastajad avavad selle kaudu konverteri."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Kuvatakse postituse teksti lõpus. Postitused, mis juba sisaldavad konverterit, jäetakse vahele."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "Vidina alas"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Lisatakse üks kord valitud alale, näiteks külgribale või jalusesse."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Vidina ala"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Ära lisa vidina alale"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "Kindlal lehel"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "Redaktoris lisa “Currency Converter” plokk või kleebi see lühikood:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Jäta seadistus vahele"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Tagasi"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Järgmine"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Lõpeta seadistus"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Reaalajas eelvaade"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Vidina eelvaade"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Kas naudite valuuta konverteri vidinat?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Teie tagasiside aitab meil paraneda! See võtab vaid hetke."
+
+#~ msgid "Rate Now"
+#~ msgstr "Hinnake nüüd"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Võib-olla hiljem"
+
+#~ msgid "Dismiss"
+#~ msgstr "Lükka tagasi"
+
+#~ msgid "Compact"
+#~ msgstr "Kompaktne"
+
+#~ msgid "Mini"
+#~ msgstr "Mini"
+
+#~ msgid "Tall"
+#~ msgstr "Pikk"
+
+#~ msgid "Inline"
+#~ msgstr "Reas"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Mini diagramm"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Mini + diagramm"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Mitme konverter"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Mitme laienev"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Mitme fikseeritud"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Vahetuskurss"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Vahetuskurss + klassikaline"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Vahetuskursside - Kompaktne"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Kursid Kompaktne"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Kurside Vaataja"
+
+#~ msgid "Display Charts"
+#~ msgstr "Kuvada Graafikud"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Kuvada Graafikud - Kompaktne"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Kurside Vaataja Kompaktne"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Kitsas Küljepaneel + Klassikaline"
+
+#~ msgid "Small"
+#~ msgstr "Väike"
+
+#~ msgid "Medium"
+#~ msgstr "Keskmine"
+
+#~ msgid "Large"
+#~ msgstr "Suur"
+
+#~ msgid "Default"
+#~ msgstr "Vaikimisi"
+
+#~ msgid "All Currencies"
+#~ msgstr "Kõik Valuutad"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Max 10 valuutat Multi-Converter jaoks"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "3 parimat (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Automaatne (süsteem)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Näita brändingut"
+
+#~ msgid "Show branding"
+#~ msgstr "Näita brändingut"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (USA)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "USA (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (EL)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "EL (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (Prantsuse)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Prantsuse (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (India)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "India (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Valuuta konverteri vidina seaded"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Kiire alguse eelseaded"
+
+#~ msgid "Simple"
+#~ msgstr "Lihtne"
+
+#~ msgid "Minimal"
+#~ msgstr "Minimaalne"
+
+#~ msgid "Sidebar"
+#~ msgstr "Külgriba"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Mitme valuuta"
+
+#~ msgid "Chart"
+#~ msgstr "Diagramm"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Lukusta valuuta valik"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Kuva valuuta lipud"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Kuva valuuta sildid"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Aktiveeri brändingu link"
+
+#~ msgid "Amount"
+#~ msgstr "Summa"
+
+#~ msgid "From"
+#~ msgstr "Kust"
+
+#~ msgid "To"
+#~ msgstr "Kuhu"
+
+#~ msgid "Result"
+#~ msgstr "Tulemus"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Vaheta valuutasid"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Toetab Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Lisa valuuta"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count :max valuutat"
+
+#~ msgid "Last updated:"
+#~ msgstr "Viimati uuendatud:"
+
+#~ msgid "7D"
+#~ msgstr "7P"
+
+#~ msgid "14D"
+#~ msgstr "14P"
+
+#~ msgid "30D"
+#~ msgstr "30P"
+
+#~ msgid "90D"
+#~ msgstr "90P"
+
+#~ msgid "POPULAR"
+#~ msgstr "POPULAARNE"
+
+#~ msgid "Search currency..."
+#~ msgstr "Otsi valuutat..."
+
+#~ msgid "Remove"
+#~ msgstr "Eemalda"
+
+#~ msgid "English"
+#~ msgstr "Inglise"
+
+#~ msgid "Spanish"
+#~ msgstr "Hispaania"
+
+#~ msgid "French"
+#~ msgstr "Prantsuse"
+
+#~ msgid "German"
+#~ msgstr "Saksa"
+
+#~ msgid "Italian"
+#~ msgstr "Itaalia"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portugali"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Portugali (Brasiilia)"
+
+#~ msgid "Russian"
+#~ msgstr "Venemaa"
+
+#~ msgid "Japanese"
+#~ msgstr "Jaapani"
+
+#~ msgid "Chinese"
+#~ msgstr "Hiina"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Hiina (Lihtsustatud)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Hiina (Traditsiooniline)"
+
+#~ msgid "Arabic"
+#~ msgstr "Araabia"
+
+#~ msgid "Hindi"
+#~ msgstr "Hindi"
+
+#~ msgid "Bengali"
+#~ msgstr "Bengali"
+
+#~ msgid "Korean"
+#~ msgstr "Korea"
+
+#~ msgid "Dutch"
+#~ msgstr "Hollandi"
+
+#~ msgid "Polish"
+#~ msgstr "Poola"
+
+#~ msgid "Turkish"
+#~ msgstr "Türgi"
+
+#~ msgid "Vietnamese"
+#~ msgstr "Vietnami"
+
+#~ msgid "Thai"
+#~ msgstr "Tai"
+
+#~ msgid "Indonesian"
+#~ msgstr "Indoneesia"
+
+#~ msgid "Malay"
+#~ msgstr "Malai"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Ukraina"
+
+#~ msgid "Czech"
+#~ msgstr "Tšehhi"
+
+#~ msgid "Greek"
+#~ msgstr "Kreeka"
+
+#~ msgid "Hebrew"
+#~ msgstr "Hebrrea"
+
+#~ msgid "Hungarian"
+#~ msgstr "Ungari"
+
+#~ msgid "Romanian"
+#~ msgstr "Rumeenia"
+
+#~ msgid "Swedish"
+#~ msgstr "Rootsi"
+
+#~ msgid "Danish"
+#~ msgstr "Taani"
+
+#~ msgid "Norwegian"
+#~ msgstr "Norra"
+
+#~ msgid "Slovak"
+#~ msgstr "Slovaki"
+
+#~ msgid "Bulgarian"
+#~ msgstr "Bulgaaria"
+
+#~ msgid "Croatian"
+#~ msgstr "Horvaatia"
+
+#~ msgid "Serbian"
+#~ msgstr "Serbia"
+
+#~ msgid "Slovenian"
+#~ msgstr "Sloveenia"
+
+#~ msgid "Filipino"
+#~ msgstr "Filipiinid"
+
+#~ msgid "Afrikaans"
+#~ msgstr "Aafrikaans"
+
+#~ msgid "Amharic"
+#~ msgstr "Amhari"
+
+#~ msgid "Bosnian"
+#~ msgstr "Bosnia"
+
+#~ msgid "Burmese"
+#~ msgstr "Birma"
+
+#~ msgid "Estonian"
+#~ msgstr "Eesti"
+
+#~ msgid "Georgian"
+#~ msgstr "Gruusia"
+
+#~ msgid "Icelandic"
+#~ msgstr "Islandi"
+
+#~ msgid "Irish"
+#~ msgstr "Iiri"
+
+#~ msgid "Kazakh"
+#~ msgstr "Kasahhi"
+
+#~ msgid "Khmer"
+#~ msgstr "Khmeeri"
+
+#~ msgid "Latvian"
+#~ msgstr "Läti"
+
+#~ msgid "Lithuanian"
+#~ msgstr "Leedu"
+
+#~ msgid "Maltese"
+#~ msgstr "Maltakeelne"
+
+#~ msgid "Mongolian"
+#~ msgstr "Mongoli"
+
+#~ msgid "Nepali"
+#~ msgstr "Nepali"
+
+#~ msgid "Persian"
+#~ msgstr "Persia"
+
+#~ msgid "Sinhala"
+#~ msgstr "Singhali"
+
+#~ msgid "Swahili"
+#~ msgstr "Swaheli"
+
+#~ msgid "Tamil"
+#~ msgstr "Tamili"
+
+#~ msgid "Telugu"
+#~ msgstr "Telugu"
+
+#~ msgid "Urdu"
+#~ msgstr "Urdu"
+
+#~ msgid "Uzbek"
+#~ msgstr "Usbeki"
+
+#~ msgid "Armenian"
+#~ msgstr "Armeenia"

@@ -1,1192 +1,1514 @@
-# Belarusian translation for Currency Converter Widget
-# Copyright (C) 2025 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2025-12-22 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-23 00:50+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Belarusian\n"
-"Language: be\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 дзён"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 дзён"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 дзён"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 дзён"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Канвертар валют"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Адлюструйце віджэт канвертара валют з жывымі курсамі абмену."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "валюта"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "канвертар"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "абмен"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "курсы"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "грошы"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Валюты"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Заблакаваць выбар валюты"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Папярэдзіць карыстальнікаў ад змянення валют"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Папярэдні набор"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Карыстальніцкія валюты (раздзелены коскамі)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "напрыклад, EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "напрыклад, USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Паводле змаўчання"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Выбар фону таксама аўтаматычна падбірае адпаведны акцэнтны колер. Вы ўсё роўна можаце змяніць акцэнт ніжэй."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Скіньце, каб аўтаматычна выбіраць цёмны або белы тэкст."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Мова"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Паказаць сцягі"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Паказаць ярлыкі"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Паказаць ярлыкі \"З\" і \"Да\" над выпадаючымі спісамі валют"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Паказаць кнопку абмену"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Клікальны брэндынг"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Зрабіць \"Падтрымліваецца Currency.Wiki\" клікальным"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Паказаць сімвал валюты"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Адлюстраваць сімвал валюты замест ISO-кода"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Дадайце прыгожы, наладжвальны віджэт канвертара валют на ваш сайт WordPress. Курс абмену ў рэальным часе, 16 стыляў віджэта, 170+ валют. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Віджэт канвертара валют"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Налады"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Дадайце прыгожы, наладжвальны віджэт канвертара валют на ваш сайт WordPress. Курс абмену ў рэальным часе, 11 стыляў віджэта, 170+ валют. Падтрымліваецца Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Кіт валют"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Дапамога і падтрымка"
+
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Атрымаць дапамогу з Currency Kit"
+
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Дакументацыя"
+
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Даведайцеся, як выкарыстоўваць Currency Kit для дадавання прыгожых віджэтаў канвертара валют на ваш сайт WordPress."
+
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Выкарыстоўвайце <strong>[currencywiki_converter]</strong> кароткі код для дадавання віджэтаў у пасты і старонкі"
+
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Наладзьце стыль, тэму і колеры віджэта з Панэлі кіравання"
+
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Выкарыстоўвайце блок Currency Kit у рэдактары Gutenberg для візуальнага рэдагавання"
+
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Скапіруйце код устаўкі для выкарыстання на знешніх сайтах"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Частыя пытанні"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Як дадаць канвертар валют на сваю старонку?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Выкарыстоўвайце кароткі код [currencywiki_converter] або дадайце блок Currency Kit у рэдактары Gutenberg."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Ці магу я наладзіць колеры віджэта?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Так! Перайдзіце ў Currency Kit → Панэль кіравання і выберыце свой любімы акцэнтны колер з палітры колераў."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Як часта абнаўляюцца курсы валют?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Курсы валют абнаўляюцца ў рэальным часе з API Currency.Wiki."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Патрэбна больш дапамогі?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Звяжыцеся з нашай камандай падтрымкі або наведайце нашу дакументацыю для атрымання дадатковай інфармацыі."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Атрымаць падтрымку"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Налады"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Адлюстраваць канвертар валют у вашым сайдбары. (Састарэлы віджэт V2 - разглядайце магчымасць выкарыстання блока Gutenberg замест гэтага)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Віджэт канвертара валют (састарэлы)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Састарэлы віджэт"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "Гэта састарэлы віджэт V2. Для большай колькасці функцый і лепшай наладкі выкарыстоўвайце новы блок канвертара валют у рэдактары Gutenberg."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Загаловак:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "З валюты:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "У валюту:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Расширенные налады"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
 msgstr "Канвертар валют"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Адлюструйце віджэт канвертара валют з жывымі курсамі абмену."
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Закрыць канвертар валют"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "валюта"
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Адкрыць канвертар валют"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "канвертар"
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Скапіявана"
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "абмен"
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Скапіяваць"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "курсы"
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "У вас няма дазволу на гэта."
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "грошы"
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Ваш канвертар валют яшчэ не дададзены на сайт."
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Дадайце яго ў адзін клік: як плаваючую кнопку на кожнай старонцы, пад вашымі пастамі ў блогу або ў сайдбары."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Абярыце, дзе ён будзе адлюстроўвацца"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Я дадам самастойна"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Вам не дазволена гэта рабіць."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Дзякуй, што карыстаецеся Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Калі віджэт быў карысны на вашым сайце, кароткі водгук на WordPress.org дапаможа іншым уладальнікам сайтаў яго знайсці. Гэта зойме каля хвіліны."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Пакінуць водгук"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Магчыма, пазней"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Я ўжо пакінуў"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Спытайце на форуме падтрымкі"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Нешта не працуе?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Ваш канвертар валют ужо працуе."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "Яго дададзена ў абраную вобласць віджэтаў; перамясціце або выдаліце яго ў Знешні выгляд → Віджэты."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Вашы налады захаваны."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Дадайце блок Currency Converter на любую старонку або ўстаўце кароткі код ніжэй."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Прагледзець ваш сайт"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Уключыце плаваючую кнопку або паказвайце яе пад пастамі ў раздзеле «Дзе адлюстроўваць» ніжэй, або дадайце блок на любую старонку."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Схаваць"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Не хапае патрэбнай функцыі"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Не адпавядае дызайну майго сайта"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Не змог разабрацца, як дадаць на сайт"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Не працавала або з’явілася памылка"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Я хацеў канвертаваць цэны ў краме, а не паказваць канвертар"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Я толькі часова дэактывуюю"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Іншае"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Перад тым як сысці, што стала прычынай дэактывацыі?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Адзін клік дапаможа нам выправіць галоўнае. Гэта неабавязкова."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Жадаеце нешта дадаць? (неабавязкова)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Якая функцыя патрэбна або як гэта павінна выглядаць?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Пры адпраўцы перадаецца ваш адказ, колькі часу быў усталяваны плагін, ці быў канвертар на сайце, а таксама версіі вашага плагіна, WordPress і мовы сайта ў Currency.Wiki. Адрас сайта, email і асабістыя дадзеныя не перадаюцца."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Адправіць і дэактываваць"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Прапусціць і дэактываваць"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Адмяніць"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Дэактывацыя…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Дзякуй, што карыстаецеся Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Прыгожыя віджэты канвертара валют для WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Інструкцыя па наладзе"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Пашыраны канструктар"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Стыль віджэта"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Валюты"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Новае"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Налады графіка"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Знешні выгляд"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Варыянты адлюстравання"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Фармат ліку"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Стыль"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Кампактны"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Міні"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Квадратны"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Вышыня"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Унутраны"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Міні-графік"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Міні + графік"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Мульты-канвертар"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Мульты-расширвальны"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Мульты-замкнёны"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Курсы абмену"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Курсы абмену + класічны"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Курсы абмену - Кампакт"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Курсы Кампакт"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Пагляд курсаў"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Паказаць графікі"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Паказаць графікі - Кампакт"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Пагляд курсаў Кампакт"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Вышыня бакавай панэлі + Класічны"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Памер"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Малы"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Сярэдні"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Вялікі"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Карыстальніцкі"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Па змаўчанні"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Шырыня (пікселі)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Вышыня (пікселі)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Карыстальніцкія памеры"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Шырыня (пікселі)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Вышыня (пікселі)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Налады валют"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "З валюты"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "У валюту"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Сума па змаўчанні"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Заблакаваць выбар валюты"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Заблакаваць валюты (карыстальнікі не могуць змяняць)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Папярэдзіць карыстальнікаў ад змянення валют"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Паказаць валюты"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Папярэдні набор"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "Топ 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "Топ 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "Топ 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Усе валюты"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Усе (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Усе"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Макс 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Карыстальніцкія валюты (раздзелены коскамі)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "Топ 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "напрыклад, EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "Топ 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "напрыклад, USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Карыстальніцкі"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Выберыце да 10 валют."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Усе"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Макс 10 валют для Мульты-Канвертара"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Дадаць выпадаючы спіс валют"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Выпадаючы спіс валют"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Валюты, даступныя ў \\"+ Дадаць валюту\\" выпадаючым спісе"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "Топ 3 (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Найбольш папулярныя валюты"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Найбольш папулярныя валюты: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Пошук валют..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d валют даступна"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Выберыце да 10 валют."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Дадаць выпадаючы спіс валют"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Валюты, даступныя ў \"+ Дадаць валюту\" выпадаючым спісе"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "Топ 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Усе (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "Топ 10 валют: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "Топ 20 валют, уключаючы BRL, KRW, SGD, HKD, NZD і г.д."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Усе 170+ валют з функцыяй пошуку"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Карыстальніцкі выбар валют"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Паводле змаўчання"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Выпадаючы спіс валют"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Перыяд"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Найбольш папулярныя валюты: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 дзён"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Знешні выгляд"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 дзён"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 дзён"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 дзён"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Тэма"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Светлая"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Цёмная"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Аўтаматычна"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Аўтаматычна (Сістэма)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Аўтаматычна (Браўзер)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Колер акцэнту"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Мова"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Асабісты колер"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Мова віджэта"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Паказаць сцягі"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Абярыце колеры вашага сайта. Межы, мяккі тэкст і тэкст кнопак падбіраюцца аўтаматычна, каб усё заставалася чытэльным."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Фон"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Колеры з вашай тэмы"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "З вашай тэмы:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Выбар фону таксама аўтаматычна падбірае адпаведны акцэнтны колер. Вы ўсё роўна можаце змяніць акцэнт вышэй."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Тэкст"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Аўтаматычна"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Аўтаматычны выбар цёмнага або белага тэксту, у залежнасці ад чытальнасці на вашым фоне."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Вуглы"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Квадратны"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Мяккія"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Закругленыя"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Дадаткова закругленыя"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Шрыфт"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Чысты без засечак"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "З засечкамі"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Закруглены"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Шрыфт майго сайта"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Выкарыстоўваецца на вашых старонках. Гэты прагляд паказвае шрыфт без засечак."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Цень"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Межа"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Градыент"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Варыянты адлюстравання"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Паказаць сцягі краін"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Паказаць ярлыкі"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Паказаць ярлыкі (З/Да)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Паказаць ярлыкі \\"З\\" і \\"Да\\" над выпадаючымі спісамі валют"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Паказаць кнопку абмену"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Паказаць кнопку абмену"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Паказаць брэндынг"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Паказаць брэндынг"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Клікальны брэндынг"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Зрабіць \\"Падтрымліваецца Currency.Wiki\\" клікальным"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Паказаць спасылку \\"Падтрымліваецца Currency.Wiki\\""
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Працуе на базе Currency.Wiki\" заўсёды будзе адлюстроўвацца. Адключэнне гэтай опцыі выдаляе толькі клікабельную спасылку."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Паказаць сімвал валюты"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Адлюстраваць сімвал валюты замест ISO-кода"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Фармат адлюстравання валюты"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO код"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Сімвал"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Выберыце, як валюты адлюстроўваюцца ў віджэце. ISO-коды (USD, EUR) універсальныя, у той час як сімвалы ($, €) могуць быць больш знаёмымі для карыстальнікаў."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Паказаць спасылку \"Падтрымліваецца Currency.Wiki\""
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Працуе на базе Currency.Wiki\" заўсёды будзе адлюстроўвацца. Адключэнне гэтай опцыі выдаляе толькі клікабельную спасылку."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Фармат ліку"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Аўтаматычна (Браўзер)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Дробавыя знакі"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (ЗША)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Налады графіка"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "ЗША (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Перыяд"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (ЕС)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "ЕС (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (французскі)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Французскі (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (індыйскі)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "Індыйскі (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Налады віджэта канвертара валют"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Прыгожыя віджэты канвертара валют для WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Пашыраны канструктар"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Дакументацыя"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Налады валют"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Папярэднія налады хуткага старту"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Просты"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Мінімалістычны"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Бокавая панэль"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Мультывалюта"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Графік"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Заблакаваць выбар валюты"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Паказаць сцягі валют"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Паказаць назвы валют"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Уключыць спасылку на брэнд"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Захаваць налады"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Жывы папярэдні прагляд"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Дзе адлюстроўваецца"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Плаваючая кнопка на кожнай старонцы"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Круглая кнопка ў куце, якая адкрывае канвертар. Выкарыстоўвае налады вышэй."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Унізе справа"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Унізе злева"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Адлегласць ад нізу"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Адлегласць ад боку"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Падніміце, калі перакрывае кнопку чата або банер cookies."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Папярэдні прагляд кнопкі на вашых старонках. Націсніце, каб паспрабаваць канвертар."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Пад кожным блог-постам"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Пасты, у якіх ужо ёсць канвертар, прапускаюцца."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Толькі пасты"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Пасты і старонкі"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Дадаць у вобласць віджэта"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Дадае адзін раз. Перамясціце або выдаліце пазней у Знешні выгляд → Віджэты."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Выберыце вобласць віджэта"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Захаваць размяшчэнне"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Для асобнай старонкі выкарыстоўвайце кароткі код або блок ніжэй."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Код для ўстаўкі"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Скапіяваць"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Скапіравана!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Скапіруйце гэты код для ўстаўкі і ўстаўце яго ў любы пост, старонку або вобласць віджэта:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Сумяшчальнасць тэмы:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Некаторыя тэмы WordPress могуць канфліктаваць з скрыптам віджэта. Калі вы сутыкнецеся з праблемамі адлюстравання, паспрабуйце выкарыстоўваць рэжым iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Абмежаванні Iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Выпадаючыя меню змяшчаюцца ў вобласці віджэта"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Доўгія спісы валют могуць патрабаваць пракруткі ўнутры віджэта"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Лепш за ўсё падыходзіць для заблакаваных адлюстраванняў валют або віджэтаў у стылі глядача"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Лепш за ўсё падыходзіць для заблакаваных валют або віджэтаў у стылі глядача"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Прыклад кода для ўстаўкі"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Асноўнае:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Кароткі альяс:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Кастомныя валюты:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Цёмная тэма:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Міні-стыль:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "З графікам:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Код устаўкі (знешнія сайты)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Для ўстаўкі на не-WordPress сайтах (HTML, Shopify, Wix і г.д.), выкарыстоўвайце код ніжэй:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Скрыпт (рэкамендуецца)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (запасны варыянт)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Устаўка скрыпта (рэкамендуецца)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Поўнафункцыянальны віджэт з выпадаючымі меню, якія адлюстроўваюцца перад навакольным кантэнтам. Лепш за ўсё для інтэрактыўнага выбару валюты."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe устаўка (запасны варыянт)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Выкарыстоўвайце гэта, калі ўстаўка скрыпта выклікае канфлікты з вашым сайтам. Працюе ў ізаляваным пясочніцы."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Абмежаванні:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Доўгія спісы валют патрабуюць пракруткі ўнутры віджэта"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Лепш за ўсё падыходзіць для заблакаваных валют або віджэтаў у стылі глядача"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Блок Gutenberg"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Вы таксама можаце дадаць віджэт, выкарыстоўваючы рэдактар блокаў Gutenberg:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Адкрыйце рэдактар блокаў у любым запісе або старонцы"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Націсніце кнопку +, каб дадаць новы блок"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "Пошук \\"Канвертар валют\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "Пошук \"Канвертар валют\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Наладзьце віджэт у бокавой панэлі налад блока"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Патрэбна дапамога?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Наведайце нашу дакументацыю або звяжыцеся з падтрымкай для дапамогі."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Праглядзець дакументацыю"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Ці падабаецца вам віджэт канвертара валют?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Ваш водгук дапамагае нам удасканальвацца! Гэта займае толькі момант."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Ацаніце зараз"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Магчыма пазней"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Адхіліць"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Дапамога і падтрымка"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Атрымаць дапамогу з Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Даведайцеся, як выкарыстоўваць Currency Kit для дадавання прыгожых віджэтаў канвертара валют на ваш сайт WordPress."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Выкарыстоўвайце <strong>[currencywiki_converter]</strong> кароткі код для дадавання віджэтаў у пасты і старонкі"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Наладзьце стыль, тэму і колеры віджэта з Панэлі кіравання"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Выкарыстоўвайце блок Currency Kit у рэдактары Gutenberg для візуальнага рэдагавання"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Скапіруйце код устаўкі для выкарыстання на знешніх сайтах"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Частыя пытанні"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Як дадаць канвертар валют на сваю старонку?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Выкарыстоўвайце кароткі код [currencywiki_converter] або дадайце блок Currency Kit у рэдактары Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Ці магу я наладзіць колеры віджэта?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Так! Перайдзіце ў Currency Kit → Панэль кіравання і выберыце свой любімы акцэнтны колер з палітры колераў."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Як часта абнаўляюцца курсы валют?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Курсы валют абнаўляюцца ў рэальным часе з API Currency.Wiki."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Патрэбна больш дапамогі?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Звяжыцеся з нашай камандай падтрымкі або наведайце нашу дакументацыю для атрымання дадатковай інфармацыі."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Атрымаць падтрымку"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Адлюстраваць канвертар валют у вашым сайдбары. (Састарэлы віджэт V2 - разглядайце магчымасць выкарыстання блока Gutenberg замест гэтага)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Віджэт канвертара валют (састарэлы)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Састарэлы віджэт"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "Гэта састарэлы віджэт V2. Для большай колькасці функцый і лепшай наладкі выкарыстоўвайце новы блок канвертара валют у рэдактары Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Загаловак:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "З валюты:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "У валюту:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Расширенные налады"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Сума"
-
-#: Widget Frontend
-msgid "From"
-msgstr "З"
-
-#: Widget Frontend
-msgid "To"
-msgstr "У"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Рэзультат"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Паменяць валюты"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Падтрымліваецца Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Дадаць валюту"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count з :max валют"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Апошняе абнаўленне:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7Д"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14Д"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30Д"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90Д"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "ПАПУЛЯРНЫЯ"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Пошук валюты..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Выдаліць"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Англійская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Іспанская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Французская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Нямецкая"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Італьянская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Партугальская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Партугальская (Бразілія)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Руская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Японская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Кітайская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Кітайская (спрошчаная)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Кітайская (традыцыйная)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Арабская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Хіндзі"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Бенгальская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Карэйская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Галандская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Польская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Турэцкая"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "в'етнамская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "тайская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "інданезійская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "малайская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "украінская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "чэшская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "грэцкая"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "гебрайская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "венгерская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "румынская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "шведская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "данская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "фінская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "нарвежская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "словацкая"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "балгарская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "харвацкая"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "сэрбская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "слоўенская"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "філіпінская"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "афрыканская"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "амхарская"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "боснійская"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "бірманская"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "эстонская"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "грузінская"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "ісландская"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "ірландская"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "казахская"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "кхмерская"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "Латышская"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "Літоўская"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "Мальтыйская"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "Мангольская"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "Непальская"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "Персідская"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "Сінгальская"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "Суахілі"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "Тамільская"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "Телугу"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "Урду"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "Узбекская"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "Армянская"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Жывы папярэдні прагляд"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Усе стылі віджэта — Жывы прагляд"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Кожны стыль з жывымі курсамі, якія абнаўляюцца тут, у вашым браўзеры. Кожны прагляд выкарыстоўвае розны акцэнтны колер, каб вы маглі ўбачыць, як выглядае любы колер — выберыце свой у Знешнім выглядзе вышэй."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Гэты колер тэксту можа быць цяжка прачытаць на гэтым фоне."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Акцэнт блізкі да фону, таму вынікі выкарыстоўваюць колер тэксту."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "Сінія"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "Зялёная"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "Фіялетавая"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "Чырвоная"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "Зялёная"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "Аранжавая"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "Чырвоная"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "Ружовая"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "Сланцавая"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "Ружовая"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Наладзьце ваш канвертар валют"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Наладзьце канвертар у тры крокі"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Прагрэс наладкі"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Стыль"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Выгляд"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Абярыце стыль"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Вы можаце змяніць гэта ў любы час. Жывы прагляд паказвае ваш выбар з рэальнымі курсамі."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Падайце да стылю вашага сайта"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Сачыць за прыладай наведвальніка"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Акцэнтны колер"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "Першыя колеры бяруцца з вашай тэмы."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Канвертаваць з"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Канвертаваць у"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Наведвальнікі ўсё роўна могуць выбраць любую з 170+ валют. Больш опцый (мова, фармат лікаў, перыяд графіка) — на старонцы налад."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Дзе павінен адлюстроўвацца?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Абярыце адзін або некалькі. Вы можаце адключыць іх пазней на старонцы налад."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Маленькая круглая кнопка ў куце. Наведвальнікі націскаюць, каб адкрыць канвертар."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Паказваецца ў канцы тэксту паста. Пасты, у якіх ужо ёсць канвертар, прапускаюцца."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "У вобласці віджэта"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Дадае адзін раз у абраную вобласць, напрыклад, у сайдбар або падвал."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Вобласць віджэта"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Не дадаваць у вобласць віджэта"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "На пэўнай старонцы"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "У рэдактары дадайце блок «Канвертар валют» або ўстаўце гэты кароткі код:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Прапусціць наладку"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Назад"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Далей"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Завяршыць наладку"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Жывы прагляд"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Папярэдні прагляд віджэта"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Ці падабаецца вам віджэт канвертара валют?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Ваш водгук дапамагае нам удасканальвацца! Гэта займае толькі момант."
+
+#~ msgid "Rate Now"
+#~ msgstr "Ацаніце зараз"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Магчыма пазней"
+
+#~ msgid "Dismiss"
+#~ msgstr "Адхіліць"
+
+#~ msgid "Compact"
+#~ msgstr "Кампактны"
+
+#~ msgid "Mini"
+#~ msgstr "Міні"
+
+#~ msgid "Tall"
+#~ msgstr "Вышыня"
+
+#~ msgid "Inline"
+#~ msgstr "Унутраны"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Міні-графік"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Міні + графік"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Мульты-канвертар"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Мульты-расширвальны"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Мульты-замкнёны"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Курсы абмену"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Курсы абмену + класічны"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Курсы абмену - Кампакт"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Курсы Кампакт"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Пагляд курсаў"
+
+#~ msgid "Display Charts"
+#~ msgstr "Паказаць графікі"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Паказаць графікі - Кампакт"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Пагляд курсаў Кампакт"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Вышыня бакавай панэлі + Класічны"
+
+#~ msgid "Small"
+#~ msgstr "Малы"
+
+#~ msgid "Medium"
+#~ msgstr "Сярэдні"
+
+#~ msgid "Large"
+#~ msgstr "Вялікі"
+
+#~ msgid "Default"
+#~ msgstr "Па змаўчанні"
+
+#~ msgid "All Currencies"
+#~ msgstr "Усе валюты"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Макс 10 валют для Мульты-Канвертара"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "Топ 3 (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Аўтаматычна (Сістэма)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Паказаць брэндынг"
+
+#~ msgid "Show branding"
+#~ msgstr "Паказаць брэндынг"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (ЗША)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "ЗША (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (ЕС)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "ЕС (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (французскі)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Французскі (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (індыйскі)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "Індыйскі (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Налады віджэта канвертара валют"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Папярэднія налады хуткага старту"
+
+#~ msgid "Simple"
+#~ msgstr "Просты"
+
+#~ msgid "Minimal"
+#~ msgstr "Мінімалістычны"
+
+#~ msgid "Sidebar"
+#~ msgstr "Бокавая панэль"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Мультывалюта"
+
+#~ msgid "Chart"
+#~ msgstr "Графік"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Заблакаваць выбар валюты"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Паказаць сцягі валют"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Паказаць назвы валют"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Уключыць спасылку на брэнд"
+
+#~ msgid "Amount"
+#~ msgstr "Сума"
+
+#~ msgid "From"
+#~ msgstr "З"
+
+#~ msgid "To"
+#~ msgstr "У"
+
+#~ msgid "Result"
+#~ msgstr "Рэзультат"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Паменяць валюты"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Падтрымліваецца Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Дадаць валюту"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count з :max валют"
+
+#~ msgid "Last updated:"
+#~ msgstr "Апошняе абнаўленне:"
+
+#~ msgid "7D"
+#~ msgstr "7Д"
+
+#~ msgid "14D"
+#~ msgstr "14Д"
+
+#~ msgid "30D"
+#~ msgstr "30Д"
+
+#~ msgid "90D"
+#~ msgstr "90Д"
+
+#~ msgid "POPULAR"
+#~ msgstr "ПАПУЛЯРНЫЯ"
+
+#~ msgid "Search currency..."
+#~ msgstr "Пошук валюты..."
+
+#~ msgid "Remove"
+#~ msgstr "Выдаліць"
+
+#~ msgid "English"
+#~ msgstr "Англійская"
+
+#~ msgid "Spanish"
+#~ msgstr "Іспанская"
+
+#~ msgid "French"
+#~ msgstr "Французская"
+
+#~ msgid "German"
+#~ msgstr "Нямецкая"
+
+#~ msgid "Italian"
+#~ msgstr "Італьянская"
+
+#~ msgid "Portuguese"
+#~ msgstr "Партугальская"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Партугальская (Бразілія)"
+
+#~ msgid "Russian"
+#~ msgstr "Руская"
+
+#~ msgid "Japanese"
+#~ msgstr "Японская"
+
+#~ msgid "Chinese"
+#~ msgstr "Кітайская"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Кітайская (спрошчаная)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Кітайская (традыцыйная)"
+
+#~ msgid "Arabic"
+#~ msgstr "Арабская"
+
+#~ msgid "Hindi"
+#~ msgstr "Хіндзі"
+
+#~ msgid "Bengali"
+#~ msgstr "Бенгальская"
+
+#~ msgid "Korean"
+#~ msgstr "Карэйская"
+
+#~ msgid "Dutch"
+#~ msgstr "Галандская"
+
+#~ msgid "Polish"
+#~ msgstr "Польская"
+
+#~ msgid "Turkish"
+#~ msgstr "Турэцкая"
+
+#~ msgid "Vietnamese"
+#~ msgstr "в'етнамская"
+
+#~ msgid "Thai"
+#~ msgstr "тайская"
+
+#~ msgid "Indonesian"
+#~ msgstr "інданезійская"
+
+#~ msgid "Malay"
+#~ msgstr "малайская"
+
+#~ msgid "Ukrainian"
+#~ msgstr "украінская"
+
+#~ msgid "Czech"
+#~ msgstr "чэшская"
+
+#~ msgid "Greek"
+#~ msgstr "грэцкая"
+
+#~ msgid "Hebrew"
+#~ msgstr "гебрайская"
+
+#~ msgid "Hungarian"
+#~ msgstr "венгерская"
+
+#~ msgid "Romanian"
+#~ msgstr "румынская"
+
+#~ msgid "Swedish"
+#~ msgstr "шведская"
+
+#~ msgid "Danish"
+#~ msgstr "данская"
+
+#~ msgid "Norwegian"
+#~ msgstr "нарвежская"
+
+#~ msgid "Slovak"
+#~ msgstr "словацкая"
+
+#~ msgid "Bulgarian"
+#~ msgstr "балгарская"
+
+#~ msgid "Croatian"
+#~ msgstr "харвацкая"
+
+#~ msgid "Serbian"
+#~ msgstr "сэрбская"
+
+#~ msgid "Slovenian"
+#~ msgstr "слоўенская"
+
+#~ msgid "Filipino"
+#~ msgstr "філіпінская"
+
+#~ msgid "Afrikaans"
+#~ msgstr "афрыканская"
+
+#~ msgid "Amharic"
+#~ msgstr "амхарская"
+
+#~ msgid "Bosnian"
+#~ msgstr "боснійская"
+
+#~ msgid "Burmese"
+#~ msgstr "бірманская"
+
+#~ msgid "Estonian"
+#~ msgstr "эстонская"
+
+#~ msgid "Georgian"
+#~ msgstr "грузінская"
+
+#~ msgid "Icelandic"
+#~ msgstr "ісландская"
+
+#~ msgid "Irish"
+#~ msgstr "ірландская"
+
+#~ msgid "Kazakh"
+#~ msgstr "казахская"
+
+#~ msgid "Khmer"
+#~ msgstr "кхмерская"
+
+#~ msgid "Latvian"
+#~ msgstr "Латышская"
+
+#~ msgid "Lithuanian"
+#~ msgstr "Літоўская"
+
+#~ msgid "Maltese"
+#~ msgstr "Мальтыйская"
+
+#~ msgid "Mongolian"
+#~ msgstr "Мангольская"
+
+#~ msgid "Nepali"
+#~ msgstr "Непальская"
+
+#~ msgid "Persian"
+#~ msgstr "Персідская"
+
+#~ msgid "Sinhala"
+#~ msgstr "Сінгальская"
+
+#~ msgid "Swahili"
+#~ msgstr "Суахілі"
+
+#~ msgid "Tamil"
+#~ msgstr "Тамільская"
+
+#~ msgid "Telugu"
+#~ msgstr "Телугу"
+
+#~ msgid "Urdu"
+#~ msgstr "Урду"
+
+#~ msgid "Uzbek"
+#~ msgstr "Узбекская"
+
+#~ msgid "Armenian"
+#~ msgstr "Армянская"

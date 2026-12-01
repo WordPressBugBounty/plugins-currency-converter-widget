@@ -1,1192 +1,1514 @@
-# Slovenian translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:17+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Slovenian\n"
-"Language: sl_SI\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 dni"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 dni"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 dni"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 dni"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Pretvornik valut"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Prikažite orodje za pretvorbo valut s trenutnimi tečaji."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "valuta"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "pretvornik"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "menjava"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "tečaji"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "denar"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Valute"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Zakleni izbiro valute"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Prepreči uporabnikom, da spremenijo valute"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Prednastavitev"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Prilagojene valute (ločene z vejico)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "npr., EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "npr., USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Privzeto obdobje"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Izbor ozadja samodejno izbere tudi ustrezni poudarek. Poudarek lahko še vedno spremenite spodaj."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Počistite, da se samodejno izbere temno ali belo besedilo."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Jezik"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Prikaži zastave"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Prikaži oznake"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Prikaži \"Od\" in \"Do\" oznake nad spustnimi meniji valut"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Prikaži gumb za zamenjavo"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Klikljiva blagovna znamka"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Naredite \"Powered by Currency.Wiki\" klikljivo"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Prikaži simbol valute"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Prikaži simbol valute namesto ISO kode"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Dodajte lepo, prilagodljivo orodje za pretvorbo valut na svojo WordPress stran. Tečaji v realnem času, 16 stilov orodij, 170+ valut. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Orodje za pretvorbo valut"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Nastavitve"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Dodajte lepo, prilagodljivo orodje za pretvorbo valut na svojo WordPress stran. Tečaji v realnem času, 11 stilov orodij, 170+ valut. Powered by Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Valutni komplet"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Pomoč in podpora"
+
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Pridobite pomoč s Currency Kit"
+
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Dokumentacija"
+
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Naučite se, kako uporabiti Currency Kit za dodajanje čudovitih pripomočkov za pretvornik valut na vašo WordPress stran."
+
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Uporabite <strong>[currencywiki_converter]</strong> kratko kodo za dodajanje pripomočkov v objave in strani"
+
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Prilagodite slog pripomočka, temo in barve iz nadzorne plošče"
+
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Uporabite Currency Kit blok v Gutenberg urejevalniku za vizualno urejanje"
+
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Kopirajte kodo za vdelavo, da jo uporabite na zunanjih spletnih straneh"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Pogosto zastavljena vprašanja"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Kako dodam pretvornik valut na svojo stran?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Uporabite kratko kodo [currencywiki_converter] ali dodajte Currency Kit blok v Gutenberg urejevalniku."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Ali lahko prilagodim barve pripomočka?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Da! Pojdite na Currency Kit → Nadzorna plošča in izberite svojo najljubšo barvo iz barvne palete."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Kako pogosto se posodabljajo tečaji?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Tečaji se posodabljajo v realnem času iz Currency.Wiki API."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Potrebujete več pomoči?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Kontaktirajte našo podporo ali obiščite našo dokumentacijo za več informacij."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Pridobite podporo"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Nastavitve"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Prikažite pretvornik valut na svoji stranski vrstici. (Zastareli V2 pripomoček - razmislite o uporabi Gutenberg bloka namesto tega)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Pripomoček za pretvornik valut (zastareli)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Zastareli pripomoček"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "To je zastareli V2 pripomoček. Za več funkcij in boljšo prilagoditev uporabite nov blok za pretvornik valut v Gutenberg urejevalniku."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Naslov:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Iz valute:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "V valuto:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Napredne nastavitve"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
 msgstr "Pretvornik valut"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Prikažite orodje za pretvorbo valut s trenutnimi tečaji."
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Zapri pretvornik valut"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "valuta"
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Odpri pretvornik valut"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "pretvornik"
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Kopirano"
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "menjava"
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Kopiraj"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "tečaji"
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Nimate dovoljenja za to dejanje."
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "denar"
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Vaš pretvornik valut še ni na vaši strani."
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Dodajte ga z enim klikom: kot plavajoči gumb na vsaki strani, pod objavami ali v stranski vrstici."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Izberite, kje naj se prikaže"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Dodal ga bom sam"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Nimate dovoljenja za to dejanje."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Hvala, ker uporabljate Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Če vam je bil pripomoček v pomoč, bo kratka ocena na WordPress.org pomagala drugim lastnikom strani, da ga najdejo. Vzame približno minuto."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Pustite oceno"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Morda kasneje"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Sem že ocenil"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Vprašajte na forumu za podporo"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Nekaj ne deluje?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Vaš pretvornik valut je aktiven."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "Dodan je bil v izbrano območje pripomočkov; premaknite ali odstranite ga pod Videz → Pripomočki."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Vaše nastavitve so shranjene."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Dodajte blok Pretvornik valut na katerokoli stran ali prilepite spodnjo kratko kodo."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Poglejte svojo stran"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Vklopite plavajoči gumb ali ga prikažite pod objavami pod »Kje se prikaže«, ali pa dodajte blok na katerokoli stran."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Skrij"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Manjka mi funkcija, ki jo potrebujem"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Ne ustreza izgledu moje strani"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Nisem znal dodati na svojo stran"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Ni delovalo ali je prikazalo napako"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Želel sem pretvoriti cene v trgovini, ne prikazovati pretvornika"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Le začasno ga deaktiviram"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Nekaj drugega"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Preden odidete, kaj je razlog za deaktivacijo?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "En klik nam pomaga odpraviti pomembne težave. To je neobvezno."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Bi želeli še kaj dodati? (neobvezno)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Katero funkcijo, ali kakšen naj bo videz?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Z oddajo delite svoj odgovor, čas namestitve vtičnika, ali je bil pretvornik na strani ter različice vtičnika, WordPressa in jezika strani s Currency.Wiki. Brez naslova strani, e-pošte ali osebnih podatkov."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Pošlji in deaktiviraj"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Preskoči in deaktiviraj"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Prekliči"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Deaktiviranje …"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Hvala, ker uporabljate Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Lepi pripomočki za pretvornik valut za WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Navodila za nastavitev"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Napreden graditelj"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Slog orodja"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Valute"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Novo"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Nastavitve grafikona"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Videza"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Možnosti prikaza"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Format številk"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Slog"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Kompaktno"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Mini"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Kvadratno"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Visoko"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "V vrstici"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Mini grafikon"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Mini + grafikon"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Večkratni pretvornik"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Večkratno razširljivo"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Večkratno fiksno"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Tečaji"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Tečaji + klasično"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Tečaji - Kompaktni"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Kompaktni tečaji"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Ogledovalnik tečajev"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Prikaži grafikone"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Prikaži grafikone - Kompaktni"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Kompaktni ogledovalnik tečajev"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Visoka stranska vrstica + Klasična"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Velikost"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Majhna"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Srednja"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Velika"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Po meri"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Privzeto"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Širina (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Višina (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Dimenzije po meri"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Širina (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Višina (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Nastavitve valut"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Iz valute"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "V valuto"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Privzeti znesek"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Zakleni izbiro valute"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Zakleni valute (uporabniki ne morejo spremeniti)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Prepreči uporabnikom, da spremenijo valute"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Prikaži valute"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Prednastavitev"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "Top 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "Top 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "Top 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Vse valute"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Vse (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Vse"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Max 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Prilagojene valute (ločene z vejico)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "Top 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "npr., EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "Top 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "npr., USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Po meri"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Izberite do 10 valut."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Vse"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Max 10 valut za Multi-Converter"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Dodaj spustni meni valute"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Valute v spustnem meniju"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Valute, ki so na voljo v \\"+ Dodaj valuto\\" spustnem meniju"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "Top 3 (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Najbolj priljubljene valute"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Najbolj priljubljene valute: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Išči valute..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d valut na voljo"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Izberite do 10 valut."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Dodaj spustni meni valute"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Valute, ki so na voljo v \"+ Dodaj valuto\" spustnem meniju"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "Top 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Vse (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "Top 10 valut: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "Top 20 valut, vključno z BRL, KRW, SGD, HKD, NZD itd."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Vse 170+ valut z iskalno funkcionalnostjo"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Prilagojena izbira valut"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Privzeto obdobje"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Valute v spustnem meniju"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Obdobje"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Najbolj priljubljene valute: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 dni"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Videza"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 dni"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 dni"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 dni"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Tema"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Svetla"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Temna"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Avtomatsko"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Avtomatsko (sistem)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Avtomatsko (brskalnik)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Barvna barva"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Jezik"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Barva po meri"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Jezik pripomočka"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Prikaži zastave"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Izberite barve svoje strani. Robovi, mehkejše besedilo in besedilo gumbov se določijo glede na izbrane barve, da je vse berljivo."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Ozadje"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Barve iz vaše teme"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "Iz vaše teme:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Izbor ozadja samodejno izbere tudi ustrezni poudarek. Poudarek lahko še vedno spremenite zgoraj."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Besedilo"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Samodejno"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Samodejno izbere temno ali belo besedilo, kar je bolj berljivo na vašem ozadju."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Robovi"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Kvadratno"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Mehko"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Zaobljeno"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Zelo zaobljeno"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Pisava"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Čista brezserifna pisava"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Serifna pisava"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Zaobljena pisava"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Pisava moje strani"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Uporabljena na vaših straneh. Ta predogled prikazuje brezserifno pisavo."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Senca"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Obroba"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Preliv"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Možnosti prikaza"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Prikaži zastave držav"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Prikaži oznake"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Prikaži oznake (Od/Do)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Prikaži \\"Od\\" in \\"Do\\" oznake nad spustnimi meniji valut"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Prikaži gumb za zamenjavo"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Prikaži gumb za zamenjavo"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Prikaži blagovno znamko"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Prikaži blagovno znamko"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Klikljiva blagovna znamka"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Naredite \\"Powered by Currency.Wiki\\" klikljivo"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Prikaži povezavo \\"Powered by Currency.Wiki\\""
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Omogoča Currency.Wiki\" bo vedno prikazano. Če onemogočite to možnost, odstranite le povezavo, ki jo je mogoče klikniti."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Prikaži simbol valute"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Prikaži simbol valute namesto ISO kode"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Format prikaza valute"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO koda"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Simbol"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Izberite, kako naj se valute prikažejo v pripomočku. ISO kode (USD, EUR) so univerzalne, medtem ko so simboli ($, €) morda bolj znani uporabnikom."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Prikaži povezavo \"Powered by Currency.Wiki\""
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Omogoča Currency.Wiki\" bo vedno prikazano. Če onemogočite to možnost, odstranite le povezavo, ki jo je mogoče klikniti."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Format številk"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Avtomatsko (brskalnik)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Decimalna mesta"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (ZDA)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Nastavitve grafikona"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "ZDA (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Obdobje"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (EU)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "EU (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (francosko)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Francosko (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (indijsko)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "Indijska (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Nastavitve pripomočka za pretvornik valut"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Lepi pripomočki za pretvornik valut za WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Napreden graditelj"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Dokumentacija"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Nastavitve valut"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Hitri začetni prednastavitve"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Preprosto"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Minimalno"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Stranska vrstica"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Več valut"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Grafikon"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Zakleni izbiro valute"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Prikaži zastave valut"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Prikaži oznake valut"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Omogoči povezavo za blagovno znamko"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Shrani nastavitve"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Živahni predogled"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Kje se prikaže"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Plavajoči gumb na vsaki strani"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Okrogel gumb v kotu, ki odpre pretvornik. Uporablja zgornje nastavitve."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Spodaj desno"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Spodaj levo"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Razdalja od spodnjega roba"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Razdalja od strani"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Premaknite navzgor, če prekriva gumb za klepet ali pasico s piškotki."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Predogled gumba na vaših straneh. Kliknite, da preizkusite pretvornik."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Pod vsakim blog prispevkom"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Prispevki, ki že vsebujejo pretvornik, so izpuščeni."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Samo prispevki"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Prispevki in strani"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Dodaj v območje pripomočka"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Doda enkrat. Kasneje ga lahko premaknete ali odstranite pod Videz → Pripomočki."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Izberite območje pripomočka"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Shrani umestitev"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Za posamezno stran uporabite spodnjo kratko kodo ali blok."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Koda za kratko"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Kopiraj"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Kopirano!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Kopirajte to kodo za kratko in jo prilepite v katerikoli prispevek, stran ali območje pripomočka:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Združljivost teme:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Nekatere WordPress teme se lahko konfliktirajo s skripto pripomočka. Če imate težave z prikazom, poskusite z načinom iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Omejitve iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Spustni meniji so vsebovani znotraj območja pripomočka"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Dolgi seznami valut lahko zahtevajo pomikanje znotraj pripomočka"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Najbolje je primeren za zaklenjene prikaze valut ali pripomočke v slogu gledalca"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Najbolje je primeren za zaklenjene valute ali pripomočke v slogu gledalca"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Primeri kode za kratko"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Osnovno:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Kratka oznaka:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Prilagojene valute:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Temna tema:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Mini slog:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "S grafikon:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Koda za vdelavo (zunanje strani)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Za vdelavo na spletnih straneh, ki niso WordPress (HTML, Shopify, Wix itd.), uporabite spodnjo kodo:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Skripta (priporočeno)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (rezervna možnost)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Vdelava skripte (priporočeno)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Polno funkcionalna pripomoček z spustnimi meniji, ki se prikažejo pred okolišnjim vsebinam. Najboljše za interaktivno izbiro valut."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Vdelava Iframe (rezervna možnost)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Uporabite to, če vdelava skripte povzroča konflikte z vašo spletno stranjo. Deluje v izoliranem peskovniku."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Omejitve:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Dolgi seznami valut zahtevajo pomikanje znotraj pripomočka"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Najbolje je primeren za zaklenjene valute ali pripomočke v slogu gledalca"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Gutenberg blok"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Pripomoček lahko dodate tudi z uporabo Gutenberg urejevalnika blokov:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Odprite urejevalnik blokov v katerem koli prispevku ali strani"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Kliknite gumb + za dodajanje novega bloka"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
 msgstr "Išči za \"Pretvornik valut\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Konfigurirajte pripomoček v stranski vrstici nastavitev bloka"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Potrebujete pomoč?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Obiščite našo dokumentacijo ali kontaktirajte podporo za pomoč."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Ogled dokumentacije"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Uživate v pripomočku za pretvorbo valut?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Vaše povratne informacije nam pomagajo izboljšati! Vzame le trenutek."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Ocenite zdaj"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Morda pozneje"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Zavrni"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Pomoč in podpora"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Pridobite pomoč s Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Naučite se, kako uporabiti Currency Kit za dodajanje čudovitih pripomočkov za pretvornik valut na vašo WordPress stran."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Uporabite <strong>[currencywiki_converter]</strong> kratko kodo za dodajanje pripomočkov v objave in strani"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Prilagodite slog pripomočka, temo in barve iz nadzorne plošče"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Uporabite Currency Kit blok v Gutenberg urejevalniku za vizualno urejanje"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Kopirajte kodo za vdelavo, da jo uporabite na zunanjih spletnih straneh"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Pogosto zastavljena vprašanja"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Kako dodam pretvornik valut na svojo stran?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Uporabite kratko kodo [currencywiki_converter] ali dodajte Currency Kit blok v Gutenberg urejevalniku."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Ali lahko prilagodim barve pripomočka?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Da! Pojdite na Currency Kit → Nadzorna plošča in izberite svojo najljubšo barvo iz barvne palete."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Kako pogosto se posodabljajo tečaji?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Tečaji se posodabljajo v realnem času iz Currency.Wiki API."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Potrebujete več pomoči?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Kontaktirajte našo podporo ali obiščite našo dokumentacijo za več informacij."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Pridobite podporo"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Prikažite pretvornik valut na svoji stranski vrstici. (Zastareli V2 pripomoček - razmislite o uporabi Gutenberg bloka namesto tega)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Pripomoček za pretvornik valut (zastareli)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Zastareli pripomoček"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "To je zastareli V2 pripomoček. Za več funkcij in boljšo prilagoditev uporabite nov blok za pretvornik valut v Gutenberg urejevalniku."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Naslov:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Iz valute:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "V valuto:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Napredne nastavitve"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Znesek"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Iz"
-
-#: Widget Frontend
-msgid "To"
-msgstr "V"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Rezultat"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Zamenjaj valuti"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Powered by Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Dodaj valuto"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count od :max valut"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Zadnja posodobitev:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7D"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14D"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30D"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90D"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "PRILjubljene"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Išči valuto..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Odstrani"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Angleščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Španščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Francoščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Nemščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Italijanščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Portugalščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Portugalščina (Brazilija)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Ruščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Japonščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Kitajščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Kitajščina (poenostavljena)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Kitajščina (tradicionalna)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Arabščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Hindijščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Bengalščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Korejščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Nizozemščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Poljščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Turščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "Vietnamščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "Tajščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "Indonezijščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "Malajščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "Ukrajinščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "Češčina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "Grščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "Hebrejščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "Madžarščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "Romunščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "Švedščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "Dansščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "Finščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "Norveščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "Slovaščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "Bolgarščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "Hrvaščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "Srbščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "Slovenščina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "Filipinščina"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "Afrihans"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "Amharščina"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "Bošnjaščina"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "Burmanska"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "Estonščina"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "Gruzijska"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "Islandska"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "Irščina"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "Kazahščina"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "Kmerščina"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "latvijski"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "litovski"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "malteški"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "mongolski"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "nepalski"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "perzijski"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "sinhalski"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "svahili"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "tamilski"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "telugu"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "urduski"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "uzbeški"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "armenski"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Živahni predogled"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Vsi slogi pripomočka — Predogled v živo"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Vsak slog s tečaji v živo, ki se posodabljajo tukaj v vašem brskalniku. Vsak predogled uporablja drugo poudarjeno barvo, da vidite, kako izgleda katerakoli barva — svojo izberete zgoraj pod Videz."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Ta barva besedila je na tem ozadju lahko slabo berljiva."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Poudarek je podoben ozadju, zato rezultati uporabljajo barvo besedila."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "modra"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "zelena"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "vijolična"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "rdeča"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "zelena"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "oranžna"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "rdeča"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "roza"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "siva"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "roza"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Nastavite svoj pretvornik valut"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Nastavite svoj pretvornik v treh korakih"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Napredek nastavitve"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Slog"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Videz"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Izberite slog"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "To lahko kadarkoli spremenite. Predogled v živo prikazuje vašo izbiro s pravimi tečaji."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Uskladite s svojo stranjo"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Sledi napravi obiskovalca"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Poudarjena barva"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "Prve barve izhajajo iz vaše teme."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Pretvori iz"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Pretvori v"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Obiskovalci lahko še vedno izberejo katerokoli izmed 170+ valut. Več možnosti (jezik, oblika številk, obdobje grafa) je na strani z nastavitvami."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Kje naj se prikaže?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Izberite eno ali več možnosti. Kasneje jih lahko izklopite na strani z nastavitvami."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Majhen okrogel gumb v kotu. Obiskovalci ga tapnejo, da odprejo pretvornik."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Prikazano na koncu besedila prispevka. Prispevki, ki že vsebujejo pretvornik, so izpuščeni."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "V območju pripomočka"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Doda enkrat v izbrano območje, na primer v stransko vrstico ali nogo."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Območje pripomočka"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Ne dodaj v območje pripomočka"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "Na določeni strani"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "V urejevalniku dodajte blok »Pretvornik valut« ali prilepite to kratko kodo:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Preskoči nastavitev"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Nazaj"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Naprej"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Zaključi nastavitev"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Predogled v živo"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Predogled pripomočka"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Uživate v pripomočku za pretvorbo valut?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Vaše povratne informacije nam pomagajo izboljšati! Vzame le trenutek."
+
+#~ msgid "Rate Now"
+#~ msgstr "Ocenite zdaj"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Morda pozneje"
+
+#~ msgid "Dismiss"
+#~ msgstr "Zavrni"
+
+#~ msgid "Compact"
+#~ msgstr "Kompaktno"
+
+#~ msgid "Mini"
+#~ msgstr "Mini"
+
+#~ msgid "Tall"
+#~ msgstr "Visoko"
+
+#~ msgid "Inline"
+#~ msgstr "V vrstici"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Mini grafikon"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Mini + grafikon"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Večkratni pretvornik"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Večkratno razširljivo"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Večkratno fiksno"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Tečaji"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Tečaji + klasično"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Tečaji - Kompaktni"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Kompaktni tečaji"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Ogledovalnik tečajev"
+
+#~ msgid "Display Charts"
+#~ msgstr "Prikaži grafikone"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Prikaži grafikone - Kompaktni"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Kompaktni ogledovalnik tečajev"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Visoka stranska vrstica + Klasična"
+
+#~ msgid "Small"
+#~ msgstr "Majhna"
+
+#~ msgid "Medium"
+#~ msgstr "Srednja"
+
+#~ msgid "Large"
+#~ msgstr "Velika"
+
+#~ msgid "Default"
+#~ msgstr "Privzeto"
+
+#~ msgid "All Currencies"
+#~ msgstr "Vse valute"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Max 10 valut za Multi-Converter"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "Top 3 (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Avtomatsko (sistem)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Prikaži blagovno znamko"
+
+#~ msgid "Show branding"
+#~ msgstr "Prikaži blagovno znamko"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (ZDA)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "ZDA (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (EU)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "EU (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (francosko)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Francosko (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (indijsko)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "Indijska (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Nastavitve pripomočka za pretvornik valut"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Hitri začetni prednastavitve"
+
+#~ msgid "Simple"
+#~ msgstr "Preprosto"
+
+#~ msgid "Minimal"
+#~ msgstr "Minimalno"
+
+#~ msgid "Sidebar"
+#~ msgstr "Stranska vrstica"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Več valut"
+
+#~ msgid "Chart"
+#~ msgstr "Grafikon"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Zakleni izbiro valute"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Prikaži zastave valut"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Prikaži oznake valut"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Omogoči povezavo za blagovno znamko"
+
+#~ msgid "Amount"
+#~ msgstr "Znesek"
+
+#~ msgid "From"
+#~ msgstr "Iz"
+
+#~ msgid "To"
+#~ msgstr "V"
+
+#~ msgid "Result"
+#~ msgstr "Rezultat"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Zamenjaj valuti"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Powered by Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Dodaj valuto"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count od :max valut"
+
+#~ msgid "Last updated:"
+#~ msgstr "Zadnja posodobitev:"
+
+#~ msgid "7D"
+#~ msgstr "7D"
+
+#~ msgid "14D"
+#~ msgstr "14D"
+
+#~ msgid "30D"
+#~ msgstr "30D"
+
+#~ msgid "90D"
+#~ msgstr "90D"
+
+#~ msgid "POPULAR"
+#~ msgstr "PRILjubljene"
+
+#~ msgid "Search currency..."
+#~ msgstr "Išči valuto..."
+
+#~ msgid "Remove"
+#~ msgstr "Odstrani"
+
+#~ msgid "English"
+#~ msgstr "Angleščina"
+
+#~ msgid "Spanish"
+#~ msgstr "Španščina"
+
+#~ msgid "French"
+#~ msgstr "Francoščina"
+
+#~ msgid "German"
+#~ msgstr "Nemščina"
+
+#~ msgid "Italian"
+#~ msgstr "Italijanščina"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portugalščina"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Portugalščina (Brazilija)"
+
+#~ msgid "Russian"
+#~ msgstr "Ruščina"
+
+#~ msgid "Japanese"
+#~ msgstr "Japonščina"
+
+#~ msgid "Chinese"
+#~ msgstr "Kitajščina"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Kitajščina (poenostavljena)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Kitajščina (tradicionalna)"
+
+#~ msgid "Arabic"
+#~ msgstr "Arabščina"
+
+#~ msgid "Hindi"
+#~ msgstr "Hindijščina"
+
+#~ msgid "Bengali"
+#~ msgstr "Bengalščina"
+
+#~ msgid "Korean"
+#~ msgstr "Korejščina"
+
+#~ msgid "Dutch"
+#~ msgstr "Nizozemščina"
+
+#~ msgid "Polish"
+#~ msgstr "Poljščina"
+
+#~ msgid "Turkish"
+#~ msgstr "Turščina"
+
+#~ msgid "Vietnamese"
+#~ msgstr "Vietnamščina"
+
+#~ msgid "Thai"
+#~ msgstr "Tajščina"
+
+#~ msgid "Indonesian"
+#~ msgstr "Indonezijščina"
+
+#~ msgid "Malay"
+#~ msgstr "Malajščina"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Ukrajinščina"
+
+#~ msgid "Czech"
+#~ msgstr "Češčina"
+
+#~ msgid "Greek"
+#~ msgstr "Grščina"
+
+#~ msgid "Hebrew"
+#~ msgstr "Hebrejščina"
+
+#~ msgid "Hungarian"
+#~ msgstr "Madžarščina"
+
+#~ msgid "Romanian"
+#~ msgstr "Romunščina"
+
+#~ msgid "Swedish"
+#~ msgstr "Švedščina"
+
+#~ msgid "Danish"
+#~ msgstr "Dansščina"
+
+#~ msgid "Norwegian"
+#~ msgstr "Norveščina"
+
+#~ msgid "Slovak"
+#~ msgstr "Slovaščina"
+
+#~ msgid "Bulgarian"
+#~ msgstr "Bolgarščina"
+
+#~ msgid "Croatian"
+#~ msgstr "Hrvaščina"
+
+#~ msgid "Serbian"
+#~ msgstr "Srbščina"
+
+#~ msgid "Slovenian"
+#~ msgstr "Slovenščina"
+
+#~ msgid "Filipino"
+#~ msgstr "Filipinščina"
+
+#~ msgid "Afrikaans"
+#~ msgstr "Afrihans"
+
+#~ msgid "Amharic"
+#~ msgstr "Amharščina"
+
+#~ msgid "Bosnian"
+#~ msgstr "Bošnjaščina"
+
+#~ msgid "Burmese"
+#~ msgstr "Burmanska"
+
+#~ msgid "Estonian"
+#~ msgstr "Estonščina"
+
+#~ msgid "Georgian"
+#~ msgstr "Gruzijska"
+
+#~ msgid "Icelandic"
+#~ msgstr "Islandska"
+
+#~ msgid "Irish"
+#~ msgstr "Irščina"
+
+#~ msgid "Kazakh"
+#~ msgstr "Kazahščina"
+
+#~ msgid "Khmer"
+#~ msgstr "Kmerščina"
+
+#~ msgid "Latvian"
+#~ msgstr "latvijski"
+
+#~ msgid "Lithuanian"
+#~ msgstr "litovski"
+
+#~ msgid "Maltese"
+#~ msgstr "malteški"
+
+#~ msgid "Mongolian"
+#~ msgstr "mongolski"
+
+#~ msgid "Nepali"
+#~ msgstr "nepalski"
+
+#~ msgid "Persian"
+#~ msgstr "perzijski"
+
+#~ msgid "Sinhala"
+#~ msgstr "sinhalski"
+
+#~ msgid "Swahili"
+#~ msgstr "svahili"
+
+#~ msgid "Tamil"
+#~ msgstr "tamilski"
+
+#~ msgid "Telugu"
+#~ msgstr "telugu"
+
+#~ msgid "Urdu"
+#~ msgstr "urduski"
+
+#~ msgid "Uzbek"
+#~ msgstr "uzbeški"
+
+#~ msgid "Armenian"
+#~ msgstr "armenski"

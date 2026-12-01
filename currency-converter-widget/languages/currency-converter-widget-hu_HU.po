@@ -1,1192 +1,1514 @@
-# Hungarian translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:06+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Hungarian\n"
-"Language: hu_HU\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 nap"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 nap"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 nap"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 nap"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Pénzváltó"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Jeleníts meg egy pénzváltó widgetet élő árfolyamokkal."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "valuta"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "váltó"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "árfolyam"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "árak"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "pénz"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Valuták"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Valuta kiválasztás zárolása"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Megakadályozza a felhasználókat a valuták megváltoztatásában"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Előre beállított"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Egyedi valuták (vesszővel elválasztva)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "pl., EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "pl., USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Alapértelmezett időszak"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Ha háttérszínt választ, egy hozzá illő hangsúlyszínt is kiválasztunk. Az alábbiakban továbbra is módosíthatja a hangsúlyt."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Törölje, hogy a sötét vagy fehér szöveg automatikusan legyen kiválasztva."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Nyelv"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Zászlók megjelenítése"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Címkék megjelenítése"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "A \"From\" és \"To\" címkék megjelenítése a deviza legördülő menüje felett"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Csere gomb megjelenítése"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Kattintható márka"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "A \"Powered by Currency.Wiki\" kattinthatóvá tétele"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Deviza szimbólum megjelenítése"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Deviza szimbólum megjelenítése az ISO kód helyett"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Adj hozzá egy gyönyörű, testreszabható pénzváltó widgetet a WordPress oldaladhoz. Valós idejű árfolyamok, 16 widget stílus, 170+ valuta. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Pénzváltó Widget"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Beállítások"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Adj hozzá egy gyönyörű, testreszabható pénzváltó widgetet a WordPress oldaladhoz. Valós idejű árfolyamok, 11 widget stílus, 170+ valuta. A Currency.Wiki működteti"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Pénznem Készlet"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
-msgstr "Pénzváltó"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Segítség és Támogatás"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Jeleníts meg egy pénzváltó widgetet élő árfolyamokkal."
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Segítség a Currency Kit használatában"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "valuta"
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Dokumentáció"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "váltó"
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Tudja meg, hogyan használhatja a Currency Kit-et, hogy gyönyörű valutaváltó widgeteket adjon hozzá a WordPress webhelyéhez."
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "árfolyam"
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Használja a <strong>[currencywiki_converter]</strong> rövidkódot a widgetek hozzáadásához bejegyzésekhez és oldalakhoz"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "árak"
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Testreszabhatja a widget stílusát, témáját és színeit a Vezérlőpulton"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "pénz"
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Használja a Currency Kit blokkot a Gutenberg szerkesztőben vizuális szerkesztéshez"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Másolja a beágyazási kódot külső webhelyeken való használathoz"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Gyakran Ismételt Kérdések"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Hogyan adhatok valutaváltót az oldalamhoz?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Használja a [currencywiki_converter] rövidkódot, vagy adja hozzá a Currency Kit blokkot a Gutenberg szerkesztőben."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Testreszabhatom a widget színeit?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Igen! Menjen a Currency Kit → Vezérlőpultba, és válassza ki a kívánt hangsúlyos színt a színpalettából."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Milyen gyakran frissülnek a devizaárfolyamok?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "A devizaárfolyamok valós időben frissülnek a Currency.Wiki API-ból."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "További Segítségre Van Szüksége?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Lépjen kapcsolatba a támogatói csapatunkkal, vagy látogasson el a dokumentációnkra további információkért."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Támogatás Kérése"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Beállítások"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Valutaváltó megjelenítése az oldalsávban. (Örökölt V2 widget - érdemes a Gutenberg blokkot használni helyette)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Valutaváltó Widget (Örökölt)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Örökölt Widget"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "Ez egy örökölt V2 widget. További funkciókért és jobb testreszabásért használja az új Valutaváltó blokkot a Gutenberg szerkesztőben."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Cím:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Valutából:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "Valutába:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Haladó Beállítások"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
+msgstr "Valutaváltó"
+
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Valutaváltó bezárása"
+
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Valutaváltó megnyitása"
+
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Másolva"
+
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Másolás"
+
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Nincs jogosultsága ehhez."
+
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "A valutaváltó még nincs az oldaladon."
+
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Add hozzá egy kattintással: lebegő gomb minden oldalon, a blogbejegyzések alatt vagy az oldalsávban."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Válassza ki, hol jelenjen meg"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Hozzáadom magam"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Nincs engedélye ehhez."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Köszönjük, hogy a Currency Converter Widgetet használja."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Ha hasznos volt az oldalán, egy rövid értékelés a WordPress.org-on segít más oldal tulajdonosoknak is megtalálni. Körülbelül egy percet vesz igénybe."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Értékelés írása"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Talán később"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Már megtettem"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Kérdezzen a támogatási fórumon"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Valami nem működik?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "A valutaváltó élőben van."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "Az Ön által választott widget területhez lett hozzáadva; áthelyezheti vagy eltávolíthatja a Megjelenés → Widgetek menüpontban."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "A beállítások elmentve."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Adja hozzá a Valutaváltó blokkot bármely oldalhoz, vagy illessze be az alábbi rövidkódot."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Webhely megtekintése"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Kapcsolja be a lebegő gombot vagy jelenítse meg a bejegyzések alatt a „Hol jelenjen meg” résznél, vagy adja hozzá a blokkot bármely oldalhoz."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Elrejtés"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Hiányzik egy szükséges funkció"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Nem illik az oldalam dizájnjához"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Nem tudtam, hogyan adjam hozzá az oldalamhoz"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Nem működött vagy hibát mutatott"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Az áruházam árait szerettem volna átváltani, nem csak egy váltót megjeleníteni"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Csak ideiglenesen inaktiválom"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Más ok"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Mielőtt kilép, miért inaktiválja?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Egy kattintás segít nekünk javítani, ami számít. Ez nem kötelező."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Szeretne valamit hozzáfűzni? (nem kötelező)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Melyik funkció, vagy hogyan nézzen ki?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "A küldéssel megosztja válaszát, a bővítmény telepítési idejét, hogy volt-e váltó az oldalán, valamint a bővítmény, WordPress és oldalnyelv verziókat a Currency.Wiki-vel. Webcím, e-mail vagy személyes adat nem kerül továbbításra."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Küldés és inaktiválás"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Kihagyás és inaktiválás"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Mégse"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Inaktiválás…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Köszönjük, hogy a Currency Converter Widgetet használta"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Gyönyörű pénznem átváltó widgetek WordPresshez"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Beállítási útmutató"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Fejlett Építő"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Widget Stílus"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Valuták"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Új"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Diagram Beállítások"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Megjelenés"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Megjelenítési Opciók"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Számformátum"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Stílus"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Kompakt"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Mini"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Négyzet"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Magas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Inline"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Mini Diagram"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Mini + Diagram"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Több Váltó"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Több Kihúzható"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Több Fix"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Árfolyamok"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Árfolyamok + Klasszikus"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Valutaárfolyamok - Kompakt"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Árfolyamok Kompakt"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Árfolyam Néző"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Diagramok megjelenítése"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Diagramok megjelenítése - Kompakt"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Árfolyam Néző Kompakt"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Magas oldalsáv + Klasszikus"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Méret"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Kicsi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Közepes"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Nagy"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Egyedi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Alapértelmezett"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Szélesség (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Magasság (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Egyedi méretek"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Szélesség (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Magasság (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Pénznem Beállítások"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Valutától"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "Valutáig"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Alapértelmezett összeg"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Valuta kiválasztás zárolása"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Valuták zárolása (a felhasználók nem változtathatják meg)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Megakadályozza a felhasználókat a valuták megváltoztatásában"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Valuták megjelenítése"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Előre beállított"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "Legjobb 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "Legjobb 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "Legjobb 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Minden valuta"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Minden (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Minden"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Max 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Egyedi valuták (vesszővel elválasztva)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "Legjobb 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "pl., EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "Legjobb 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "pl., USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Egyedi"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Válassz legfeljebb 10 valutát."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Minden"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Max 10 valuta a Multi-Converterhez"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Valuta legördülő menü hozzáadása"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Legördülő menü valuták"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Valuták elérhetők a \\"+ Valuta hozzáadása\\" legördülő menüben"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "Legjobb 3 (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Legnépszerűbb valuták"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Legnépszerűbb valuták: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Valuták keresése..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d valuta elérhető"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Válassz legfeljebb 10 valutát."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Valuta legördülő menü hozzáadása"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Valuták elérhetők a \"+ Valuta hozzáadása\" legördülő menüben"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "Legjobb 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Minden (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "Legjobb 10 valuta: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "Legjobb 20 valuta, beleértve a BRL, KRW, SGD, HKD, NZD stb."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Összesen 170+ valuta keresési funkcióval"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Egyedi valuta kiválasztás"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Alapértelmezett időszak"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Legördülő menü valuták"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Időszak"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Legnépszerűbb valuták: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 nap"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Megjelenés"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 nap"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 nap"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 nap"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Téma"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Világos"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Sötét"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Automatikus"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Automatikus (Rendszer)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Automatikus (Böngésző)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Akcent szín"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Nyelv"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Egyedi szín"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Widget nyelv"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Zászlók megjelenítése"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Válassza ki az oldal színeit. A keretek, halványabb szövegek és gombszövegek ezekből lesznek kiszámítva, hogy minden olvasható maradjon."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Háttér"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Színek a témából"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "A témából:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Ha háttérszínt választ, egy hozzá illő hangsúlyszínt is kiválasztunk. A hangsúlyt fent továbbra is módosíthatja."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Szöveg"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Automatikus"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Az automatikus beállítás sötét vagy fehér szöveget választ, amely jobban olvasható a háttéren."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Sarkok"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Négyzet"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Lágy"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Kerek"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Extra kerek"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Betűtípus"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Tiszta sans-serif"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Talpas betűtípus"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Kerekített"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "A webhelyem betűtípusa"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Az oldalain használva. Ez az előnézet a sans-serif betűtípust mutatja."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Árnyék"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Szegély"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Átmenet"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Megjelenítési Opciók"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Országzászlók megjelenítése"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Címkék megjelenítése"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Címkék megjelenítése (From/To)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "A \"From\" és \"To\" címkék megjelenítése a deviza legördülő menüje felett"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Csere gomb megjelenítése"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Csere gomb megjelenítése"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Márka megjelenítése"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Márka megjelenítése"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Kattintható márka"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "A \"Powered by Currency.Wiki\" kattinthatóvá tétele"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "A \"Powered by Currency.Wiki\" link megjelenítése"
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "A „Powered by Currency.Wiki” mindig megjelenik. Ennek az opciónak a letiltása csak a kattintható hivatkozást távolítja el."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Deviza szimbólum megjelenítése"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Deviza szimbólum megjelenítése az ISO kód helyett"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Deviza megjelenítési formátum"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO kód"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Szimbólum"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Válassza ki, hogyan jelenjenek meg a valuták a widgetben. Az ISO kódok (USD, EUR) univerzálisak, míg a szimbólumok ($, €) ismerősebbek lehetnek a felhasználók számára."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "A \"Powered by Currency.Wiki\" link megjelenítése"
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "A „Powered by Currency.Wiki” mindig megjelenik. Ennek az opciónak a letiltása csak a kattintható hivatkozást távolítja el."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Számformátum"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Automatikus (Böngésző)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Tizedesjegyek"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (US)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Diagram Beállítások"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "US (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Időszak"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (EU)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "EU (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (francia)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Francia (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (indiai)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "Indiai (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Pénznem Átváltó Widget Beállítások"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Gyönyörű pénznem átváltó widgetek WordPresshez"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Fejlett Építő"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Dokumentáció"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Pénznem Beállítások"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Gyors Kezdő Presetek"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Egyszerű"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Minimalista"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Oldalsáv"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Többpénznemű"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Diagram"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Zárja le a pénznem kiválasztását"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Pénznem zászlók megjelenítése"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Pénznem címkék megjelenítése"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Márkázási link engedélyezése"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Beállítások mentése"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Élő Előnézet"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Hol jelenjen meg"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Lebegő gomb minden oldalon"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Egy kerek gomb a sarokban, amely megnyitja a valutaváltót. A fenti beállításokat használja."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Jobb alsó sarok"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Bal alsó sarok"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Távolság az aljától"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Távolság az oldaltól"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Emelje feljebb, ha eltakar egy chat gombot vagy süti sávot."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "A gomb előnézete az oldalain. Kattintson rá a valutaváltó kipróbálásához."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Minden blogbejegyzés alatt"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "A valutaváltót már tartalmazó bejegyzéseket kihagyja."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Csak bejegyzések"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Bejegyzések és oldalak"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Hozzáadás egy widget területhez"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Egyszer adja hozzá. Később áthelyezheti vagy eltávolíthatja a Megjelenés → Widgetek alatt."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Válasszon widget területet"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Elhelyezés mentése"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Egyetlen oldalhoz használja az alábbi rövidkódot vagy blokkot."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Rövidkód"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Másolás"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Másolva!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Másolja ezt a rövidkódot, és illessze be bármelyik bejegyzésbe, oldalra vagy widget területre:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Téma Kompatibilitás:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Néhány WordPress téma ütközhet a widget szkripttel. Ha megjelenítési problémákat tapasztal, próbálja meg az iframe módot:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Iframe Korlátozások:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "A legördülő menük a widget területen belül találhatók"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Hosszú pénznemlisták görgetést igényelhetnek a widgeten belül"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Legjobban zárt pénznem megjelenítésekhez vagy nézőstílusú widgetekhez illeszkedik"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Legjobban zárt pénznemekhez vagy nézőstílusú widgetekhez illeszkedik"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Rövidkód Példák"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Alap:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Rövid alias:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Egyedi valuták:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Sötét téma:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Mini stílus:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "Diagrammal:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Beágyazási kód (Külső oldalak)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Nem WordPress weboldalakra (HTML, Shopify, Wix stb.) való beágyazáshoz használja az alábbi kódot:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Script (Ajánlott)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Visszaesési lehetőség)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Script beágyazás (Ajánlott)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Teljes funkcionalitású widget legördülő menükkel, amelyek a környező tartalom előtt jelennek meg. Legjobb interaktív valutaválasztáshoz."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe beágyazás (Visszaesési lehetőség)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Használja ezt, ha a script beágyazás konfliktusokat okoz a weboldalával. Izolált homokozóban működik."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Korlátozások:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Hosszú valutalisták görgetést igényelnek a widgeten belül"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Legjobban zárt pénznemekhez vagy nézőstílusú widgetekhez illeszkedik"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Gutenberg blokk"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "A widgetet a Gutenberg blokk szerkesztő használatával is hozzáadhatja:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Nyissa meg a blokk szerkesztőt bármely bejegyzésben vagy oldalon"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Kattintson a + gombra egy új blokk hozzáadásához"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "Keresse meg a \\"Valuta átváltó\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "Keresse meg a \"Valuta átváltó\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Konfigurálja a widgetet a blokk beállításainál található oldalsávban"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Segítségre van szüksége?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Látogassa meg dokumentációnkat vagy lépjen kapcsolatba a támogatással segítségért."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Dokumentáció megtekintése"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Élvezi a Valuta átváltó widgetet?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Visszajelzése segít nekünk a fejlődésben! Csak egy pillanat."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Értékelje most"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Talán később"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Elutasít"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Segítség és Támogatás"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Segítség a Currency Kit használatában"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Tudja meg, hogyan használhatja a Currency Kit-et, hogy gyönyörű valutaváltó widgeteket adjon hozzá a WordPress webhelyéhez."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Használja a <strong>[currencywiki_converter]</strong> rövidkódot a widgetek hozzáadásához bejegyzésekhez és oldalakhoz"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Testreszabhatja a widget stílusát, témáját és színeit a Vezérlőpulton"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Használja a Currency Kit blokkot a Gutenberg szerkesztőben vizuális szerkesztéshez"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Másolja a beágyazási kódot külső webhelyeken való használathoz"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Gyakran Ismételt Kérdések"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Hogyan adhatok valutaváltót az oldalamhoz?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Használja a [currencywiki_converter] rövidkódot, vagy adja hozzá a Currency Kit blokkot a Gutenberg szerkesztőben."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Testreszabhatom a widget színeit?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Igen! Menjen a Currency Kit → Vezérlőpultba, és válassza ki a kívánt hangsúlyos színt a színpalettából."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Milyen gyakran frissülnek a devizaárfolyamok?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "A devizaárfolyamok valós időben frissülnek a Currency.Wiki API-ból."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "További Segítségre Van Szüksége?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Lépjen kapcsolatba a támogatói csapatunkkal, vagy látogasson el a dokumentációnkra további információkért."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Támogatás Kérése"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Valutaváltó megjelenítése az oldalsávban. (Örökölt V2 widget - érdemes a Gutenberg blokkot használni helyette)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Valutaváltó Widget (Örökölt)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Örökölt Widget"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "Ez egy örökölt V2 widget. További funkciókért és jobb testreszabásért használja az új Valutaváltó blokkot a Gutenberg szerkesztőben."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Cím:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Valutából:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "Valutába:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Haladó Beállítások"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Összeg"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Ból"
-
-#: Widget Frontend
-msgid "To"
-msgstr "Ba"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Eredmény"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Valuták Felcserélése"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "A Currency.Wiki powered by"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Pénznem hozzáadása"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count a :max pénznemből"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Utolsó frissítés:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7N"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14N"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30N"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90N"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "NÉPSZERŰ"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Pénznem keresése..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Eltávolítás"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Angol"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Spanyol"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Francia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Német"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Olasz"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Portugál"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Portugál (Brazília)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Orosz"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Japán"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Kínai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Kínai (Egyszerűsített)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Kínai (Hagyományos)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Arab"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Hindi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Bengáli"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Koreai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Holland"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Lengyel"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Török"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "vietnámi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "thai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "indonéz"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "maláj"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "ukrán"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "cseh"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "görög"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "héber"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "magyar"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "román"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "svéd"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "dán"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "finn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "norvég"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "szlovák"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "bolgár"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "horvát"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "szerb"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "szlovén"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "filippínó"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "afrikaans"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "amhara"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "bosnyák"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "burmai"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "észt"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "grúz"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "izlandi"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "ír"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "kazah"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "khmer"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "lett"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "litván"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "máltai"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "mongol"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "nepáli"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "perzsa"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "szingaléz"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "szvahéli"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "tamil"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "telugu"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "urdú"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "üzbég"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "örmény"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Élő Előnézet"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Minden widget stílus — Élő előnézet"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Minden stílus élő árfolyamokkal, amelyek itt frissülnek a böngészőben. Minden előnézet más-más hangsúlyszínt használ, így láthatja, hogyan mutat bármilyen szín — saját színt fent, a Megjelenés alatt választhat."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Ez a szövegszín nehezen olvasható ezen a háttéren."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "A hangsúly közel van a háttérhez, ezért az eredmények a szövegszínt használják."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "kék"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "zöld"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "lila"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "piros"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "zöld"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "narancs"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "piros"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "rózsaszín"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "palaszürke"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "rózsaszín"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Állítsa be a valutaváltót"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Állítsa be a valutaváltót három lépésben"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Beállítási folyamat"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Stílus"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Kinézet"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Válasszon stílust"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Ezt bármikor módosíthatja. Az élő előnézet valós árfolyamokkal mutatja a választását."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Igazítsa a webhelyéhez"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Kövesse a látogató eszközét"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Hangsúlyszín"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "Az első színek a témájából származnak."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Átváltás erről"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Átváltás erre"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "A látogatók továbbra is választhatnak a 170+ valuta közül. További beállítások (nyelv, számformátum, grafikon időszak) a beállítások oldalon."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Hol jelenjen meg?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Válasszon egyet vagy többet. Ezeket később kikapcsolhatja a beállítások oldalon."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Egy kis kerek gomb a sarokban. A látogatók erre koppintva nyitják meg a valutaváltót."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "A bejegyzés szövegének végén jelenik meg. A valutaváltót már tartalmazó bejegyzéseket kihagyja."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "Egy widget területen"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Egyszer adja hozzá a kiválasztott területhez, például az oldalsávhoz vagy lábléchez."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Widget terület"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Ne adja hozzá widget területhez"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "Egy adott oldalon"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "A szerkesztőben adja hozzá a „Valutaváltó” blokkot, vagy illessze be ezt a rövidkódot:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Beállítás kihagyása"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Vissza"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Tovább"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Beállítás befejezése"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Élő előnézet"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Widget előnézet"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Élvezi a Valuta átváltó widgetet?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Visszajelzése segít nekünk a fejlődésben! Csak egy pillanat."
+
+#~ msgid "Rate Now"
+#~ msgstr "Értékelje most"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Talán később"
+
+#~ msgid "Dismiss"
+#~ msgstr "Elutasít"
+
+#~ msgid "Compact"
+#~ msgstr "Kompakt"
+
+#~ msgid "Mini"
+#~ msgstr "Mini"
+
+#~ msgid "Tall"
+#~ msgstr "Magas"
+
+#~ msgid "Inline"
+#~ msgstr "Inline"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Mini Diagram"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Mini + Diagram"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Több Váltó"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Több Kihúzható"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Több Fix"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Árfolyamok"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Árfolyamok + Klasszikus"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Valutaárfolyamok - Kompakt"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Árfolyamok Kompakt"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Árfolyam Néző"
+
+#~ msgid "Display Charts"
+#~ msgstr "Diagramok megjelenítése"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Diagramok megjelenítése - Kompakt"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Árfolyam Néző Kompakt"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Magas oldalsáv + Klasszikus"
+
+#~ msgid "Small"
+#~ msgstr "Kicsi"
+
+#~ msgid "Medium"
+#~ msgstr "Közepes"
+
+#~ msgid "Large"
+#~ msgstr "Nagy"
+
+#~ msgid "Default"
+#~ msgstr "Alapértelmezett"
+
+#~ msgid "All Currencies"
+#~ msgstr "Minden valuta"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Max 10 valuta a Multi-Converterhez"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "Legjobb 3 (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Automatikus (Rendszer)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Márka megjelenítése"
+
+#~ msgid "Show branding"
+#~ msgstr "Márka megjelenítése"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (US)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "US (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (EU)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "EU (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (francia)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Francia (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (indiai)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "Indiai (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Pénznem Átváltó Widget Beállítások"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Gyors Kezdő Presetek"
+
+#~ msgid "Simple"
+#~ msgstr "Egyszerű"
+
+#~ msgid "Minimal"
+#~ msgstr "Minimalista"
+
+#~ msgid "Sidebar"
+#~ msgstr "Oldalsáv"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Többpénznemű"
+
+#~ msgid "Chart"
+#~ msgstr "Diagram"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Zárja le a pénznem kiválasztását"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Pénznem zászlók megjelenítése"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Pénznem címkék megjelenítése"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Márkázási link engedélyezése"
+
+#~ msgid "Amount"
+#~ msgstr "Összeg"
+
+#~ msgid "From"
+#~ msgstr "Ból"
+
+#~ msgid "To"
+#~ msgstr "Ba"
+
+#~ msgid "Result"
+#~ msgstr "Eredmény"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Valuták Felcserélése"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "A Currency.Wiki powered by"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Pénznem hozzáadása"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count a :max pénznemből"
+
+#~ msgid "Last updated:"
+#~ msgstr "Utolsó frissítés:"
+
+#~ msgid "7D"
+#~ msgstr "7N"
+
+#~ msgid "14D"
+#~ msgstr "14N"
+
+#~ msgid "30D"
+#~ msgstr "30N"
+
+#~ msgid "90D"
+#~ msgstr "90N"
+
+#~ msgid "POPULAR"
+#~ msgstr "NÉPSZERŰ"
+
+#~ msgid "Search currency..."
+#~ msgstr "Pénznem keresése..."
+
+#~ msgid "Remove"
+#~ msgstr "Eltávolítás"
+
+#~ msgid "English"
+#~ msgstr "Angol"
+
+#~ msgid "Spanish"
+#~ msgstr "Spanyol"
+
+#~ msgid "French"
+#~ msgstr "Francia"
+
+#~ msgid "German"
+#~ msgstr "Német"
+
+#~ msgid "Italian"
+#~ msgstr "Olasz"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portugál"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Portugál (Brazília)"
+
+#~ msgid "Russian"
+#~ msgstr "Orosz"
+
+#~ msgid "Japanese"
+#~ msgstr "Japán"
+
+#~ msgid "Chinese"
+#~ msgstr "Kínai"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Kínai (Egyszerűsített)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Kínai (Hagyományos)"
+
+#~ msgid "Arabic"
+#~ msgstr "Arab"
+
+#~ msgid "Hindi"
+#~ msgstr "Hindi"
+
+#~ msgid "Bengali"
+#~ msgstr "Bengáli"
+
+#~ msgid "Korean"
+#~ msgstr "Koreai"
+
+#~ msgid "Dutch"
+#~ msgstr "Holland"
+
+#~ msgid "Polish"
+#~ msgstr "Lengyel"
+
+#~ msgid "Turkish"
+#~ msgstr "Török"
+
+#~ msgid "Vietnamese"
+#~ msgstr "vietnámi"
+
+#~ msgid "Thai"
+#~ msgstr "thai"
+
+#~ msgid "Indonesian"
+#~ msgstr "indonéz"
+
+#~ msgid "Malay"
+#~ msgstr "maláj"
+
+#~ msgid "Ukrainian"
+#~ msgstr "ukrán"
+
+#~ msgid "Czech"
+#~ msgstr "cseh"
+
+#~ msgid "Greek"
+#~ msgstr "görög"
+
+#~ msgid "Hebrew"
+#~ msgstr "héber"
+
+#~ msgid "Hungarian"
+#~ msgstr "magyar"
+
+#~ msgid "Romanian"
+#~ msgstr "román"
+
+#~ msgid "Swedish"
+#~ msgstr "svéd"
+
+#~ msgid "Danish"
+#~ msgstr "dán"
+
+#~ msgid "Norwegian"
+#~ msgstr "norvég"
+
+#~ msgid "Slovak"
+#~ msgstr "szlovák"
+
+#~ msgid "Bulgarian"
+#~ msgstr "bolgár"
+
+#~ msgid "Croatian"
+#~ msgstr "horvát"
+
+#~ msgid "Serbian"
+#~ msgstr "szerb"
+
+#~ msgid "Slovenian"
+#~ msgstr "szlovén"
+
+#~ msgid "Filipino"
+#~ msgstr "filippínó"
+
+#~ msgid "Afrikaans"
+#~ msgstr "afrikaans"
+
+#~ msgid "Amharic"
+#~ msgstr "amhara"
+
+#~ msgid "Bosnian"
+#~ msgstr "bosnyák"
+
+#~ msgid "Burmese"
+#~ msgstr "burmai"
+
+#~ msgid "Estonian"
+#~ msgstr "észt"
+
+#~ msgid "Georgian"
+#~ msgstr "grúz"
+
+#~ msgid "Icelandic"
+#~ msgstr "izlandi"
+
+#~ msgid "Irish"
+#~ msgstr "ír"
+
+#~ msgid "Kazakh"
+#~ msgstr "kazah"
+
+#~ msgid "Khmer"
+#~ msgstr "khmer"
+
+#~ msgid "Latvian"
+#~ msgstr "lett"
+
+#~ msgid "Lithuanian"
+#~ msgstr "litván"
+
+#~ msgid "Maltese"
+#~ msgstr "máltai"
+
+#~ msgid "Mongolian"
+#~ msgstr "mongol"
+
+#~ msgid "Nepali"
+#~ msgstr "nepáli"
+
+#~ msgid "Persian"
+#~ msgstr "perzsa"
+
+#~ msgid "Sinhala"
+#~ msgstr "szingaléz"
+
+#~ msgid "Swahili"
+#~ msgstr "szvahéli"
+
+#~ msgid "Tamil"
+#~ msgstr "tamil"
+
+#~ msgid "Telugu"
+#~ msgstr "telugu"
+
+#~ msgid "Urdu"
+#~ msgstr "urdú"
+
+#~ msgid "Uzbek"
+#~ msgstr "üzbég"
+
+#~ msgid "Armenian"
+#~ msgstr "örmény"

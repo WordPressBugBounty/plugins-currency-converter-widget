@@ -7,8 +7,100 @@
     const { registerBlockType } = blocks;
     const { createElement: el, Fragment } = element;
     const { InspectorControls, useBlockProps } = blockEditor;
-    const { PanelBody, SelectControl, ToggleControl, RangeControl, TextControl } = components;
+    const { PanelBody, SelectControl, ToggleControl, RangeControl, TextControl, ColorPalette, BaseControl } = components;
     const { __ } = i18n;
+
+    // Styles that take the site's own colours and show symbols instead of flags
+    const designStyles = ['split', 'card', 'pocket', 'rate-list', 'bar'];
+    const gradientStyles = ['card', 'rate-list'];
+    const designSwatches = [
+        { name: 'White', color: '#ffffff' },
+        { name: 'Paper', color: '#fffbf2' },
+        { name: 'Navy', color: '#12284b' },
+        { name: 'Night', color: '#141b24' },
+        { name: 'Forest', color: '#1f4d38' },
+        { name: 'Indigo', color: '#6366f1' }
+    ];
+    const textSwatches = [
+        { name: 'Ink', color: '#0f1512' },
+        { name: 'White', color: '#ffffff' },
+        { name: 'Brown', color: '#2b1d12' }
+    ];
+    const radiusOptions = [
+        { label: 'Square', value: 0 },
+        { label: 'Soft', value: 6 },
+        { label: 'Round', value: 12 },
+        { label: 'Extra round', value: 20 }
+    ];
+    const fontOptions = [
+        { label: 'Clean sans-serif', value: 'sans' },
+        { label: 'Serif', value: 'serif' },
+        { label: 'Rounded', value: 'rounded' },
+        { label: 'My site’s font', value: 'site' }
+    ];
+
+    // Accent picked automatically per block, so a later background change can re-match it
+    const autoAccents = {};
+
+    function hexRgb(hex) {
+        const n = parseInt(hex.replace('#', ''), 16);
+        return [n >> 16 & 255, n >> 8 & 255, n & 255];
+    }
+    function relLum(hex) {
+        const c = hexRgb(hex).map(function (v) {
+            v /= 255;
+            return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+        });
+        return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+    }
+    function contrast(a, b) {
+        const x = relLum(a), y = relLum(b);
+        return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+    }
+    function hslHex(h, s, l) {
+        const k = function (n) { return (n + h / 30) % 12; };
+        const a = s * Math.min(l, 1 - l);
+        const f = function (n) { return l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1))); };
+        return '#' + [f(0), f(8), f(4)].map(function (v) { return ('0' + Math.round(v * 255).toString(16)).slice(-2); }).join('');
+    }
+    function suggestAccent(bgHex, palette) {
+        const bg = '#' + bgHex.replace('#', '').toLowerCase();
+        const dark = relLum(bg) < 0.25;
+        for (let i = 0; i < palette.length; i++) {
+            const p = '#' + String(palette[i]).replace('#', '').toLowerCase();
+            if (!/^#[0-9a-f]{6}$/.test(p) || p === bg) continue;
+            const pc = hexRgb(p);
+            if (Math.max.apply(null, pc) - Math.min.apply(null, pc) >= 60 && contrast(p, bg) >= 3) return p;
+        }
+        const c = hexRgb(bg).map(function (v) { return v / 255; });
+        const mx = Math.max.apply(null, c), mn = Math.min.apply(null, c), d = mx - mn;
+        const neutral = d * 255 < 16;
+        if (neutral && !dark && contrast('#2563eb', bg) >= 3) return '#2563eb';
+        let hue = 217;
+        if (!neutral) {
+            hue = 60 * (mx === c[0] ? ((c[1] - c[2]) / d + 6) % 6 : mx === c[1] ? (c[2] - c[0]) / d + 2 : (c[0] - c[1]) / d + 4);
+        }
+        const walk = function (h, s, from, step, min) {
+            for (let l = from; l > 0.04 && l < 0.96; l += step) {
+                const out = hslHex(h, s, l);
+                if (contrast(out, bg) >= min) return out;
+            }
+            return null;
+        };
+        const brightHue = !neutral && hue >= 20 && hue <= 75 ? 200 : 42;
+        const deepHue = !neutral && hue >= 30 && hue <= 75 ? 245 : hue;
+        const bright = walk(brightHue, 0.9, 0.55, 0.02, 3.5) || walk(brightHue, 0.9, 0.55, 0.02, 3);
+        const deep = walk(deepHue, neutral ? 0.85 : 0.75, 0.45, -0.02, 3.5) || walk(deepHue, neutral ? 0.85 : 0.75, 0.45, -0.02, 3);
+        return (dark ? (bright || deep) : (deep || bright)) || (dark ? '#ffffff' : '#0f1512');
+    }
+    function themePalette() {
+        try {
+            const colors = wp.data.select('core/block-editor').getSettings().colors || [];
+            return colors.map(function (c) { return c.color; }).filter(function (c) { return /^#[0-9a-fA-F]{6}$/.test(c || ''); });
+        } catch (e) {
+            return [];
+        }
+    }
 
     // Widget styles with dimensions (names match WordPress dashboard)
     const widgetStyles = [
@@ -22,7 +114,12 @@
         { label: 'Exchange Rates + Classic', value: 'multi-fixed' },
         { label: 'Exchange Rates - Compact', value: 'rates-compact' },
         { label: 'Display Charts', value: 'rates-viewer' },
-        { label: 'Display Charts - Compact', value: 'rates-viewer-compact' }
+        { label: 'Display Charts - Compact', value: 'rates-viewer-compact' },
+        { label: 'Split (your colors)', value: 'split' },
+        { label: 'Classic Card (your colors)', value: 'card' },
+        { label: 'Pocket Table (your colors)', value: 'pocket' },
+        { label: 'Rate List (your colors)', value: 'rate-list' },
+        { label: 'Inline Bar (your colors)', value: 'bar' }
     ];
 
     const styleDimensions = {
@@ -36,7 +133,12 @@
         'multi-fixed': { width: 300, height: 340 },
         'rates-compact': { width: 220, height: 300 },
         'rates-viewer': { width: 300, height: 500 },
-        'rates-viewer-compact': { width: 300, height: 400 }
+        'rates-viewer-compact': { width: 300, height: 400 },
+        'split': { width: 300, height: 270 },
+        'card': { width: 300, height: 350 },
+        'pocket': { width: 300, height: 510 },
+        'rate-list': { width: 300, height: 440 },
+        'bar': { width: 640, height: 92 }
     };
 
     // Theme options
@@ -307,7 +409,7 @@
     ];
 
     // Styles that use Display Currencies (don't need "To Currency")
-    const displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact'];
+    const displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact', 'rate-list'];
 
     // Display currency preset options (for viewer styles)
     const displayPresets = [
@@ -338,6 +440,22 @@
 
     // Styles that show chart settings
     const chartStyles = ['mini-chart', 'rates-viewer', 'rates-viewer-compact'];
+
+    // The colour styles grow with their content; on the page they size themselves,
+    // but the editor preview is an iframe, so estimate its height here.
+    function designPreviewHeight(attributes) {
+        if (!designStyles.includes(attributes.style)) return 0;
+        const extra = attributes.shadow ? 14 : 0;
+        if (attributes.style === 'rate-list') {
+            let list = attributes.displayCurrencies || 'EUR,GBP,JPY';
+            if (attributes.displayPreset === 'top3') list = 'EUR,GBP,JPY';
+            if (attributes.displayPreset === 'top10' || attributes.displayPreset === 'all') list = 'EUR,GBP,JPY,CAD,AUD,CHF,CNY,INR,MXN,BRL';
+            const codes = list.split(',').filter(function (c) { return c && c.trim().toUpperCase() !== (attributes.from || 'USD'); });
+            const rows = Math.min(12, codes.length < 2 ? 6 : codes.length);
+            return 100 + rows * 54 + extra;
+        }
+        return (styleDimensions[attributes.style] || { height: 300 }).height + extra;
+    }
 
     // Build embed URL
     function buildEmbedUrl(attributes) {
@@ -376,6 +494,7 @@
         }
 
         const params = new URLSearchParams({
+            preview: '1',
             style: attributes.style,
             theme: attributes.theme,
             accent: attributes.accent,
@@ -400,6 +519,19 @@
         // Add adddropdown parameter for multi-expandable style
         if (attributes.style === 'multi-expandable') {
             params.append('adddropdown', addDropdownCurrencies);
+        }
+
+        // Colour styles
+        if (designStyles.includes(attributes.style)) {
+            const bg = (attributes.bg || '').replace('#', '');
+            if (/^[0-9a-fA-F]{6}$/.test(bg)) params.set('bg', bg.toLowerCase());
+            const text = (attributes.textColor || '').replace('#', '');
+            params.set('text', /^[0-9a-fA-F]{6}$/.test(text) ? text.toLowerCase() : 'auto');
+            params.set('radius', String(attributes.radius === undefined ? 12 : attributes.radius));
+            params.set('font', attributes.font || 'sans');
+            params.set('shadow', attributes.shadow ? '1' : '0');
+            params.set('border', attributes.border ? '1' : '0');
+            params.set('gradient', attributes.gradient ? '1' : '0');
         }
 
         // Add cache buster to force iframe reload when attributes change
@@ -541,6 +673,34 @@
             currencyDisplayMode: {
                 type: 'string',
                 default: 'iso'
+            },
+            bg: {
+                type: 'string',
+                default: ''
+            },
+            textColor: {
+                type: 'string',
+                default: 'auto'
+            },
+            radius: {
+                type: 'number',
+                default: 12
+            },
+            font: {
+                type: 'string',
+                default: 'sans'
+            },
+            shadow: {
+                type: 'boolean',
+                default: false
+            },
+            border: {
+                type: 'boolean',
+                default: false
+            },
+            gradient: {
+                type: 'boolean',
+                default: false
             }
         },
 
@@ -723,8 +883,80 @@
                     ),
 
                     // Appearance Panel
-                    el(PanelBody, { title: __('Appearance', 'currency-converter-widget'), initialOpen: false },
-                        el(SelectControl, {
+                    el(PanelBody, { title: __('Appearance', 'currency-converter-widget'), initialOpen: designStyles.includes(attributes.style) },
+                        designStyles.includes(attributes.style) && el(BaseControl, {
+                            label: __('Background', 'currency-converter-widget'),
+                            help: __('Picking a background also picks an accent that goes with it. You can still change the accent below.', 'currency-converter-widget')
+                        },
+                            el(ColorPalette, {
+                                colors: designSwatches,
+                                value: attributes.bg ? '#' + attributes.bg.replace('#', '') : undefined,
+                                onChange: function(value) {
+                                    const bg = (value || '').replace(/[^0-9a-fA-F]/g, '').toLowerCase().slice(0, 6);
+                                    const next = { bg: bg };
+                                    if (bg.length === 6) {
+                                        const current = /^[0-9a-f]{6}$/.test(attributes.accent || '') ? attributes.accent : '';
+                                        const chosen = current && current !== '2563eb' && current !== autoAccents[props.clientId];
+                                        if (!chosen || contrast('#' + current, '#' + bg) < 3) {
+                                            next.accent = suggestAccent(bg, themePalette()).slice(1);
+                                            autoAccents[props.clientId] = next.accent;
+                                        }
+                                    }
+                                    setAttributes(next);
+                                }
+                            })
+                        ),
+                        designStyles.includes(attributes.style) && el(BaseControl, {
+                            label: __('Text', 'currency-converter-widget'),
+                            help: __('Clear it to pick dark or white text automatically.', 'currency-converter-widget')
+                        },
+                            el(ColorPalette, {
+                                colors: textSwatches,
+                                value: /^[0-9a-fA-F]{6}$/.test((attributes.textColor || '').replace('#', '')) ? '#' + attributes.textColor.replace('#', '') : undefined,
+                                onChange: function(value) {
+                                    const hex = (value || '').replace(/[^0-9a-fA-F]/g, '').toLowerCase().slice(0, 6);
+                                    setAttributes({ textColor: hex.length === 6 ? hex : 'auto' });
+                                }
+                            })
+                        ),
+                        designStyles.includes(attributes.style) && el(SelectControl, {
+                            label: __('Corners', 'currency-converter-widget'),
+                            value: attributes.radius === undefined ? 12 : attributes.radius,
+                            options: radiusOptions,
+                            onChange: function(value) {
+                                setAttributes({ radius: parseInt(value, 10) || 0 });
+                            }
+                        }),
+                        designStyles.includes(attributes.style) && el(SelectControl, {
+                            label: __('Font', 'currency-converter-widget'),
+                            value: attributes.font || 'sans',
+                            options: fontOptions,
+                            onChange: function(value) {
+                                setAttributes({ font: value });
+                            }
+                        }),
+                        designStyles.includes(attributes.style) && el(ToggleControl, {
+                            label: __('Shadow', 'currency-converter-widget'),
+                            checked: !!attributes.shadow,
+                            onChange: function(value) {
+                                setAttributes({ shadow: value });
+                            }
+                        }),
+                        designStyles.includes(attributes.style) && el(ToggleControl, {
+                            label: __('Border', 'currency-converter-widget'),
+                            checked: !!attributes.border,
+                            onChange: function(value) {
+                                setAttributes({ border: value });
+                            }
+                        }),
+                        gradientStyles.includes(attributes.style) && el(ToggleControl, {
+                            label: __('Gradient', 'currency-converter-widget'),
+                            checked: !!attributes.gradient,
+                            onChange: function(value) {
+                                setAttributes({ gradient: value });
+                            }
+                        }),
+                        !designStyles.includes(attributes.style) && el(SelectControl, {
                             label: __('Theme', 'currency-converter-widget'),
                             value: attributes.theme,
                             options: themeOptions,
@@ -760,7 +992,7 @@
 
                     // Display Options Panel
                     el(PanelBody, { title: __('Display Options', 'currency-converter-widget'), initialOpen: false },
-                        el(ToggleControl, {
+                        !designStyles.includes(attributes.style) && el(ToggleControl, {
                             label: __('Show Flags', 'currency-converter-widget'),
                             checked: attributes.showFlags,
                             onChange: function(value) {
@@ -794,7 +1026,7 @@
                             }
                         }),
                         // Currency Display Format toggle
-                        el(ToggleControl, {
+                        !designStyles.includes(attributes.style) && el(ToggleControl, {
                             label: __('Show Currency Symbol', 'currency-converter-widget'),
                             help: __('Display currency symbol instead of ISO code', 'currency-converter-widget'),
                             checked: attributes.currencyDisplayMode === 'symbol',
@@ -843,10 +1075,10 @@
                         el('iframe', {
                             src: embedUrl,
                             width: dimensions.width,
-                            height: dimensions.height, // Match the widget's real size (same as the published page)
+                            height: designPreviewHeight(attributes) || dimensions.height, // Match the widget's real size (same as the published page)
                             frameBorder: '0',
                             scrolling: 'no',
-                            style: {
+                            style: designStyles.includes(attributes.style) ? { border: 'none', maxWidth: '100%' } : {
                                 border: 'none',
                                 borderRadius: '8px',
                                 boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1)'

@@ -1,1192 +1,1514 @@
-# Dutch translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-08 23:56+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Dutch\n"
-"Language: nl_NL\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 Dagen"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 Dagen"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 Dagen"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 Dagen"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Valuta Converter"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Toon een valuta converter widget met live wisselkoersen."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "valuta"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "converter"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "wissel"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "koersen"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "geld"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Valuta's"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Valutaselectie Vergrendelen"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Voorkom dat gebruikers valuta's wijzigen"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Voorinstelling"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Aangepaste valuta's (komma-gescheiden)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "bijv., EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "bijv., USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Standaardperiode"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Kies je een achtergrond, dan wordt er automatisch een bijpassende accentkleur gekozen. Je kunt de accentkleur hieronder nog aanpassen."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Maak dit leeg om automatisch donkere of witte tekst te kiezen."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Taal"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Toon vlaggen"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Toon labels"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Toon \"Van\" en \"Naar\" labels boven de valutakeuzelijsten"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Toon wisselknop"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Klikbare branding"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Maak \"Powered by Currency.Wiki\" klikbaar"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Toon valutateken"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Toon valutateken in plaats van ISO-code"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Voeg een mooie, aanpasbare valuta converter widget toe aan je WordPress-site. Real-time wisselkoersen, 16 widget-stijlen, 170+ valuta's. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Valuta Converter Widget"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Instellingen"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Voeg een mooie, aanpasbare valuta converter widget toe aan je WordPress-site. Real-time wisselkoersen, 11 widget-stijlen, 170+ valuta's. Aangedreven door Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Valuta Kit"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
-msgstr "Valuta Converter"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Help & Ondersteuning"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Toon een valuta converter widget met live wisselkoersen."
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Krijg hulp met Currency Kit"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "valuta"
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Documentatie"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "converter"
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Leer hoe je Currency Kit kunt gebruiken om mooie valuta-converter widgets aan je WordPress-site toe te voegen."
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "wissel"
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Gebruik de <strong>[currencywiki_converter]</strong> shortcode om widgets aan berichten en pagina's toe te voegen"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "koersen"
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Pas de widgetstijl, het thema en de kleuren aan vanuit het Dashboard"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "geld"
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Gebruik de Currency Kit-blok in de Gutenberg-editor voor visuele bewerking"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Kopieer de embedcode om op externe websites te gebruiken"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Veelgestelde Vragen"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Hoe voeg ik een valuta-converter toe aan mijn pagina?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Gebruik de shortcode [currencywiki_converter] of voeg het Currency Kit-blok toe in de Gutenberg-editor."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Kan ik de kleuren van de widget aanpassen?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Ja! Ga naar Currency Kit → Dashboard en selecteer je gewenste accentkleur uit de kleurenpalet."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Hoe vaak worden de wisselkoersen bijgewerkt?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Wisselkoersen worden in realtime bijgewerkt vanuit de Currency.Wiki API."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Heb je meer hulp nodig?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Neem contact op met ons ondersteuningsteam of bezoek onze documentatie voor meer informatie."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Krijg Ondersteuning"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Instellingen"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Toon valuta-converter in je zijbalk. (Legacy V2 widget - overweeg om in plaats daarvan de Gutenberg-blok te gebruiken)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Valuta Converter Widget (Legacy)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Legacy Widget"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "Dit is een legacy V2 widget. Voor meer functies en betere aanpassing, gebruik de nieuwe Valuta Converter-blok in de Gutenberg-editor."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Titel:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Van Valuta:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "Naar Valuta:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Geavanceerde Instellingen"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
+msgstr "Valuta-converter"
+
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Sluit valuta-converter"
+
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Open valuta-converter"
+
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Gekopieerd"
+
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Kopiëren"
+
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Je hebt geen toestemming om dit te doen."
+
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Je valuta-converter staat nog niet op je site."
+
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Voeg hem met één klik toe: als zwevende knop op elke pagina, onder je blogberichten of in je zijbalk."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Kies waar hij verschijnt"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Ik voeg hem zelf toe"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Je mag dat niet doen."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Bedankt voor het gebruiken van Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Als het nuttig is geweest op je site, helpt een korte review op WordPress.org andere site-eigenaren het te vinden. Het kost ongeveer een minuut."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Laat een review achter"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Misschien later"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Ik heb het al gedaan"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Stel je vraag op het supportforum"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Iets werkt niet?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Je valuta-converter is actief."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "Hij is toegevoegd aan het widgetgebied dat je hebt gekozen; verplaats of verwijder hem onder Weergave → Widgets."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Je instellingen zijn opgeslagen."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Voeg het Valuta Converter-blok toe aan een pagina, of plak de onderstaande shortcode."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Bekijk je site"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Zet een zwevende knop aan of toon hem onder je berichten bij 'Waar hij verschijnt' hieronder, of voeg het blok toe aan een pagina."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Verbergen"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Er ontbreekt een functie die ik nodig heb"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Het past niet bij het ontwerp van mijn site"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Het lukte me niet om hem toe te voegen aan mijn site"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Het werkte niet of gaf een foutmelding"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Ik wilde de prijzen van mijn winkel omrekenen, niet een converter tonen"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Ik deactiveer hem alleen tijdelijk"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Iets anders"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Voordat je gaat, wat was de reden voor deactiveren?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Eén klik helpt ons verbeteren. Dit is optioneel."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Wil je nog iets toevoegen? (optioneel)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Welk onderdeel, of hoe zou het eruit moeten zien?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Als je verzendt, deel je je antwoord, hoe lang de plugin geïnstalleerd was, of de converter op je site stond, en je plugin-, WordPress- en sitetaalversies met Currency.Wiki. Geen siteadres, e-mail of persoonlijke gegevens."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Verzenden en deactiveren"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Overslaan en deactiveren"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Annuleren"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Bezig met deactiveren…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Bedankt voor het gebruiken van Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Mooie valuta-converterwidgets voor WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Installatiegids"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Geavanceerde bouwer"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Widget Stijl"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Valuta's"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Nieuw"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Grafiek Instellingen"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Uiterlijk"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Weergave Opties"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Nummerformaat"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Stijl"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Compact"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Mini"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Vierkant"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Lang"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Inline"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Mini Grafiek"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Mini + Grafiek"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Multi-Converter"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Multi Uitbreidbaar"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Multi Vast"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Wisselkoersen"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Wisselkoersen + Klassiek"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Wisselkoersen - Compact"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Compacte Koersen"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Koersenweergave"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Grafieken Weergeven"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Grafieken Weergeven - Compact"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Compacte Koersenweergave"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Hoge Zijbalk + Klassiek"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Grootte"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Klein"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Gemiddeld"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Groot"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Aangepast"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Standaard"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Breedte (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Hoogte (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Aangepaste Afmetingen"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Breedte (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Hoogte (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Valuta-instellingen"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Van Valuta"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "Naar Valuta"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Standaard Bedrag"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Valutaselectie Vergrendelen"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Valuta's vergrendelen (gebruikers kunnen niet wijzigen)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Voorkom dat gebruikers valuta's wijzigen"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Valuta's Weergeven"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Voorinstelling"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "Top 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "Top 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "Top 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Alle Valuta's"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Alle (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Alle"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Max 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Aangepaste valuta's (komma-gescheiden)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "Top 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "bijv., EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "Top 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "bijv., USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Aangepast"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Selecteer tot 10 valuta's."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Alle"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Max 10 valuta's voor Multi-Converter"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Valuta-dropdown toevoegen"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Dropdownmenu-valuta's"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Valuta's beschikbaar in \\"+ Valuta toevoegen\\" dropdown"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "Top 3 (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Meest populaire valuta's"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Meest populaire valuta's: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Zoek valuta's..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d valuta's beschikbaar"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Selecteer tot 10 valuta's."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Valuta-dropdown toevoegen"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Valuta's beschikbaar in \"+ Valuta toevoegen\" dropdown"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "Top 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Alle (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "Top 10 valuta's: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "Top 20 valuta's inclusief BRL, KRW, SGD, HKD, NZD, enz."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Alle 170+ valuta's met zoekfunctionaliteit"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Aangepaste selectie van valuta's"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Standaardperiode"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Dropdownmenu-valuta's"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Periode"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Meest populaire valuta's: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 Dagen"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Uiterlijk"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 Dagen"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 Dagen"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 Dagen"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Thema"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Licht"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Donker"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Automatisch"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Automatisch (Systeem)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Automatisch (Browser)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Accentkleur"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Taal"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Aangepaste kleur"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Widgettaal"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Toon vlaggen"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Kies de kleuren van je site. Randen, zachtere tekst en knoptekst worden hierop afgestemd zodat alles leesbaar blijft."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Achtergrond"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Kleuren uit je thema"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "Uit je thema:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Kies je een achtergrond, dan wordt er automatisch een bijpassende accentkleur gekozen. Je kunt de accentkleur hierboven nog aanpassen."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Tekst"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Automatisch"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Automatisch kiest donkere of witte tekst, afhankelijk van wat het beste leesbaar is op je achtergrond."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Hoeken"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Vierkant"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Zacht"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Rond"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Extra rond"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Lettertype"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Strakke schreefloze letter"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Schreefletter"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Afgerond"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Lettertype van mijn site"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Gebruikt op je pagina's. Deze preview toont het schreefloze lettertype."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Schaduw"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Rand"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Verloop"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Weergave Opties"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Toon landvlaggen"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Toon labels"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Toon labels (Van/Naar)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Toon \\"Van\\" en \\"Naar\\" labels boven de valutakeuzelijsten"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Toon wisselknop"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Toon wisselknop"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Toon branding"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Toon branding"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Klikbare branding"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Maak \\"Powered by Currency.Wiki\\" klikbaar"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Toon \\"Powered by Currency.Wiki\\" link"
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Powered by Currency.Wiki\" wordt altijd weergegeven. Als u deze optie uitschakelt, wordt alleen de klikbare link verwijderd."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Toon valutateken"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Toon valutateken in plaats van ISO-code"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Valutaweergaveformaat"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO-code"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Symbool"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Kies hoe valuta in de widget worden weergegeven. ISO-codes (USD, EUR) zijn universeel, terwijl symbolen ($, €) misschien bekender zijn voor gebruikers."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Toon \"Powered by Currency.Wiki\" link"
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Powered by Currency.Wiki\" wordt altijd weergegeven. Als u deze optie uitschakelt, wordt alleen de klikbare link verwijderd."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Nummerformaat"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Automatisch (Browser)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Decimalen"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1.234,56 (VS)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Grafiek Instellingen"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "VS (1.234,56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Periode"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (EU)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "EU (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (Frans)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Frans (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (Indiaans)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "Indiase (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Instellingen voor de valuta-converter-widget"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Mooie valuta-converterwidgets voor WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Geavanceerde bouwer"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Documentatie"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Valuta-instellingen"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Snelle startvoorkeuren"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Eenvoudig"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Minimaal"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Zijbalk"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Meerdere valuta"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Grafiek"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Vergrendel valuta-selectie"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Toon valutavlaggen"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Toon valutalabels"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Merklink inschakelen"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Instellingen opslaan"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Live voorbeeld"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Waar het verschijnt"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Drijvende knop op elke pagina"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Een ronde knop in de hoek die de converter opent. Gebruikt de bovenstaande instellingen."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Rechts onder"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Links onder"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Afstand vanaf onderkant"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Afstand vanaf zijkant"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Verplaats omhoog als het een chatknop of cookiebanner bedekt."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Voorbeeld van de knop op je pagina's. Klik om de converter te proberen."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Onder elk blogbericht"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Berichten die de converter al bevatten worden overgeslagen."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Alleen berichten"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Berichten en pagina's"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Toevoegen aan een widgetgebied"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Voegt het één keer toe. Je kunt het later verplaatsen of verwijderen via Weergave → Widgets."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Kies een widgetgebied"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Plaatsing opslaan"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Voor een enkele pagina, gebruik de onderstaande shortcode of blok."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Shortcode"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Kopiëren"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Gekopieerd!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Kopieer deze shortcode en plak deze in een bericht, pagina of widgetgebied:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Thema-compatibiliteit:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Sommige WordPress-thema's kunnen conflicteren met het widgetscript. Als je weergaveproblemen ondervindt, probeer dan de iframe-modus:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Iframe-beperkingen:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Dropdown-menu's bevinden zich binnen het widgetgebied"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Lange valutalijsten kunnen scrollen binnen de widget vereisen"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Het beste geschikt voor vergrendelde valutatonen of kijker-stijl widgets"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Het beste geschikt voor vergrendelde valuta of kijker-stijl widgets"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Shortcode-voorbeelden"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Basis:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Korte alias:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Aangepaste valuta's:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Donker thema:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Mini-stijl:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "Met grafiek:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Insluitcode (Externe Sites)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Voor insluiten op niet-WordPress-websites (HTML, Shopify, Wix, enz.), gebruik de onderstaande code:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Script (Aanbevolen)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Fallback)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Script Insluiten (Aanbevolen)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Volledig functionele widget met dropdown-menu's die voor de omringende inhoud worden weergegeven. Het beste voor interactieve valutaselectie."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe Insluiten (Fallback Optie)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Gebruik dit als de scriptinsluiting conflicten met uw website veroorzaakt. Werkt in een geïsoleerde sandbox."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Beperkingen:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Lange valutalijsten vereisen scrollen binnen de widget"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Het beste geschikt voor vergrendelde valuta of kijker-stijl widgets"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Gutenberg Blok"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "U kunt de widget ook toevoegen met de Gutenberg blokeditor:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Open de blokeditor in een bericht of pagina"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Klik op de + knop om een nieuw blok toe te voegen"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "Zoek naar \\"Valuta Converter\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "Zoek naar \"Valuta Converter\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Configureer de widget in de zijbalk van de blokinstellingen"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Hulp Nodig?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Bezoek onze documentatie of neem contact op met de ondersteuning voor hulp."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Bekijk Documentatie"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Geniet u van de Valuta Converter Widget?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Uw feedback helpt ons verbeteren! Het kost maar een moment."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Beoordeel Nu"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Misschien Later"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Afwijzen"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Help & Ondersteuning"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Krijg hulp met Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Leer hoe je Currency Kit kunt gebruiken om mooie valuta-converter widgets aan je WordPress-site toe te voegen."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Gebruik de <strong>[currencywiki_converter]</strong> shortcode om widgets aan berichten en pagina's toe te voegen"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Pas de widgetstijl, het thema en de kleuren aan vanuit het Dashboard"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Gebruik de Currency Kit-blok in de Gutenberg-editor voor visuele bewerking"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Kopieer de embedcode om op externe websites te gebruiken"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Veelgestelde Vragen"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Hoe voeg ik een valuta-converter toe aan mijn pagina?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Gebruik de shortcode [currencywiki_converter] of voeg het Currency Kit-blok toe in de Gutenberg-editor."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Kan ik de kleuren van de widget aanpassen?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Ja! Ga naar Currency Kit → Dashboard en selecteer je gewenste accentkleur uit de kleurenpalet."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Hoe vaak worden de wisselkoersen bijgewerkt?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Wisselkoersen worden in realtime bijgewerkt vanuit de Currency.Wiki API."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Heb je meer hulp nodig?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Neem contact op met ons ondersteuningsteam of bezoek onze documentatie voor meer informatie."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Krijg Ondersteuning"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Toon valuta-converter in je zijbalk. (Legacy V2 widget - overweeg om in plaats daarvan de Gutenberg-blok te gebruiken)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Valuta Converter Widget (Legacy)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Legacy Widget"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "Dit is een legacy V2 widget. Voor meer functies en betere aanpassing, gebruik de nieuwe Valuta Converter-blok in de Gutenberg-editor."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Titel:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Van Valuta:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "Naar Valuta:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Geavanceerde Instellingen"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Bedrag"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Van"
-
-#: Widget Frontend
-msgid "To"
-msgstr "Naar"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Resultaat"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Wissel Valuta's"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Aangedreven door Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Valuta toevoegen"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count van :max valuta's"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Laatst bijgewerkt:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7D"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14D"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30D"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90D"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "POPULAIR"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Zoek valuta..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Verwijderen"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Engels"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Spaans"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Frans"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Duits"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Italiaans"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Portugees"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Portugees (Brazilië)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Russisch"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Japans"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Chinees"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Chinees (Vereenvoudigd)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Chinees (Traditioneel)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Arabisch"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Hindi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Bengaals"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Koreaans"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Nederlands"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Pools"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Turks"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "Vietnamees"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "Thais"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "Indonesisch"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "Maleis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "Oekraïens"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "Tsjechisch"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "Grieks"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "Hebreeuws"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "Hongaars"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "Roemeens"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "Zweeds"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "Deens"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "Fins"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "Noors"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "Slowaaks"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "Bulgaars"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "Kroatisch"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "Servisch"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "Sloveens"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "Filipijns"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "Afrikaans"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "Amhaars"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "Bosnisch"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "Birmaans"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "Estisch"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "Georgisch"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "IJslands"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "Iers"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "Kazachs"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "Khmer"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "Letsisch"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "Litouws"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "Maltees"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "Mongools"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "Nepalees"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "Perzisch"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "Singalees"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "Swahili"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "Tamil"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "Telugu"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "Urdu"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "Oezbeeks"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "Armeens"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Live voorbeeld"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Alle widgetstijlen — Live preview"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Elke stijl met live koersen, die hier direct in je browser worden bijgewerkt. Elke preview gebruikt een andere accentkleur zodat je kunt zien hoe elke kleur eruitziet — kies je eigen kleur hierboven bij Weergave."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Deze tekstkleur kan moeilijk leesbaar zijn op deze achtergrond."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Het accent lijkt op de achtergrond, dus resultaten gebruiken de tekstkleur."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "Blauw"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "Groen"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "Paars"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "Rood"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "Groen"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "Oranje"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "Rood"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "Roze"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "Leisteen"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "Roze"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Stel je valuta converter in"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Stel je converter in in drie stappen"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Voortgang van de installatie"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Stijl"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Uiterlijk"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Kies een stijl"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Je kunt dit altijd aanpassen. De live preview toont je keuze met echte koersen."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Laat het aansluiten bij je site"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Volg apparaat van bezoeker"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Accentkleur"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "De eerste kleuren komen uit je thema."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Omzetten van"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Omzetten naar"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Bezoekers kunnen nog steeds kiezen uit 170+ valuta's. Meer opties (taal, getalnotatie, grafiekperiode) vind je op de instellingenpagina."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Waar moet het verschijnen?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Kies één of meer. Je kunt deze later uitschakelen op de instellingenpagina."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Een kleine ronde knop in de hoek. Bezoekers tikken om de converter te openen."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Toont aan het einde van de berichttekst. Berichten die de converter al bevatten worden overgeslagen."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "In een widgetgebied"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Voegt het één keer toe aan het gekozen gebied, zoals je zijbalk of voettekst."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Widgetgebied"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Niet toevoegen aan een widgetgebied"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "Op een specifieke pagina"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "Voeg in de editor het “Valuta Converter” blok toe, of plak deze shortcode:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Setup overslaan"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Terug"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Volgende"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Setup voltooien"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Live preview"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Widgetvoorbeeld"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Geniet u van de Valuta Converter Widget?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Uw feedback helpt ons verbeteren! Het kost maar een moment."
+
+#~ msgid "Rate Now"
+#~ msgstr "Beoordeel Nu"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Misschien Later"
+
+#~ msgid "Dismiss"
+#~ msgstr "Afwijzen"
+
+#~ msgid "Compact"
+#~ msgstr "Compact"
+
+#~ msgid "Mini"
+#~ msgstr "Mini"
+
+#~ msgid "Tall"
+#~ msgstr "Lang"
+
+#~ msgid "Inline"
+#~ msgstr "Inline"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Mini Grafiek"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Mini + Grafiek"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Multi-Converter"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Multi Uitbreidbaar"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Multi Vast"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Wisselkoersen"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Wisselkoersen + Klassiek"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Wisselkoersen - Compact"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Compacte Koersen"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Koersenweergave"
+
+#~ msgid "Display Charts"
+#~ msgstr "Grafieken Weergeven"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Grafieken Weergeven - Compact"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Compacte Koersenweergave"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Hoge Zijbalk + Klassiek"
+
+#~ msgid "Small"
+#~ msgstr "Klein"
+
+#~ msgid "Medium"
+#~ msgstr "Gemiddeld"
+
+#~ msgid "Large"
+#~ msgstr "Groot"
+
+#~ msgid "Default"
+#~ msgstr "Standaard"
+
+#~ msgid "All Currencies"
+#~ msgstr "Alle Valuta's"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Max 10 valuta's voor Multi-Converter"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "Top 3 (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Automatisch (Systeem)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Toon branding"
+
+#~ msgid "Show branding"
+#~ msgstr "Toon branding"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1.234,56 (VS)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "VS (1.234,56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (EU)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "EU (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (Frans)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Frans (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (Indiaans)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "Indiase (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Instellingen voor de valuta-converter-widget"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Snelle startvoorkeuren"
+
+#~ msgid "Simple"
+#~ msgstr "Eenvoudig"
+
+#~ msgid "Minimal"
+#~ msgstr "Minimaal"
+
+#~ msgid "Sidebar"
+#~ msgstr "Zijbalk"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Meerdere valuta"
+
+#~ msgid "Chart"
+#~ msgstr "Grafiek"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Vergrendel valuta-selectie"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Toon valutavlaggen"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Toon valutalabels"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Merklink inschakelen"
+
+#~ msgid "Amount"
+#~ msgstr "Bedrag"
+
+#~ msgid "From"
+#~ msgstr "Van"
+
+#~ msgid "To"
+#~ msgstr "Naar"
+
+#~ msgid "Result"
+#~ msgstr "Resultaat"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Wissel Valuta's"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Aangedreven door Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Valuta toevoegen"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count van :max valuta's"
+
+#~ msgid "Last updated:"
+#~ msgstr "Laatst bijgewerkt:"
+
+#~ msgid "7D"
+#~ msgstr "7D"
+
+#~ msgid "14D"
+#~ msgstr "14D"
+
+#~ msgid "30D"
+#~ msgstr "30D"
+
+#~ msgid "90D"
+#~ msgstr "90D"
+
+#~ msgid "POPULAR"
+#~ msgstr "POPULAIR"
+
+#~ msgid "Search currency..."
+#~ msgstr "Zoek valuta..."
+
+#~ msgid "Remove"
+#~ msgstr "Verwijderen"
+
+#~ msgid "English"
+#~ msgstr "Engels"
+
+#~ msgid "Spanish"
+#~ msgstr "Spaans"
+
+#~ msgid "French"
+#~ msgstr "Frans"
+
+#~ msgid "German"
+#~ msgstr "Duits"
+
+#~ msgid "Italian"
+#~ msgstr "Italiaans"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portugees"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Portugees (Brazilië)"
+
+#~ msgid "Russian"
+#~ msgstr "Russisch"
+
+#~ msgid "Japanese"
+#~ msgstr "Japans"
+
+#~ msgid "Chinese"
+#~ msgstr "Chinees"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Chinees (Vereenvoudigd)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Chinees (Traditioneel)"
+
+#~ msgid "Arabic"
+#~ msgstr "Arabisch"
+
+#~ msgid "Hindi"
+#~ msgstr "Hindi"
+
+#~ msgid "Bengali"
+#~ msgstr "Bengaals"
+
+#~ msgid "Korean"
+#~ msgstr "Koreaans"
+
+#~ msgid "Dutch"
+#~ msgstr "Nederlands"
+
+#~ msgid "Polish"
+#~ msgstr "Pools"
+
+#~ msgid "Turkish"
+#~ msgstr "Turks"
+
+#~ msgid "Vietnamese"
+#~ msgstr "Vietnamees"
+
+#~ msgid "Thai"
+#~ msgstr "Thais"
+
+#~ msgid "Indonesian"
+#~ msgstr "Indonesisch"
+
+#~ msgid "Malay"
+#~ msgstr "Maleis"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Oekraïens"
+
+#~ msgid "Czech"
+#~ msgstr "Tsjechisch"
+
+#~ msgid "Greek"
+#~ msgstr "Grieks"
+
+#~ msgid "Hebrew"
+#~ msgstr "Hebreeuws"
+
+#~ msgid "Hungarian"
+#~ msgstr "Hongaars"
+
+#~ msgid "Romanian"
+#~ msgstr "Roemeens"
+
+#~ msgid "Swedish"
+#~ msgstr "Zweeds"
+
+#~ msgid "Danish"
+#~ msgstr "Deens"
+
+#~ msgid "Norwegian"
+#~ msgstr "Noors"
+
+#~ msgid "Slovak"
+#~ msgstr "Slowaaks"
+
+#~ msgid "Bulgarian"
+#~ msgstr "Bulgaars"
+
+#~ msgid "Croatian"
+#~ msgstr "Kroatisch"
+
+#~ msgid "Serbian"
+#~ msgstr "Servisch"
+
+#~ msgid "Slovenian"
+#~ msgstr "Sloveens"
+
+#~ msgid "Filipino"
+#~ msgstr "Filipijns"
+
+#~ msgid "Afrikaans"
+#~ msgstr "Afrikaans"
+
+#~ msgid "Amharic"
+#~ msgstr "Amhaars"
+
+#~ msgid "Bosnian"
+#~ msgstr "Bosnisch"
+
+#~ msgid "Burmese"
+#~ msgstr "Birmaans"
+
+#~ msgid "Estonian"
+#~ msgstr "Estisch"
+
+#~ msgid "Georgian"
+#~ msgstr "Georgisch"
+
+#~ msgid "Icelandic"
+#~ msgstr "IJslands"
+
+#~ msgid "Irish"
+#~ msgstr "Iers"
+
+#~ msgid "Kazakh"
+#~ msgstr "Kazachs"
+
+#~ msgid "Khmer"
+#~ msgstr "Khmer"
+
+#~ msgid "Latvian"
+#~ msgstr "Letsisch"
+
+#~ msgid "Lithuanian"
+#~ msgstr "Litouws"
+
+#~ msgid "Maltese"
+#~ msgstr "Maltees"
+
+#~ msgid "Mongolian"
+#~ msgstr "Mongools"
+
+#~ msgid "Nepali"
+#~ msgstr "Nepalees"
+
+#~ msgid "Persian"
+#~ msgstr "Perzisch"
+
+#~ msgid "Sinhala"
+#~ msgstr "Singalees"
+
+#~ msgid "Swahili"
+#~ msgstr "Swahili"
+
+#~ msgid "Tamil"
+#~ msgstr "Tamil"
+
+#~ msgid "Telugu"
+#~ msgstr "Telugu"
+
+#~ msgid "Urdu"
+#~ msgstr "Urdu"
+
+#~ msgid "Uzbek"
+#~ msgstr "Oezbeeks"
+
+#~ msgid "Armenian"
+#~ msgstr "Armeens"

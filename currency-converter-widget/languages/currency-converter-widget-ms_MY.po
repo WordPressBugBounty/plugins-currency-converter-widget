@@ -1,1192 +1,1514 @@
-# Malay translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:28+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Malay\n"
-"Language: ms_MY\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 Hari"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 Hari"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 Hari"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 Hari"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Penukar Mata Wang"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Paparkan widget penukar mata wang dengan kadar pertukaran langsung."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "mata wang"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "penukar"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "pertukaran"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "kadar"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "wang"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Mata Wang"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Kunci Pemilihan Mata Wang"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Halang pengguna daripada mengubah mata wang"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Pra Tetap"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Mata Wang Tersuai (pisahkan dengan koma)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "cth., EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "cth., USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Tempoh Lalai"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Memilih latar belakang juga akan memilih aksen yang sepadan. Anda masih boleh menukar aksen di bawah."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Kosongkan untuk memilih teks gelap atau putih secara automatik."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Bahasa"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Tunjukkan Bendera"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Tunjukkan Label"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Tunjukkan label \"Dari\" dan \"Kepada\" di atas dropdown mata wang"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Tunjukkan Butang Tukar"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Penjenamaan Boleh Diklik"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Jadikan \"Dikuasakan oleh Currency.Wiki\" boleh diklik"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Tunjukkan Simbol Mata Wang"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Paparkan simbol mata wang dan bukannya kod ISO"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Tambahkan widget penukar mata wang yang cantik dan boleh disesuaikan ke laman WordPress anda. Kadar pertukaran masa nyata, 16 gaya widget, 170+ mata wang. Dikuasakan oleh Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Widget Penukar Mata Wang"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Tetapan"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Tambahkan widget penukar mata wang yang cantik dan boleh disesuaikan ke laman WordPress anda. Kadar pertukaran masa nyata, 11 gaya widget, 170+ mata wang. Dikuasakan oleh Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Kit Mata Wang"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
-msgstr "Penukar Mata Wang"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Bantuan & Sokongan"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Paparkan widget penukar mata wang dengan kadar pertukaran langsung."
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Dapatkan bantuan dengan Currency Kit"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "mata wang"
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Dokumentasi"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "penukar"
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Ketahui cara menggunakan Currency Kit untuk menambah widget penukar mata wang yang cantik ke laman WordPress anda."
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "pertukaran"
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Gunakan shortcode <strong>[currencywiki_converter]</strong> untuk menambah widget ke pos dan halaman"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "kadar"
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Sesuaikan gaya widget, tema, dan warna dari Papan Pemuka"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "wang"
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Gunakan blok Currency Kit dalam editor Gutenberg untuk penyuntingan visual"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Salin kod embed untuk digunakan di laman web luar"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Soalan Lazim"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Bagaimana saya menambah penukar mata wang ke halaman saya?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Gunakan shortcode [currencywiki_converter] atau tambahkan blok Currency Kit dalam editor Gutenberg."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Bolehkah saya menyesuaikan warna widget?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Ya! Pergi ke Currency Kit → Papan Pemuka dan pilih warna aksen pilihan anda dari palet warna."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Seberapa kerap kadar pertukaran dikemas kini?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Kadar pertukaran dikemas kini secara masa nyata dari API Currency.Wiki."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Perlu Lebih Banyak Bantuan?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Hubungi pasukan sokongan kami atau lawati dokumentasi kami untuk maklumat lanjut."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Dapatkan Sokongan"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Tetapan"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Paparkan penukar mata wang di bar sisi anda. (Widget V2 Legacy - pertimbangkan untuk menggunakan blok Gutenberg sebagai ganti)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Widget Penukar Mata Wang (Legacy)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Widget Legacy"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "Ini adalah widget V2 Legacy. Untuk lebih banyak ciri dan penyesuaian yang lebih baik, gunakan blok Penukar Mata Wang yang baru dalam editor Gutenberg."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Tajuk:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Dari Mata Wang:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "Ke Mata Wang:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Tetapan Lanjutan"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
+msgstr "Penukar mata wang"
+
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Tutup penukar mata wang"
+
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Buka penukar mata wang"
+
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Disalin"
+
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Salin"
+
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Anda tidak mempunyai kebenaran untuk melakukan ini."
+
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Penukar mata wang anda belum dipaparkan di laman anda."
+
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Tambah dengan satu klik: butang terapung di setiap halaman, di bawah pos blog anda, atau di bar sisi anda."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Pilih tempat ia dipaparkan"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Saya akan tambah sendiri"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Anda tidak dibenarkan melakukan itu."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Terima kasih kerana menggunakan Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Jika ia berguna di laman anda, ulasan ringkas di WordPress.org membantu pemilik laman lain menemuinya. Ia hanya mengambil masa seminit."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Tinggalkan ulasan"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Mungkin lain kali"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Saya sudah buat"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Tanya di forum sokongan"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Ada masalah?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Penukar mata wang anda kini aktif."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "Ia telah ditambah ke kawasan widget yang anda pilih; alih atau keluarkan di bawah Paparan → Widget."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Tetapan anda telah disimpan."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Tambah blok Penukar Mata Wang ke mana-mana halaman, atau tampal shortcode di bawah."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Lihat laman anda"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Hidupkan butang terapung atau paparkan di bawah pos anda di bawah “Tempat ia dipaparkan” di bawah, atau tambah blok ke mana-mana halaman."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Sembunyi"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Ia tiada ciri yang saya perlukan"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Ia tidak sepadan dengan reka bentuk laman saya"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Saya tidak tahu cara menambahkannya ke laman saya"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Ia tidak berfungsi atau memaparkan ralat"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Saya ingin menukar harga kedai saya, bukan paparkan penukar"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Saya hanya nyahaktifkan seketika"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Lain-lain"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Sebelum anda pergi, apa sebab anda nyahaktifkannya?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Satu klik membantu kami membaiki perkara penting. Ini adalah pilihan."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Ada apa-apa yang ingin anda tambah? (pilihan)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Ciri mana, atau bagaimana rupanya yang anda perlukan?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Menghantar akan berkongsi jawapan anda, berapa lama pemalam dipasang, sama ada penukar ada di laman anda, dan versi pemalam, WordPress serta bahasa laman anda dengan Currency.Wiki. Tiada alamat laman, emel atau maklumat peribadi."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Hantar dan nyahaktifkan"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Langkau dan nyahaktifkan"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Batal"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Menyahtaktifkan…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Terima kasih kerana menggunakan Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Widget penukar mata wang yang cantik untuk WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Panduan tetapan"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Pembina Lanjutan"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Gaya Widget"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Mata Wang"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Baru"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Tetapan Carta"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Penampilan"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Pilihan Paparan"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Format Nombor"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Gaya"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Kompak"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Mini"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Persegi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Tinggi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Dalam Talian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Carta Mini"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Mini + Carta"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Multi-Penukar"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Multi Boleh Diperluas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Multi Tetap"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Kadar Pertukaran"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Kadar Pertukaran + Klasik"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Kadar Pertukaran - Kompak"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Kadar Kompak"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Papar Kadar"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Papar Carta"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Papar Carta - Kompak"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Papar Kadar Kompak"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Sidebar Tinggi + Klasik"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Saiz"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Kecil"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Sederhana"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Besar"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Kustom"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Lazim"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Lebar (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Tinggi (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Dimensi Kustom"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Lebar (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Tinggi (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Tetapan Mata Wang"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Dari Mata Wang"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "Ke Mata Wang"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Jumlah Lazim"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Kunci Pemilihan Mata Wang"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Kunci mata wang (pengguna tidak boleh mengubah)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Halang pengguna daripada mengubah mata wang"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Papar Mata Wang"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Pra Tetap"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "3 Teratas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "10 Teratas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "20 Teratas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Semua Mata Wang"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Semua (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Semua"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Maks 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Mata Wang Tersuai (pisahkan dengan koma)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "3 Teratas"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "cth., EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "10 Teratas"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "cth., USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Kustom"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Pilih sehingga 10 mata wang."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Semua"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Maks 10 mata wang untuk Multi-Penukar"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Tambah Dropdown Mata Wang"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Mata Wang Menu Dropdown"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Mata wang yang tersedia dalam dropdown \\"+ Tambah Mata Wang\\""
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "3 Teratas (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Mata wang paling popular"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Mata wang paling popular: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Cari mata wang..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d mata wang tersedia"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Pilih sehingga 10 mata wang."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Tambah Dropdown Mata Wang"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Mata wang yang tersedia dalam dropdown \"+ Tambah Mata Wang\""
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "20 Teratas"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Semua (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "10 mata wang teratas: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "20 mata wang teratas termasuk BRL, KRW, SGD, HKD, NZD, dll."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Semua 170+ mata wang dengan fungsi carian"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Pemilihan mata wang tersuai"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Tempoh Lalai"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Mata Wang Menu Dropdown"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Tempoh"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Mata wang paling popular: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 Hari"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Penampilan"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 Hari"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 Hari"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 Hari"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Tema"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Cerah"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Gelap"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Auto"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Auto (Sistem)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Auto (Pelayar)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Warna Aksen"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Bahasa"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Warna tersuai"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Bahasa Widget"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Tunjukkan Bendera"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Pilih warna laman anda. Sempadan, teks lembut dan teks butang akan dihasilkan daripada warna ini supaya semuanya kekal mudah dibaca."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Latar belakang"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Warna dari tema anda"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "Dari tema anda:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Memilih latar belakang juga akan memilih aksen yang sepadan. Anda masih boleh menukar aksen di atas."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Teks"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Automatik"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Automatik akan memilih teks gelap atau putih, mana yang lebih jelas pada latar belakang anda."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Penjuru"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Persegi"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Lembut"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Bulat"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Sangat bulat"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Fon"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Sans-serif bersih"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Serif"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Berbucu bulat"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Fon laman saya"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Digunakan pada halaman anda. Pratonton ini memaparkan fon sans-serif."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Bayang"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Sempadan"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Kecerunan"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Pilihan Paparan"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Tunjukkan bendera negara"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Tunjukkan Label"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Tunjukkan label (Dari/Kepada)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Tunjukkan label \\"Dari\\" dan \\"Kepada\\" di atas dropdown mata wang"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Tunjukkan Butang Tukar"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Tunjukkan butang tukar"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Tunjukkan Penjenamaan"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Tunjukkan penjenamaan"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Penjenamaan Boleh Diklik"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Jadikan \\"Dikuasakan oleh Currency.Wiki\\" boleh diklik"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Tunjukkan pautan \\"Dikuasakan oleh Currency.Wiki\\""
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Dikuasakan oleh Currency.Wiki\" akan sentiasa dipaparkan. Menyahaktifkan pilihan ini hanya mengalih keluar pautan yang boleh diklik."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Tunjukkan Simbol Mata Wang"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Paparkan simbol mata wang dan bukannya kod ISO"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Format Paparan Mata Wang"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "Kod ISO"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Simbol"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Pilih cara mata wang dipaparkan dalam widget. Kod ISO (USD, EUR) adalah universal, manakala simbol ($, €) mungkin lebih dikenali oleh pengguna."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Tunjukkan pautan \"Dikuasakan oleh Currency.Wiki\""
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Dikuasakan oleh Currency.Wiki\" akan sentiasa dipaparkan. Menyahaktifkan pilihan ini hanya mengalih keluar pautan yang boleh diklik."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Format Nombor"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Auto (Pelayar)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Tempat Perpuluhan"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (AS)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Tetapan Carta"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "AS (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Tempoh"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (EU)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "EU (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (Perancis)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Perancis (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (India)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "India (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Tetapan Widget Penukar Mata Wang"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Widget penukar mata wang yang cantik untuk WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Pembina Lanjutan"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Dokumentasi"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Tetapan Mata Wang"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Preset Permulaan Pantas"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Ringkas"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Minimal"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Bar Sisi"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Multi-Mata Wang"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Carta"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Kunci pemilihan mata wang"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Tunjukkan bendera mata wang"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Tunjukkan label mata wang"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Aktifkan pautan penjenamaan"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Simpan Tetapan"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Pratonton Langsung"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Tempat ia dipaparkan"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Butang terapung di setiap halaman"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Butang bulat di penjuru yang membuka penukar. Menggunakan tetapan di atas."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Bawah kanan"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Bawah kiri"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Jarak dari bawah"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Jarak dari sisi"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Alihkan ke atas jika ia menutupi butang chat atau sepanduk kuki."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Pratonton butang di halaman anda. Klik untuk cuba penukar."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Di bawah setiap pos blog"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Pos yang sudah mengandungi penukar akan diabaikan."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Pos sahaja"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Pos dan halaman"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Tambah ke kawasan widget"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Akan ditambah sekali. Alih atau buang kemudian di bawah Penampilan → Widget."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Pilih kawasan widget"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Simpan penempatan"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Untuk satu halaman, gunakan shortcode atau blok di bawah."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Kod Pendek"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Salin"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Disalin!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Salin kod pendek ini dan tampal ke dalam mana-mana pos, halaman, atau kawasan widget:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Keserasian Tema:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Beberapa tema WordPress mungkin bertentangan dengan skrip widget. Jika anda mengalami masalah paparan, cuba gunakan mod iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Had Iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Menu dropdown terdapat dalam kawasan widget"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Senarai mata wang yang panjang mungkin memerlukan skrol dalam widget"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Paling sesuai untuk paparan mata wang yang dikunci atau widget gaya penonton"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Paling sesuai untuk mata wang yang dikunci atau widget gaya penonton"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Contoh Kod Pendek"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Asas:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Alias pendek:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Mata wang tersuai:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Tema gelap:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Gaya mini:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "Dengan carta:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Kod Semat (Laman Luar)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Untuk disematkan di laman web bukan WordPress (HTML, Shopify, Wix, dll.), gunakan kod di bawah:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Skrip (Disyorkan)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Pilihan Sandaran)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Semat Skrip (Disyorkan)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Widget penuh ciri dengan menu dropdown yang dipaparkan di hadapan kandungan sekeliling. Terbaik untuk pemilihan mata wang interaktif."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Semat Iframe (Pilihan Sandaran)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Gunakan ini jika semat skrip menyebabkan konflik dengan laman web anda. Berfungsi dalam sandbox terpencil."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Had:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Senarai mata wang yang panjang memerlukan skrol dalam widget"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Paling sesuai untuk mata wang yang dikunci atau widget gaya penonton"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Blok Gutenberg"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Anda juga boleh menambah widget menggunakan editor blok Gutenberg:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Buka editor blok dalam mana-mana pos atau halaman"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Klik butang + untuk menambah blok baru"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "Cari \\"Penukar Mata Wang\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "Cari \"Penukar Mata Wang\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Konfigurasikan widget dalam bar sisi tetapan blok"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Perlu Bantuan?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Lawati dokumentasi kami atau hubungi sokongan untuk bantuan."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Lihat Dokumentasi"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Menikmati Widget Penukar Mata Wang?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Maklum balas anda membantu kami memperbaiki! Ia hanya mengambil masa seketika."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Beri Penilaian Sekarang"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Mungkin Nanti"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Tolak"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Bantuan & Sokongan"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Dapatkan bantuan dengan Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Ketahui cara menggunakan Currency Kit untuk menambah widget penukar mata wang yang cantik ke laman WordPress anda."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Gunakan shortcode <strong>[currencywiki_converter]</strong> untuk menambah widget ke pos dan halaman"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Sesuaikan gaya widget, tema, dan warna dari Papan Pemuka"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Gunakan blok Currency Kit dalam editor Gutenberg untuk penyuntingan visual"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Salin kod embed untuk digunakan di laman web luar"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Soalan Lazim"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Bagaimana saya menambah penukar mata wang ke halaman saya?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Gunakan shortcode [currencywiki_converter] atau tambahkan blok Currency Kit dalam editor Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Bolehkah saya menyesuaikan warna widget?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Ya! Pergi ke Currency Kit → Papan Pemuka dan pilih warna aksen pilihan anda dari palet warna."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Seberapa kerap kadar pertukaran dikemas kini?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Kadar pertukaran dikemas kini secara masa nyata dari API Currency.Wiki."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Perlu Lebih Banyak Bantuan?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Hubungi pasukan sokongan kami atau lawati dokumentasi kami untuk maklumat lanjut."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Dapatkan Sokongan"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Paparkan penukar mata wang di bar sisi anda. (Widget V2 Legacy - pertimbangkan untuk menggunakan blok Gutenberg sebagai ganti)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Widget Penukar Mata Wang (Legacy)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Widget Legacy"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "Ini adalah widget V2 Legacy. Untuk lebih banyak ciri dan penyesuaian yang lebih baik, gunakan blok Penukar Mata Wang yang baru dalam editor Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Tajuk:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Dari Mata Wang:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "Ke Mata Wang:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Tetapan Lanjutan"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Jumlah"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Dari"
-
-#: Widget Frontend
-msgid "To"
-msgstr "Ke"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Hasil"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Tukar Mata Wang"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Dikuasakan oleh Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Tambah Mata Wang"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count daripada :max mata wang"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Dikemas kini terakhir:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7H"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14H"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30H"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90H"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "POPULER"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Cari mata wang..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Buang"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Inggeris"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Sepanyol"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Perancis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Jerman"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Itali"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Portugis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Portugis (Brazil)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Rusia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Jepun"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Cina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Cina (Dipermudahkan)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Cina (Tradisional)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Arab"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Hindi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Bengali"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Korea"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Belanda"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Poland"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Turki"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "Vietnam"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "Thai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "Indonesia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "Melayu"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "Ukrainian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "Czech"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "Greek"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "Hebrew"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "Hungarian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "Romanian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "Swedish"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "Danish"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "Finnish"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "Norwegian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "Slovak"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "Bulgarian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "Croatian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "Serbian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "Slovenian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "Filipino"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "Afrikaans"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "Amharic"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "Bosnian"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "Burmese"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "Estonian"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "Georgian"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "Icelandic"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "Irish"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "Kazakh"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "Khmer"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "Latvia"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "Lithuania"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "Maltese"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "Mongolia"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "Nepal"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "Parsi"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "Sinhala"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "Swahili"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "Tamil"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "Telugu"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "Urdu"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "Uzbek"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "Armenia"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Pratonton Langsung"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Semua Gaya Widget — Pratonton Langsung"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Setiap gaya dengan kadar langsung, dikemas kini terus di pelayar anda. Setiap pratonton menggunakan warna aksen berbeza supaya anda boleh lihat rupa mana-mana warna — pilih sendiri di bawah Penampilan di atas."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Warna teks ini mungkin sukar dibaca pada latar belakang ini."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Aksen hampir sama dengan latar belakang, jadi keputusan menggunakan warna teks."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "Biru"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "Hijau"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "Ungu"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "Merah"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "Hijau"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "Oren"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "Merah"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "Merah Jambu"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "Batu"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "Merah Jambu"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Sediakan penukar mata wang anda"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Sediakan penukar anda dalam tiga langkah"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Perkembangan tetapan"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Gaya"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Penampilan"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Pilih gaya"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Anda boleh ubah ini bila-bila masa. Pratonton langsung menunjukkan pilihan anda dengan kadar sebenar."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Padankan dengan laman anda"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Ikut peranti pelawat"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Warna aksen"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "Warna pertama diambil dari tema anda."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Tukar dari"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Tukar ke"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Pelawat masih boleh memilih mana-mana daripada 170+ mata wang. Pilihan lanjut (bahasa, format nombor, tempoh carta) ada di halaman tetapan."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Di mana ia patut dipaparkan?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Pilih satu atau lebih. Anda boleh matikan ini kemudian di halaman tetapan."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Butang bulat kecil di penjuru. Pelawat ketik untuk buka penukar."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Ditunjukkan di akhir teks pos. Pos yang sudah mengandungi penukar akan diabaikan."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "Dalam kawasan widget"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Ditambah sekali ke kawasan yang anda pilih, seperti bar sisi atau kaki laman."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Kawasan widget"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Jangan tambah ke kawasan widget"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "Pada halaman tertentu"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "Di editor, tambah blok “Currency Converter”, atau tampal shortcode ini:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Langkau tetapan"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Kembali"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Seterusnya"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Selesai tetapan"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Pratonton langsung"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Pratonton widget"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Menikmati Widget Penukar Mata Wang?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Maklum balas anda membantu kami memperbaiki! Ia hanya mengambil masa seketika."
+
+#~ msgid "Rate Now"
+#~ msgstr "Beri Penilaian Sekarang"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Mungkin Nanti"
+
+#~ msgid "Dismiss"
+#~ msgstr "Tolak"
+
+#~ msgid "Compact"
+#~ msgstr "Kompak"
+
+#~ msgid "Mini"
+#~ msgstr "Mini"
+
+#~ msgid "Tall"
+#~ msgstr "Tinggi"
+
+#~ msgid "Inline"
+#~ msgstr "Dalam Talian"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Carta Mini"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Mini + Carta"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Multi-Penukar"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Multi Boleh Diperluas"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Multi Tetap"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Kadar Pertukaran"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Kadar Pertukaran + Klasik"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Kadar Pertukaran - Kompak"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Kadar Kompak"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Papar Kadar"
+
+#~ msgid "Display Charts"
+#~ msgstr "Papar Carta"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Papar Carta - Kompak"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Papar Kadar Kompak"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Sidebar Tinggi + Klasik"
+
+#~ msgid "Small"
+#~ msgstr "Kecil"
+
+#~ msgid "Medium"
+#~ msgstr "Sederhana"
+
+#~ msgid "Large"
+#~ msgstr "Besar"
+
+#~ msgid "Default"
+#~ msgstr "Lazim"
+
+#~ msgid "All Currencies"
+#~ msgstr "Semua Mata Wang"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Maks 10 mata wang untuk Multi-Penukar"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "3 Teratas (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Auto (Sistem)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Tunjukkan Penjenamaan"
+
+#~ msgid "Show branding"
+#~ msgstr "Tunjukkan penjenamaan"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (AS)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "AS (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (EU)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "EU (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (Perancis)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Perancis (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (India)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "India (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Tetapan Widget Penukar Mata Wang"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Preset Permulaan Pantas"
+
+#~ msgid "Simple"
+#~ msgstr "Ringkas"
+
+#~ msgid "Minimal"
+#~ msgstr "Minimal"
+
+#~ msgid "Sidebar"
+#~ msgstr "Bar Sisi"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Multi-Mata Wang"
+
+#~ msgid "Chart"
+#~ msgstr "Carta"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Kunci pemilihan mata wang"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Tunjukkan bendera mata wang"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Tunjukkan label mata wang"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Aktifkan pautan penjenamaan"
+
+#~ msgid "Amount"
+#~ msgstr "Jumlah"
+
+#~ msgid "From"
+#~ msgstr "Dari"
+
+#~ msgid "To"
+#~ msgstr "Ke"
+
+#~ msgid "Result"
+#~ msgstr "Hasil"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Tukar Mata Wang"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Dikuasakan oleh Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Tambah Mata Wang"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count daripada :max mata wang"
+
+#~ msgid "Last updated:"
+#~ msgstr "Dikemas kini terakhir:"
+
+#~ msgid "7D"
+#~ msgstr "7H"
+
+#~ msgid "14D"
+#~ msgstr "14H"
+
+#~ msgid "30D"
+#~ msgstr "30H"
+
+#~ msgid "90D"
+#~ msgstr "90H"
+
+#~ msgid "POPULAR"
+#~ msgstr "POPULER"
+
+#~ msgid "Search currency..."
+#~ msgstr "Cari mata wang..."
+
+#~ msgid "Remove"
+#~ msgstr "Buang"
+
+#~ msgid "English"
+#~ msgstr "Inggeris"
+
+#~ msgid "Spanish"
+#~ msgstr "Sepanyol"
+
+#~ msgid "French"
+#~ msgstr "Perancis"
+
+#~ msgid "German"
+#~ msgstr "Jerman"
+
+#~ msgid "Italian"
+#~ msgstr "Itali"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portugis"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Portugis (Brazil)"
+
+#~ msgid "Russian"
+#~ msgstr "Rusia"
+
+#~ msgid "Japanese"
+#~ msgstr "Jepun"
+
+#~ msgid "Chinese"
+#~ msgstr "Cina"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Cina (Dipermudahkan)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Cina (Tradisional)"
+
+#~ msgid "Arabic"
+#~ msgstr "Arab"
+
+#~ msgid "Hindi"
+#~ msgstr "Hindi"
+
+#~ msgid "Bengali"
+#~ msgstr "Bengali"
+
+#~ msgid "Korean"
+#~ msgstr "Korea"
+
+#~ msgid "Dutch"
+#~ msgstr "Belanda"
+
+#~ msgid "Polish"
+#~ msgstr "Poland"
+
+#~ msgid "Turkish"
+#~ msgstr "Turki"
+
+#~ msgid "Vietnamese"
+#~ msgstr "Vietnam"
+
+#~ msgid "Thai"
+#~ msgstr "Thai"
+
+#~ msgid "Indonesian"
+#~ msgstr "Indonesia"
+
+#~ msgid "Malay"
+#~ msgstr "Melayu"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Ukrainian"
+
+#~ msgid "Czech"
+#~ msgstr "Czech"
+
+#~ msgid "Greek"
+#~ msgstr "Greek"
+
+#~ msgid "Hebrew"
+#~ msgstr "Hebrew"
+
+#~ msgid "Hungarian"
+#~ msgstr "Hungarian"
+
+#~ msgid "Romanian"
+#~ msgstr "Romanian"
+
+#~ msgid "Swedish"
+#~ msgstr "Swedish"
+
+#~ msgid "Danish"
+#~ msgstr "Danish"
+
+#~ msgid "Norwegian"
+#~ msgstr "Norwegian"
+
+#~ msgid "Slovak"
+#~ msgstr "Slovak"
+
+#~ msgid "Bulgarian"
+#~ msgstr "Bulgarian"
+
+#~ msgid "Croatian"
+#~ msgstr "Croatian"
+
+#~ msgid "Serbian"
+#~ msgstr "Serbian"
+
+#~ msgid "Slovenian"
+#~ msgstr "Slovenian"
+
+#~ msgid "Filipino"
+#~ msgstr "Filipino"
+
+#~ msgid "Afrikaans"
+#~ msgstr "Afrikaans"
+
+#~ msgid "Amharic"
+#~ msgstr "Amharic"
+
+#~ msgid "Bosnian"
+#~ msgstr "Bosnian"
+
+#~ msgid "Burmese"
+#~ msgstr "Burmese"
+
+#~ msgid "Estonian"
+#~ msgstr "Estonian"
+
+#~ msgid "Georgian"
+#~ msgstr "Georgian"
+
+#~ msgid "Icelandic"
+#~ msgstr "Icelandic"
+
+#~ msgid "Irish"
+#~ msgstr "Irish"
+
+#~ msgid "Kazakh"
+#~ msgstr "Kazakh"
+
+#~ msgid "Khmer"
+#~ msgstr "Khmer"
+
+#~ msgid "Latvian"
+#~ msgstr "Latvia"
+
+#~ msgid "Lithuanian"
+#~ msgstr "Lithuania"
+
+#~ msgid "Maltese"
+#~ msgstr "Maltese"
+
+#~ msgid "Mongolian"
+#~ msgstr "Mongolia"
+
+#~ msgid "Nepali"
+#~ msgstr "Nepal"
+
+#~ msgid "Persian"
+#~ msgstr "Parsi"
+
+#~ msgid "Sinhala"
+#~ msgstr "Sinhala"
+
+#~ msgid "Swahili"
+#~ msgstr "Swahili"
+
+#~ msgid "Tamil"
+#~ msgstr "Tamil"
+
+#~ msgid "Telugu"
+#~ msgstr "Telugu"
+
+#~ msgid "Urdu"
+#~ msgstr "Urdu"
+
+#~ msgid "Uzbek"
+#~ msgstr "Uzbek"
+
+#~ msgid "Armenian"
+#~ msgstr "Armenia"

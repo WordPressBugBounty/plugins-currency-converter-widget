@@ -2,8 +2,8 @@
 /**
  * Plugin Name: Currency Converter Widget
  * Plugin URI: https://wordpress.org/plugins/currency-converter-widget/
- * Description: Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki
- * Version: 4.2.0
+ * Description: Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki
+ * Version: 4.4.0
  * Author: Currency.Wiki
  * Author URI: https://currency.wiki
  * License: GPL v2 or later
@@ -21,10 +21,12 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('CWC_VERSION', '4.2.0');
+define('CWC_VERSION', '4.4.0');
 define('CWC_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('CWC_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('CWC_PLUGIN_BASENAME', plugin_basename(__FILE__));
+
+require_once CWC_PLUGIN_DIR . 'includes/class-cwc-onboarding.php';
 
 /**
  * Main Currency Wiki Converter Class
@@ -66,7 +68,20 @@ class Currency_Wiki_Converter {
         'size' => '',
         'custom_width' => '',
         'custom_height' => '',
+        'bg' => '',
+        'text_color' => 'auto',
+        'radius' => 12,
+        'font' => 'sans',
+        'shadow' => false,
+        'border' => false,
+        'gradient' => false,
     ];
+
+    /**
+     * Styles that take the site's own colours (bg / text / accent) and show
+     * currency symbols instead of flags. Their height follows their content.
+     */
+    const DESIGN_STYLES = ['split', 'card', 'pocket', 'rate-list', 'bar'];
 
     /**
      * Get instance
@@ -185,6 +200,13 @@ class Currency_Wiki_Converter {
                 'customWidth' => ['type' => 'string', 'default' => ''],
                 'customHeight' => ['type' => 'string', 'default' => ''],
                 'currencyDisplayMode' => ['type' => 'string', 'default' => 'iso'],
+                'bg' => ['type' => 'string', 'default' => ''],
+                'textColor' => ['type' => 'string', 'default' => 'auto'],
+                'radius' => ['type' => 'number', 'default' => 12],
+                'font' => ['type' => 'string', 'default' => 'sans'],
+                'shadow' => ['type' => 'boolean', 'default' => false],
+                'border' => ['type' => 'boolean', 'default' => false],
+                'gradient' => ['type' => 'boolean', 'default' => false],
             ],
         ]);
     }
@@ -193,6 +215,10 @@ class Currency_Wiki_Converter {
      * Render Gutenberg block
      */
     public function render_block($attributes) {
+        if (!is_admin() && !wp_is_json_request()) {
+            $this->track_usage();
+        }
+
         // Use dropdownCurrencies from block attributes
         if (!empty($attributes['dropdownCurrencies'])) {
             $attributes['dropdown'] = $attributes['dropdownCurrencies'];
@@ -219,7 +245,7 @@ class Currency_Wiki_Converter {
 
         // Handle display currencies for multi-currency widgets
         // Convert displayCurrencies string to selectedCurrencies array
-        $displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact'];
+        $displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact', 'rate-list'];
         if (in_array($attributes['style'] ?? 'compact', $displayCurrencyStyles)) {
             // Get currencies based on displayPreset or displayCurrencies
             $displayPreset = $attributes['displayPreset'] ?? 'top3';
@@ -272,6 +298,13 @@ class Currency_Wiki_Converter {
             'decimals' => 2,
             'chartPeriod' => '7d',
             'currencyDisplayMode' => 'iso',
+            'bg' => '',
+            'textColor' => 'auto',
+            'radius' => 12,
+            'font' => 'sans',
+            'shadow' => false,
+            'border' => false,
+            'gradient' => false,
         ]);
 
         // Use script embed by default for proper dropdown overflow
@@ -287,11 +320,43 @@ class Currency_Wiki_Converter {
             $this->track_usage();
         }
 
+        $block_atts = $this->shortcode_to_block_atts($atts);
+
+        // Use script embed by default, iframe only if explicitly requested
+        if ($block_atts['embed'] === 'iframe') {
+            return $this->generate_widget_iframe($block_atts);
+        }
+        return $this->generate_widget_script($block_atts);
+    }
+
+    /**
+     * Script URL for the saved dashboard settings, for a given container ID.
+     * Used by the floating button, which loads the widget only when opened.
+     */
+    public function get_saved_widget_script_url($container_id) {
+        $block_atts = $this->shortcode_to_block_atts([]);
+        $params = $this->build_script_params($block_atts);
+        $params['container'] = $container_id;
+        return 'https://widget.currency.wiki/v3/script.js?' . http_build_query($params);
+    }
+
+    /**
+     * Merge shortcode attributes with the saved dashboard settings and convert
+     * them to the block attribute format the embed generators use.
+     */
+    private function shortcode_to_block_atts($atts) {
         $defaults = $this->defaults;
         $saved_options = get_option('cwc_widget_options', []);
 
         // Merge defaults with saved options
-        $defaults = array_merge($defaults, $saved_options);
+        $defaults = array_merge($defaults, is_array($saved_options) ? $saved_options : []);
+
+        // The saved width/height belong to the saved style. A shortcode that picks
+        // another style gets that style's own size unless it sets one.
+        if (is_array($atts) && !empty($atts['style']) && $atts['style'] !== $defaults['style']) {
+            $defaults['custom_width'] = '';
+            $defaults['custom_height'] = '';
+        }
 
         // Parse shortcode attributes
         $atts = shortcode_atts([
@@ -321,6 +386,13 @@ class Currency_Wiki_Converter {
             'displaycurrencies' => $defaults['display_currencies'] ?? 'EUR,GBP,JPY',
             'adddropdown' => $defaults['add_dropdown_currencies'] ?? 'USD,EUR,GBP,JPY,CAD,AUD,CHF,CNY,INR,MXN',
             'embed' => 'script', // Default to script embed for proper dropdown overflow
+            'bg' => $defaults['bg'] ?? '',
+            'text' => $defaults['text_color'] ?? 'auto',
+            'radius' => $defaults['radius'] ?? 12,
+            'font' => $defaults['font'] ?? 'sans',
+            'shadow' => !empty($defaults['shadow']) ? '1' : '0',
+            'border' => !empty($defaults['border']) ? '1' : '0',
+            'gradient' => !empty($defaults['gradient']) ? '1' : '0',
         ], $atts, 'currencywiki_converter');
 
         // Convert to block-style attributes
@@ -350,13 +422,16 @@ class Currency_Wiki_Converter {
             'displayCurrencies' => $atts['displaycurrencies'],
             'addDropdown' => $atts['adddropdown'],
             'embed' => $atts['embed'],
+            'bg' => $atts['bg'],
+            'textColor' => $atts['text'],
+            'radius' => $atts['radius'],
+            'font' => $atts['font'],
+            'shadow' => $atts['shadow'] === '1' || $atts['shadow'] === 'true',
+            'border' => $atts['border'] === '1' || $atts['border'] === 'true',
+            'gradient' => $atts['gradient'] === '1' || $atts['gradient'] === 'true',
         ];
 
-        // Use script embed by default, iframe only if explicitly requested
-        if ($atts['embed'] === 'iframe') {
-            return $this->generate_widget_iframe($block_atts);
-        }
-        return $this->generate_widget_script($block_atts);
+        return $block_atts;
     }
 
     /**
@@ -412,11 +487,14 @@ class Currency_Wiki_Converter {
             $params['adddropdown'] = $atts['addDropdown'];
         }
 
+        $params = array_merge($params, $this->design_params($atts));
+
         // Add source tracking for analytics
         $params['source'] = 'wp';
+        $params['v'] = CWC_VERSION;
 
         $query_string = http_build_query($params);
-        $iframe_url = 'https://widget.currency.wiki/v3/embed?' . $query_string;
+        $iframe_url ='https://widget.currency.wiki/v3/embed?' . $query_string;
 
         // Generate unique ID
         $widget_id = 'cwc-widget-' . wp_generate_uuid4();
@@ -448,6 +526,31 @@ class Currency_Wiki_Converter {
      * Generate widget script embed HTML (preferred - allows dropdown overflow)
      */
     private function generate_widget_script($atts) {
+        $params = $this->build_script_params($atts);
+
+        // Generate unique container ID
+        $widget_id = 'cwc-' . substr(md5(uniqid()), 0, 8);
+        $params['container'] = $widget_id;
+
+        $query_string = http_build_query($params);
+        $script_url = 'https://widget.currency.wiki/v3/script.js?' . $query_string;
+
+        $html = sprintf(
+            '<div class="currency-converter-widget-wrapper">
+                <div id="%s"></div>
+                <script src="%s"></script>
+            </div>',
+            esc_attr($widget_id),
+            esc_url($script_url)
+        );
+
+        return $html;
+    }
+
+    /**
+     * Query parameters for the script embed (everything except the container ID)
+     */
+    private function build_script_params($atts) {
         // Get dimensions based on style
         $dimensions = $this->get_style_dimensions($atts['style']);
         $width = !empty($atts['width']) ? $atts['width'] : $dimensions['width'];
@@ -502,26 +605,40 @@ class Currency_Wiki_Converter {
             $params['currencies'] = implode(',', $atts['selectedCurrencies']);
         }
 
-        // Generate unique container ID
-        $widget_id = 'cwc-' . substr(md5(uniqid()), 0, 8);
-        $params['container'] = $widget_id;
+        $params = array_merge($params, $this->design_params($atts));
 
         // Add source tracking for analytics
         $params['source'] = 'wp';
+        $params['v'] = CWC_VERSION;
 
-        $query_string = http_build_query($params);
-        $script_url = 'https://widget.currency.wiki/v3/script.js?' . $query_string;
+        return $params;
+    }
 
-        $html = sprintf(
-            '<div class="currency-converter-widget-wrapper">
-                <div id="%s"></div>
-                <script src="%s"></script>
-            </div>',
-            esc_attr($widget_id),
-            esc_url($script_url)
-        );
-
-        return $html;
+    /**
+     * Colour, corner and font parameters for the colour styles. Other styles
+     * ignore them, so nothing is added for those.
+     */
+    private function design_params($atts) {
+        if (!in_array($atts['style'] ?? '', self::DESIGN_STYLES, true)) {
+            return [];
+        }
+        $hex = function ($value) {
+            $value = ltrim(trim((string) $value), '#');
+            return preg_match('/^[0-9a-fA-F]{6}$/', $value) ? strtolower($value) : '';
+        };
+        $params = [];
+        if ($hex($atts['bg'] ?? '')) {
+            $params['bg'] = $hex($atts['bg']);
+        }
+        $text = $hex($atts['textColor'] ?? '');
+        $params['text'] = $text ?: 'auto';
+        $params['radius'] = max(0, min(24, (int) ($atts['radius'] ?? 12)));
+        $font = (string) ($atts['font'] ?? 'sans');
+        $params['font'] = in_array($font, ['sans', 'serif', 'rounded', 'site'], true) ? $font : 'sans';
+        $params['shadow'] = !empty($atts['shadow']) ? '1' : '0';
+        $params['border'] = !empty($atts['border']) ? '1' : '0';
+        $params['gradient'] = !empty($atts['gradient']) ? '1' : '0';
+        return $params;
     }
 
     /**
@@ -540,6 +657,11 @@ class Currency_Wiki_Converter {
             'rates-compact' => ['width' => '220', 'height' => '300'],
             'rates-viewer' => ['width' => '300', 'height' => '500'],
             'rates-viewer-compact' => ['width' => '300', 'height' => '400'],
+            'split' => ['width' => '300', 'height' => '270'],
+            'card' => ['width' => '300', 'height' => '360'],
+            'pocket' => ['width' => '300', 'height' => '520'],
+            'rate-list' => ['width' => '300', 'height' => '440'],
+            'bar' => ['width' => '640', 'height' => '100'],
         ];
 
         return $dimensions[$style] ?? ['width' => '300', 'height' => '180'];
@@ -692,6 +814,16 @@ class Currency_Wiki_Converter {
         $sanitized['custom_width'] = absint($input['custom_width'] ?? 0) ?: '';
         $sanitized['custom_height'] = absint($input['custom_height'] ?? 0) ?: '';
 
+        // Colour styles
+        $sanitized['bg'] = (string) sanitize_hex_color_no_hash($input['bg'] ?? '');
+        $text_color = (string) sanitize_hex_color_no_hash($input['text_color'] ?? '');
+        $sanitized['text_color'] = $text_color !== '' ? $text_color : 'auto';
+        $sanitized['radius'] = min(24, absint($input['radius'] ?? 12));
+        $sanitized['font'] = in_array($input['font'] ?? 'sans', ['sans', 'serif', 'rounded', 'site'], true) ? $input['font'] : 'sans';
+        $sanitized['shadow'] = !empty($input['shadow']);
+        $sanitized['border'] = !empty($input['border']);
+        $sanitized['gradient'] = !empty($input['gradient']);
+
         return $sanitized;
     }
 
@@ -741,6 +873,11 @@ class Currency_Wiki_Converter {
             CWC_VERSION
         );
 
+        if (CWC_Onboarding::is_setup_request()) {
+            CWC_Onboarding::enqueue_setup_assets();
+            return;
+        }
+
         wp_enqueue_script(
             'cwc-admin-script',
             CWC_PLUGIN_URL . 'assets/js/admin.js',
@@ -786,29 +923,8 @@ class Currency_Wiki_Converter {
             return;
         }
 
-        $action = sanitize_text_field($_POST['dismiss_action'] ?? '');
-        $review_status = get_option('cwc_review_status', [
-            'dismissed' => false,
-            'remind_later' => false,
-            'remind_date' => 0,
-        ]);
-
-        switch ($action) {
-            case 'rated':
-            case 'dismiss':
-                // Permanently dismiss
-                $review_status['dismissed'] = true;
-                $review_status['remind_later'] = false;
-                break;
-
-            case 'remind':
-                // Remind in 14 days
-                $review_status['remind_later'] = true;
-                $review_status['remind_date'] = time() + (14 * DAY_IN_SECONDS);
-                break;
-        }
-
-        update_option('cwc_review_status', $review_status);
+        $action = sanitize_key(wp_unslash($_POST['dismiss_action'] ?? ''));
+        CWC_Onboarding::set_review_status(in_array($action, ['rated', 'remind'], true) ? $action : 'done');
         wp_send_json_success(['message' => 'Review notice dismissed']);
     }
 
@@ -816,15 +932,34 @@ class Currency_Wiki_Converter {
      * Track widget usage for review notice timing
      */
     private function track_usage() {
-        $usage_count = get_option('cwc_usage_count', 0);
-        update_option('cwc_usage_count', $usage_count + 1);
+        // Only the first few renders matter (review notice and "is it placed?" checks),
+        // so stop writing to the database after that instead of on every page view.
+        $usage_count = (int) get_option('cwc_usage_count', 0);
+        if ($usage_count < 5) {
+            update_option('cwc_usage_count', $usage_count + 1);
+        }
     }
 
     /**
      * Render admin page
      */
     public function render_admin_page() {
+        if (CWC_Onboarding::is_setup_request()) {
+            include CWC_PLUGIN_DIR . 'templates/setup-wizard.php';
+            return;
+        }
         include CWC_PLUGIN_DIR . 'templates/admin-page.php';
+    }
+
+    /**
+     * Currency list, styles and defaults for the setup screen
+     */
+    public function get_setup_data() {
+        return [
+            'currencies' => $this->get_currencies(),
+            'styles' => $this->get_widget_styles(),
+            'defaults' => $this->defaults,
+        ];
     }
 
     /**
@@ -881,6 +1016,11 @@ class Currency_Wiki_Converter {
             'rates-compact' => ['name' => 'Rates Compact', 'description' => 'Condensed exchange rates (220x300)'],
             'rates-viewer' => ['name' => 'Display Charts', 'description' => 'Full chart view (300x500)'],
             'rates-viewer-compact' => ['name' => 'Charts Compact', 'description' => 'Compact chart view (300x400)'],
+            'split' => ['name' => 'Split (your colors)', 'description' => 'Amount above, result below (300 wide)'],
+            'card' => ['name' => 'Classic Card (your colors)', 'description' => 'Labelled converter card (300 wide)'],
+            'pocket' => ['name' => 'Pocket Table (your colors)', 'description' => 'Rate, 30-day chart and amount table (300 wide)'],
+            'rate-list' => ['name' => 'Rate List (your colors)', 'description' => 'One base currency and its rates (300 wide)'],
+            'bar' => ['name' => 'Inline Bar (your colors)', 'description' => 'One line inside an article (640 wide)'],
         ];
     }
 
@@ -956,7 +1096,9 @@ class Currency_Wiki_Converter {
 
 // Initialize plugin
 function cwc_init() {
-    return Currency_Wiki_Converter::get_instance();
+    $plugin = Currency_Wiki_Converter::get_instance();
+    CWC_Onboarding::init($plugin);
+    return $plugin;
 }
 add_action('plugins_loaded', 'cwc_init');
 
@@ -1350,8 +1492,14 @@ register_activation_hook(__FILE__, function() {
     }
 
     // Set activation date for review notice timing
-    if (!get_option('cwc_activation_date')) {
+    $first_activation = !get_option('cwc_activation_date');
+    if ($first_activation) {
         add_option('cwc_activation_date', time());
+    }
+
+    // Open the setup screen once, right after a first-ever activation
+    if ($first_activation && !get_option('cwc_setup_done')) {
+        set_transient('cwc_activation_redirect', 1, 60);
     }
 
     // Initialize usage count

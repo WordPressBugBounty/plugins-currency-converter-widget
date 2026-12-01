@@ -1,1192 +1,1514 @@
-# Chinese (Simplified) translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-08 23:53+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Chinese (Simplified)\n"
-"Language: zh_CN\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 天"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 天"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 天"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 天"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "货币转换器"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "显示带有实时汇率的货币转换器小部件。"
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "货币"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "转换器"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "兑换"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "汇率"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "钱"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "货币"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "锁定货币选择"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "防止用户更改货币"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "预设"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "自定义货币（用逗号分隔）"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "例如：EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "例如：USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "默认周期"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "选择背景色时会自动搭配一个协调的强调色。您仍可在下方更改强调色。"
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "清除后将自动选择深色或白色文字。"
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "语言"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "显示国旗"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "显示标签"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "在货币下拉菜单上方显示“从”和“到”标签"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "显示交换按钮"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "可点击品牌"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "使“由 Currency.Wiki 提供支持”可点击"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "显示货币符号"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "显示货币符号而不是 ISO 代码"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "为您的WordPress网站添加一个美观、可自定义的货币转换器小部件。实时汇率，16种小部件样式，170多种货币。由Currency.Wiki提供支持"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "货币转换器小部件"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "设置"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "为您的WordPress网站添加一个美观、可自定义的货币转换器小部件。实时汇率，11种小部件样式，170多种货币。由Currency.Wiki提供支持"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "货币工具包"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "帮助与支持"
+
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "获取关于货币工具包的帮助"
+
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "文档"
+
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "了解如何使用货币工具包将美观的货币转换器小部件添加到您的WordPress网站。"
+
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "使用<strong>[currencywiki_converter]</strong>短代码将小部件添加到文章和页面"
+
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "从仪表板自定义小部件样式、主题和颜色"
+
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "在古腾堡编辑器中使用货币工具包块进行可视化编辑"
+
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "复制嵌入代码以在外部网站上使用"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "常见问题"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "我如何将货币转换器添加到我的页面？"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "使用短代码[currencywiki_converter]或在古腾堡编辑器中添加货币工具包块。"
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "我可以自定义小部件颜色吗？"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "可以！前往货币工具包 → 仪表板，并从调色板中选择您喜欢的强调色。"
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "汇率更新的频率是多少？"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "汇率通过Currency.Wiki API实时更新。"
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "需要更多帮助吗？"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "联系我们的支持团队或访问我们的文档以获取更多信息。"
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "获取支持"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "设置"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "在您的侧边栏显示货币转换器。（遗留V2小部件 - 考虑使用古腾堡块）"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "货币转换器小部件（遗留）"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "遗留小部件"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "这是一个遗留V2小部件。要获得更多功能和更好的自定义，请在古腾堡编辑器中使用新的货币转换器块。"
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "标题："
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "从货币："
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "到货币："
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "高级设置"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
 msgstr "货币转换器"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "显示带有实时汇率的货币转换器小部件。"
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "关闭货币转换器"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "货币"
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "打开货币转换器"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "转换器"
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "已复制"
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "兑换"
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "复制"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "汇率"
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "您没有权限执行此操作。"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "钱"
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "您的货币转换器尚未添加到网站。"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "一键添加：在每个页面显示浮动按钮、在博客文章下方或侧边栏中显示。"
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "选择显示位置"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "我将自行添加"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "您无权执行该操作。"
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "感谢您使用Currency Converter Widget。"
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "如果该插件对您的网站有帮助，请在WordPress.org上留下简短评价，帮助更多站长发现它。只需一分钟。"
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "留下评价"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "稍后再说"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "我已经评价过了"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "在支持论坛提问"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "遇到问题？"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "您的货币转换器已上线。"
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "已添加到您选择的小部件区域；可在 外观 → 小部件 中移动或移除。"
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "您的设置已保存。"
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "将货币转换器区块添加到任意页面，或粘贴下方显示的短代码。"
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "查看您的网站"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "在下方“显示位置”中开启浮动按钮或显示在文章下方，或将区块添加到任意页面。"
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "隐藏"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "缺少我需要的功能"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "与我的网站设计不匹配"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "我没能弄清楚如何添加到网站"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "无法正常工作或出现错误"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "我想转换商店价格，而不是显示转换器"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "我只是暂时停用"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "其他原因"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "在您离开前，请告诉我们停用的原因"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "只需点击一次，帮助我们改进。这是可选项。"
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "还有什么想补充的吗？（可选）"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "需要哪些功能，或希望它是什么样？"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "发送后会与Currency.Wiki分享您的答案、插件安装时长、转换器是否已启用，以及插件、WordPress和站点语言版本。不包含站点地址、邮箱或个人信息。"
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "发送并停用"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "跳过并停用"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "取消"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "正在停用…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "感谢您使用Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "适用于WordPress的美观货币转换器小部件"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "设置指南"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "高级构建器"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "小部件样式"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "货币"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "新建"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "图表设置"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "外观"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "显示选项"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "数字格式"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "样式"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "紧凑"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "迷你"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "方形"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "高"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "内联"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "迷你图表"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "迷你 + 图表"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "多重转换器"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "多重可扩展"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "多重固定"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "汇率"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "汇率 + 经典"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "汇率 - 紧凑"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "汇率紧凑"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "汇率查看器"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "显示图表"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "显示图表 - 紧凑"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "汇率查看器紧凑"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "高侧边栏 + 经典"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "大小"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "小"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "中"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "大"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "自定义"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "默认"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "宽度 (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "高度 (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "自定义尺寸"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "宽度 (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "高度 (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "货币设置"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "从货币"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "到货币"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "默认金额"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "锁定货币选择"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "锁定货币（用户无法更改）"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "防止用户更改货币"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "显示货币"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "预设"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "前 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "前 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "前 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "所有货币"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "全部 (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "全部"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "最多 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "自定义货币（用逗号分隔）"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "前 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "例如：EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "前 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "例如：USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "自定义"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "最多选择 10 种货币。"
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "全部"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "多重转换器最多 10 种货币"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "添加货币下拉菜单"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "下拉菜单货币"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "在 \" + 添加货币 \" 下拉菜单中可用的货币"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "前三种货币（EUR, GBP, JPY）"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "最受欢迎的货币"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "最受欢迎的货币：USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "搜索货币..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d 种货币可用"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "最多选择 10 种货币。"
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "添加货币下拉菜单"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "在 \" + 添加货币 \" 下拉菜单中可用的货币"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "前 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "全部 (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "前 10 种货币：USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "前 20 种货币，包括 BRL, KRW, SGD, HKD, NZD 等。"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "所有 170 多种货币，带搜索功能"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "自定义货币选择"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "默认周期"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "下拉菜单货币"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "周期"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "最受欢迎的货币：USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 天"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "外观"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 天"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 天"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 天"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "主题"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "明亮"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "黑暗"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "自动"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "自动（系统）"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "自动（浏览器）"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "强调颜色"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "语言"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "自定义颜色"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "小部件语言"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "显示国旗"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "选择您的网站配色。边框、辅助文字和按钮文字将自动适配，确保内容可读。"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "背景"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "来自您的主题的颜色"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "来自您的主题："
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "选择背景色时会自动搭配一个协调的强调色。您仍可在上方更改强调色。"
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "文字"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "自动"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "自动将根据背景选择深色或白色文字，以获得最佳可读性。"
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "圆角"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "方形"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "柔和"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "圆形"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "超圆"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "字体"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "简洁无衬线体"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "衬线体"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "圆角体"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "我的站点字体"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "用于您的页面。此预览显示无衬线字体。"
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "阴影"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "边框"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "渐变"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "显示选项"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "显示国家国旗"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "显示标签"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "显示标签（从/到）"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "在货币下拉菜单上方显示“从”和“到”标签"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "显示交换按钮"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "显示交换按钮"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "显示品牌"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "显示品牌"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "可点击品牌"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "使“由 Currency.Wiki 提供支持”可点击"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "显示“由 Currency.Wiki 提供支持”链接"
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "“由 Currency.Wiki 提供支持”将始终显示。禁用此选项仅会移除可点击链接。"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "显示货币符号"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "显示货币符号而不是 ISO 代码"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "货币显示格式"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO 代码"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "符号"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "选择货币在小部件中的显示方式。ISO 代码（USD，EUR）是通用的，而符号（$，€）可能对用户更为熟悉。"
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "显示“由 Currency.Wiki 提供支持”链接"
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "“由 Currency.Wiki 提供支持”将始终显示。禁用此选项仅会移除可点击链接。"
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "数字格式"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "自动（浏览器）"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "小数位数"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56（美国）"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "图表设置"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "美国（1,234.56）"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "周期"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56（欧洲）"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "欧洲（1.234,56）"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56（法语）"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "法语（1 234,56）"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78（印度）"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "印度 (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "货币转换器小部件设置"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "适用于WordPress的美观货币转换器小部件"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "高级构建器"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "文档"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "货币设置"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "快速开始预设"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "简单"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "极简"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "侧边栏"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "多货币"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "图表"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "锁定货币选择"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "显示货币标志"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "显示货币标签"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "启用品牌链接"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "保存设置"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "实时预览"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "显示位置"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "每页悬浮按钮"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "角落中的圆形按钮，点击可打开转换器。使用以上设置。"
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "右下角"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "左下角"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "距离底部"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "距离侧边"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "如遮挡聊天按钮或Cookie横幅，请上移。"
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "此为页面上按钮的预览。点击可体验转换器。"
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "每篇博客文章下方"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "已包含转换器的文章将跳过。"
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "仅文章"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "文章和页面"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "添加到小部件区域"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "仅添加一次。稍后可在 外观 → 小部件 中移动或移除。"
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "选择小部件区域"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "保存位置"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "如需单独页面，请使用下方短代码或区块。"
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "短代码"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "复制"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "已复制！"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "复制此短代码并将其粘贴到任何帖子、页面或小部件区域："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "主题兼容性："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "某些WordPress主题可能与小部件脚本冲突。如果您遇到显示问题，请尝试使用iframe模式："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Iframe限制："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "下拉菜单包含在小部件区域内"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "长货币列表可能需要在小部件内滚动"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "最适合锁定货币显示或查看器样式小部件"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "最适合锁定货币或查看器样式小部件"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "短代码示例"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "基本："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "短别名："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "自定义货币："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "深色主题："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "迷你风格："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "带图表："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "嵌入代码（外部网站）"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "用于在非WordPress网站（HTML、Shopify、Wix等）上嵌入，请使用以下代码："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "脚本（推荐）"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe（备用）"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "脚本嵌入（推荐）"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "功能齐全的小部件，带有下拉菜单，显示在周围内容的前面。最适合交互式货币选择。"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe嵌入（备用选项）"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "如果脚本嵌入与您的网站发生冲突，请使用此选项。适用于隔离的沙盒中。"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "限制："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "长货币列表需要在小部件内滚动"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "最适合锁定货币或查看器样式小部件"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "古腾堡区块"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "您还可以使用古腾堡区块编辑器添加小部件："
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "在任何文章或页面中打开区块编辑器"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "点击 + 按钮添加新区块"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
 msgstr "搜索 \"货币转换器\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "在区块设置侧边栏中配置小部件"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "需要帮助？"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "访问我们的文档或联系支持以获取帮助。"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "查看文档"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "喜欢货币转换器小部件吗？"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "您的反馈帮助我们改进！这只需片刻。"
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "立即评分"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "稍后再说"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "关闭"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "帮助与支持"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "获取关于货币工具包的帮助"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "了解如何使用货币工具包将美观的货币转换器小部件添加到您的WordPress网站。"
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "使用<strong>[currencywiki_converter]</strong>短代码将小部件添加到文章和页面"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "从仪表板自定义小部件样式、主题和颜色"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "在古腾堡编辑器中使用货币工具包块进行可视化编辑"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "复制嵌入代码以在外部网站上使用"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "常见问题"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "我如何将货币转换器添加到我的页面？"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "使用短代码[currencywiki_converter]或在古腾堡编辑器中添加货币工具包块。"
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "我可以自定义小部件颜色吗？"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "可以！前往货币工具包 → 仪表板，并从调色板中选择您喜欢的强调色。"
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "汇率更新的频率是多少？"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "汇率通过Currency.Wiki API实时更新。"
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "需要更多帮助吗？"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "联系我们的支持团队或访问我们的文档以获取更多信息。"
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "获取支持"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "在您的侧边栏显示货币转换器。（遗留V2小部件 - 考虑使用古腾堡块）"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "货币转换器小部件（遗留）"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "遗留小部件"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "这是一个遗留V2小部件。要获得更多功能和更好的自定义，请在古腾堡编辑器中使用新的货币转换器块。"
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "标题："
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "从货币："
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "到货币："
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "高级设置"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "金额"
-
-#: Widget Frontend
-msgid "From"
-msgstr "从"
-
-#: Widget Frontend
-msgid "To"
-msgstr "到"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "结果"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "交换货币"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "由 Currency.Wiki 提供支持"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ 添加货币"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count / :max 种货币"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "最后更新："
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7天"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14天"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30天"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90天"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "热门"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "搜索货币..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "移除"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "英语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "西班牙语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "法语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "德语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "意大利语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "葡萄牙语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "葡萄牙语（巴西）"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "俄语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "日语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "中文"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "中文（简体）"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "中文（繁体）"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "阿拉伯语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "印地语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "孟加拉语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "韩语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "荷兰语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "波兰语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "土耳其语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "越南语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "泰语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "印尼语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "马来语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "乌克兰语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "捷克语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "希腊语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "希伯来语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "匈牙利语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "罗马尼亚语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "瑞典语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "丹麦语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "芬兰语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "挪威语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "斯洛伐克语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "保加利亚语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "克罗地亚语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "塞尔维亚语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "斯洛文尼亚语"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "菲律宾语"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "南非荷兰语"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "阿姆哈拉语"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "波斯尼亚语"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "缅甸语"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "爱沙尼亚语"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "格鲁吉亚语"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "冰岛语"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "爱尔兰语"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "哈萨克语"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "高棉语"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "拉脱维亚语"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "立陶宛语"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "马耳他语"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "蒙古语"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "尼泊尔语"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "波斯语"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "僧伽罗语"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "斯瓦希里语"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "泰米尔语"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "泰卢固语"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "乌尔都语"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "乌兹别克语"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "亚美尼亚语"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "实时预览"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "所有小部件样式 — 实时预览"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "每种样式均显示实时汇率，浏览器中即时更新。每个预览使用不同强调色，便于查看效果 — 可在上方外观中自定义。"
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "此文本颜色在当前背景下可能难以阅读。"
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "强调色与背景相近，结果将使用文本色显示。"
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "蓝色"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "绿色"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "紫色"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "红色"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "绿色"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "橙色"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "红色"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "粉色"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "石板灰"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "粉色"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "设置您的货币转换器"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "三步完成转换器设置"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "设置进度"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "样式"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "外观"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "选择样式"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "您可随时更改。实时预览将以真实汇率展示您的选择。"
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "匹配您的站点"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "跟随访客设备"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "强调色"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "前几种颜色来自您的主题。"
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "转换自"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "转换为"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "访客仍可选择170多种货币。更多选项（语言、数字格式、图表周期）请前往设置页面。"
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "应显示在哪里？"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "可多选。稍后可在设置页面关闭。"
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "角落的小圆按钮，访客点击可打开转换器。"
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "显示在文章正文结尾。已包含转换器的文章将跳过。"
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "在小部件区域"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "仅添加一次到您选择的区域，如侧边栏或页脚。"
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "小部件区域"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "不添加到小部件区域"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "在指定页面"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "在编辑器中添加“货币转换器”区块，或粘贴此短代码："
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "跳过设置"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "返回"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "下一步"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "完成设置"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "实时预览"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "小部件预览"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "喜欢货币转换器小部件吗？"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "您的反馈帮助我们改进！这只需片刻。"
+
+#~ msgid "Rate Now"
+#~ msgstr "立即评分"
+
+#~ msgid "Maybe Later"
+#~ msgstr "稍后再说"
+
+#~ msgid "Dismiss"
+#~ msgstr "关闭"
+
+#~ msgid "Compact"
+#~ msgstr "紧凑"
+
+#~ msgid "Mini"
+#~ msgstr "迷你"
+
+#~ msgid "Tall"
+#~ msgstr "高"
+
+#~ msgid "Inline"
+#~ msgstr "内联"
+
+#~ msgid "Mini Chart"
+#~ msgstr "迷你图表"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "迷你 + 图表"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "多重转换器"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "多重可扩展"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "多重固定"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "汇率"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "汇率 + 经典"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "汇率 - 紧凑"
+
+#~ msgid "Rates Compact"
+#~ msgstr "汇率紧凑"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "汇率查看器"
+
+#~ msgid "Display Charts"
+#~ msgstr "显示图表"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "显示图表 - 紧凑"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "汇率查看器紧凑"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "高侧边栏 + 经典"
+
+#~ msgid "Small"
+#~ msgstr "小"
+
+#~ msgid "Medium"
+#~ msgstr "中"
+
+#~ msgid "Large"
+#~ msgstr "大"
+
+#~ msgid "Default"
+#~ msgstr "默认"
+
+#~ msgid "All Currencies"
+#~ msgstr "所有货币"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "多重转换器最多 10 种货币"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "前三种货币（EUR, GBP, JPY）"
+
+#~ msgid "Auto (System)"
+#~ msgstr "自动（系统）"
+
+#~ msgid "Show Branding"
+#~ msgstr "显示品牌"
+
+#~ msgid "Show branding"
+#~ msgstr "显示品牌"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56（美国）"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "美国（1,234.56）"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56（欧洲）"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "欧洲（1.234,56）"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56（法语）"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "法语（1 234,56）"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78（印度）"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "印度 (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "货币转换器小部件设置"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "快速开始预设"
+
+#~ msgid "Simple"
+#~ msgstr "简单"
+
+#~ msgid "Minimal"
+#~ msgstr "极简"
+
+#~ msgid "Sidebar"
+#~ msgstr "侧边栏"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "多货币"
+
+#~ msgid "Chart"
+#~ msgstr "图表"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "锁定货币选择"
+
+#~ msgid "Show currency flags"
+#~ msgstr "显示货币标志"
+
+#~ msgid "Show currency labels"
+#~ msgstr "显示货币标签"
+
+#~ msgid "Enable branding link"
+#~ msgstr "启用品牌链接"
+
+#~ msgid "Amount"
+#~ msgstr "金额"
+
+#~ msgid "From"
+#~ msgstr "从"
+
+#~ msgid "To"
+#~ msgstr "到"
+
+#~ msgid "Result"
+#~ msgstr "结果"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "交换货币"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "由 Currency.Wiki 提供支持"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ 添加货币"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count / :max 种货币"
+
+#~ msgid "Last updated:"
+#~ msgstr "最后更新："
+
+#~ msgid "7D"
+#~ msgstr "7天"
+
+#~ msgid "14D"
+#~ msgstr "14天"
+
+#~ msgid "30D"
+#~ msgstr "30天"
+
+#~ msgid "90D"
+#~ msgstr "90天"
+
+#~ msgid "POPULAR"
+#~ msgstr "热门"
+
+#~ msgid "Search currency..."
+#~ msgstr "搜索货币..."
+
+#~ msgid "Remove"
+#~ msgstr "移除"
+
+#~ msgid "English"
+#~ msgstr "英语"
+
+#~ msgid "Spanish"
+#~ msgstr "西班牙语"
+
+#~ msgid "French"
+#~ msgstr "法语"
+
+#~ msgid "German"
+#~ msgstr "德语"
+
+#~ msgid "Italian"
+#~ msgstr "意大利语"
+
+#~ msgid "Portuguese"
+#~ msgstr "葡萄牙语"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "葡萄牙语（巴西）"
+
+#~ msgid "Russian"
+#~ msgstr "俄语"
+
+#~ msgid "Japanese"
+#~ msgstr "日语"
+
+#~ msgid "Chinese"
+#~ msgstr "中文"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "中文（简体）"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "中文（繁体）"
+
+#~ msgid "Arabic"
+#~ msgstr "阿拉伯语"
+
+#~ msgid "Hindi"
+#~ msgstr "印地语"
+
+#~ msgid "Bengali"
+#~ msgstr "孟加拉语"
+
+#~ msgid "Korean"
+#~ msgstr "韩语"
+
+#~ msgid "Dutch"
+#~ msgstr "荷兰语"
+
+#~ msgid "Polish"
+#~ msgstr "波兰语"
+
+#~ msgid "Turkish"
+#~ msgstr "土耳其语"
+
+#~ msgid "Vietnamese"
+#~ msgstr "越南语"
+
+#~ msgid "Thai"
+#~ msgstr "泰语"
+
+#~ msgid "Indonesian"
+#~ msgstr "印尼语"
+
+#~ msgid "Malay"
+#~ msgstr "马来语"
+
+#~ msgid "Ukrainian"
+#~ msgstr "乌克兰语"
+
+#~ msgid "Czech"
+#~ msgstr "捷克语"
+
+#~ msgid "Greek"
+#~ msgstr "希腊语"
+
+#~ msgid "Hebrew"
+#~ msgstr "希伯来语"
+
+#~ msgid "Hungarian"
+#~ msgstr "匈牙利语"
+
+#~ msgid "Romanian"
+#~ msgstr "罗马尼亚语"
+
+#~ msgid "Swedish"
+#~ msgstr "瑞典语"
+
+#~ msgid "Danish"
+#~ msgstr "丹麦语"
+
+#~ msgid "Norwegian"
+#~ msgstr "挪威语"
+
+#~ msgid "Slovak"
+#~ msgstr "斯洛伐克语"
+
+#~ msgid "Bulgarian"
+#~ msgstr "保加利亚语"
+
+#~ msgid "Croatian"
+#~ msgstr "克罗地亚语"
+
+#~ msgid "Serbian"
+#~ msgstr "塞尔维亚语"
+
+#~ msgid "Slovenian"
+#~ msgstr "斯洛文尼亚语"
+
+#~ msgid "Filipino"
+#~ msgstr "菲律宾语"
+
+#~ msgid "Afrikaans"
+#~ msgstr "南非荷兰语"
+
+#~ msgid "Amharic"
+#~ msgstr "阿姆哈拉语"
+
+#~ msgid "Bosnian"
+#~ msgstr "波斯尼亚语"
+
+#~ msgid "Burmese"
+#~ msgstr "缅甸语"
+
+#~ msgid "Estonian"
+#~ msgstr "爱沙尼亚语"
+
+#~ msgid "Georgian"
+#~ msgstr "格鲁吉亚语"
+
+#~ msgid "Icelandic"
+#~ msgstr "冰岛语"
+
+#~ msgid "Irish"
+#~ msgstr "爱尔兰语"
+
+#~ msgid "Kazakh"
+#~ msgstr "哈萨克语"
+
+#~ msgid "Khmer"
+#~ msgstr "高棉语"
+
+#~ msgid "Latvian"
+#~ msgstr "拉脱维亚语"
+
+#~ msgid "Lithuanian"
+#~ msgstr "立陶宛语"
+
+#~ msgid "Maltese"
+#~ msgstr "马耳他语"
+
+#~ msgid "Mongolian"
+#~ msgstr "蒙古语"
+
+#~ msgid "Nepali"
+#~ msgstr "尼泊尔语"
+
+#~ msgid "Persian"
+#~ msgstr "波斯语"
+
+#~ msgid "Sinhala"
+#~ msgstr "僧伽罗语"
+
+#~ msgid "Swahili"
+#~ msgstr "斯瓦希里语"
+
+#~ msgid "Tamil"
+#~ msgstr "泰米尔语"
+
+#~ msgid "Telugu"
+#~ msgstr "泰卢固语"
+
+#~ msgid "Urdu"
+#~ msgstr "乌尔都语"
+
+#~ msgid "Uzbek"
+#~ msgstr "乌兹别克语"
+
+#~ msgid "Armenian"
+#~ msgstr "亚美尼亚语"

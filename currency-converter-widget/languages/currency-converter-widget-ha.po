@@ -1,1192 +1,1514 @@
-# Hausa translation for Currency Converter Widget
-# Copyright (C) 2025 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2025-12-22 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-23 00:56+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Hausa\n"
-"Language: ha\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "Kwana 7"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "Kwana 14"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "Kwana 30"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "Kwana 90"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Mai Canza Kuɗi"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Nuna widget mai canza kuɗi tare da farashin musayar kai tsaye."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "kuɗi"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "mai canza"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "musayar"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "farashi"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "kudi"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Kuɗaɗe"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Kulle Zaɓin Kuɗi"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Hana masu amfani daga canza kuɗaɗe"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Tsarin"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Kudi na Musamman (da alamar comma)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "misali, EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "misali, USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Lokaci na Gaba ɗaya"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Zaɓar bango yana kuma zaɓar launin da ya dace da shi. Har yanzu za ka iya canza launin ƙayatarwa a ƙasa."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Goge shi don zaɓar rubutu mai duhu ko fari ta atomatik."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Harshe"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Nuna Tutar"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Nuna Labels"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Nuna \"Daga\" da \"Zu\" labels a sama da zaɓin kuɗi"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Nuna Maballin Canji"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Alamar da za a danna"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Sa \"Powered by Currency.Wiki\" ya zama mai danna"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Nuna Alamar Kuɗi"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Nuna alamar kuɗi maimakon lambar ISO"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Ƙara wani kyakkyawan, mai canza kuɗi wanda za'a iya keɓancewa zuwa shafin WordPress ɗinka. Farashin musayar a lokacin gaske, salon widget 16, kuɗaɗen sama da 170. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Widget Mai Canza Kuɗi"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Saituna"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Ƙara wani kyakkyawan, mai canza kuɗi wanda za'a iya keɓancewa zuwa shafin WordPress ɗinka. Farashin musayar a lokacin gaske, salon widget 11, kuɗaɗen sama da 170. An ƙarfafa ta Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Kit na Kuɗi"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
-msgstr "Mai Canza Kuɗi"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Taimako & Goyon baya"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Nuna widget mai canza kuɗi tare da farashin musayar kai tsaye."
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Samu taimako tare da Currency Kit"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "kuɗi"
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Dokumenta"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "mai canza"
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Koyi yadda ake amfani da Currency Kit don ƙara kyawawan kayan aikin mai canza kuɗi zuwa shafin WordPress ɗinku."
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "musayar"
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Yi amfani da <strong>[currencywiki_converter]</strong> shortcode don ƙara kayan aikin zuwa rubuce-rubuce da shafuka"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "farashi"
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Keɓance salon kayan aikin, jigo, da launuka daga Dashboard"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "kudi"
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Yi amfani da block na Currency Kit a cikin editan Gutenberg don gyaran gani"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Kwafi lambar embed don amfani da ita a shafukan yanar gizo na waje"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Tambayoyi Masu Yawan Yi"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Ta yaya zan ƙara mai canza kuɗi zuwa shafina?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Yi amfani da shortcode [currencywiki_converter] ko ƙara block na Currency Kit a cikin editan Gutenberg."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Shin zan iya keɓance launukan kayan aikin?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "I, za ku iya! Je zuwa Currency Kit → Dashboard kuma zaɓi launin da kuka fi so daga palette na launi."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Yaushe ake sabunta farashin musayar?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Ana sabunta farashin musayar a cikin lokaci na gaske daga Currency.Wiki API."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Shin kuna buƙatar ƙarin taimako?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Tuntuɓi ƙungiyar goyon bayanmu ko ziyarta takaddunmu don ƙarin bayani."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Samu Taimako"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Saituna"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Nuna mai canza kuɗi a gefen shafin ku. (Tsohon kayan aiki na V2 - yi la'akari da amfani da block na Gutenberg maimakon haka)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Kayan Aikin Mai Canza Kuɗi (Tsoho)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Tsohon Kayan Aiki"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "Wannan kayan aikin tsoho ne na V2. Don ƙarin fasaloli da kyakkyawan keɓancewa, yi amfani da sabon block na Mai Canza Kuɗi a cikin editan Gutenberg."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Suna:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Daga Kuɗi:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "Zuƙowa Kuɗi:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Saituna Masu Ci gaba"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
+msgstr "Mai canza kuɗi"
+
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Rufe mai canza kuɗi"
+
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Buɗe mai canza kuɗi"
+
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "An kwafi"
+
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Kwafi"
+
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Ba ka da izinin yin wannan."
+
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Mai canza kuɗinka bai bayyana a shafinka ba tukuna."
+
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Ƙara shi da dannawa ɗaya: maballin lilo a kowane shafi, a ƙasan rubutun blog ɗinka, ko a gefen shafi."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Zaɓi inda zai bayyana"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Zan ƙara shi da kaina"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Ba a ba ka damar yin hakan ba."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Na gode da amfani da Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Idan ya amfanar da shafinka, ɗan taƙaitaccen bita a WordPress.org yana taimakawa sauran masu shafuka su same shi. Yana ɗaukar kusan minti ɗaya."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Bar bita"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Watakila daga baya"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Na riga na yi"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Tambaya a dandalin goyon baya"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Akwai wani abu da bai yi aiki ba?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Mai canza kuɗinka yana aiki yanzu."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "An ƙara shi zuwa yankin widget da ka zaɓa; motsa ko cire shi a cikin Appearance → Widgets."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Saitunanka sun ajiye."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Ƙara block na Mai Canza Kuɗi zuwa kowane shafi, ko liƙa shortcode da ke ƙasa."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Duba shafinka"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Kunna maballin lilo ko nuna shi a ƙasan rubutunka a ƙarƙashin “Inda zai bayyana” a ƙasa, ko ƙara block zuwa kowane shafi."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Buya"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Rashin wata fasali da nake buƙata"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Bai dace da ƙirar shafina ba"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Ban iya gano yadda zan ƙara shi a shafina ba"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Bai yi aiki ba ko ya nuna kuskure"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Na so in canza farashin shagona, ba nuna mai canza kuɗi ba"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Zan dakatar da amfani da shi na ɗan lokaci"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Wani abu daban"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Kafin ka tafi, me ya sa ka kashe shi?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Danna sau ɗaya yana taimaka mana gyara abin da ya dace. Wannan zaɓi ne."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Akwai wani abu da kake son ƙara wa? (zaɓi ne)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Wace fasali kake buƙata, ko ya kamata ya kasance da wane kallo?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Aika yana tura amsarka, tsawon lokacin da plugin ɗin ya kasance, ko mai canza kuɗi yana shafinka, da sigar plugin, WordPress da yaren shafi tare da Currency.Wiki. Ba a tura adireshin shafi, imel ko bayanan sirri ba."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Aika kuma kashewa"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Tsallake kuma kashewa"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Soke"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Ana kashewa…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Na gode da amfani da Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Kyawawan widgets masu canza kuɗi don WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Jagorar saiti"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Mai Gina Ci gaba"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Salon Widget"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Kuɗaɗe"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Sabo"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Saitunan Zane"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Fuska"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Zaɓuɓɓukan Nuna"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Tsarin Lamba"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Salon"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Kankani"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Mini"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Madaidaici"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Tsawo"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Cikin Layin"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Mini Zane"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Mini + Zane"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Mai Canza da yawa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Mai Faɗaɗa da yawa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Mai Tsayayye da yawa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Farashin Musayar"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Farashin Musayar + Klasik"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Farashin Musayar - Mai Takaitawa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Farashin Mai Takaitawa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Mai Duba Farashi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Nuna Zane"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Nuna Zane - Mai Takaitawa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Mai Duba Farashi Mai Takaitawa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Tall Sidebar + Classic"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Girman"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Karami"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Matsakaici"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Babba"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Na Musamman"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Na Gaba"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Fadin (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Tsawo (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Girman Musamman"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Fadin (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Tsawo (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Saitin Kuɗi"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Daga Kuɗi"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "Zuƙowa Kuɗi"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Adadin Na Gaba"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Kulle Zaɓin Kuɗi"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Kulle kuɗaɗe (masu amfani ba za su iya canza ba)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Hana masu amfani daga canza kuɗaɗe"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Nuna Kuɗaɗe"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Tsarin"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "Mafi Kyawun 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "Mafi Kyawun 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "Mafi Kyawun 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Duk Kuɗaɗe"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Duk (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Duk"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Mafi yawa 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Kudi na Musamman (da alamar comma)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "Mafi Kyawun 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "misali, EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "Mafi Kyawun 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "misali, USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Na Musamman"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Zaɓi har zuwa kudi 10."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Duk"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Mafi yawa kudi 10 don Multi-Converter"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Ƙara Zaɓin Kudi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Zaɓin Menu na Kudi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Kudaden da ke akwai a \\"+ Ƙara Kudi\\" zaɓin"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "Mafi kyawun 3 (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Kudaden da suka fi shahara"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Kudaden da suka fi shahara: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Bincika kudade..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d kudade suna samuwa"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Zaɓi har zuwa kudi 10."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Ƙara Zaɓin Kudi"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Kudaden da ke akwai a \"+ Ƙara Kudi\" zaɓin"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "Mafi Kyawun 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Duk (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "Mafi kyawun 10 kudade: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "Mafi kyawun 20 kudade ciki har da BRL, KRW, SGD, HKD, NZD, da sauransu."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Duk kudade 170+ tare da aikin bincike"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Zaɓin kudi na Musamman"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Lokaci na Gaba ɗaya"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Zaɓin Menu na Kudi"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Lokaci"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Kudaden da suka fi shahara: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "Kwana 7"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Fuska"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "Kwana 14"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "Kwana 30"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "Kwana 90"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Jigo"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Haske"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Duhu"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Auto"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Auto (Tsarin)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Auto (Mai bincike)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Launin Hasken"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Harshe"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Launi na musamman"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Harshe na Widget"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Nuna Tutar"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Zaɓi launukan shafinka. Iyakoki, rubutu mai laushi da rubutun maballi za a daidaita su daga launin don komai ya kasance mai karantawa."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Bango"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Launuka daga jigarka"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "Daga jigarka:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Zaɓar bango yana kuma zaɓar launin ƙayatarwa da ya dace da shi. Har yanzu za ka iya canza launin ƙayatarwa a sama."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Rubutu"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Ta atomatik"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Ta atomatik yana zaɓar rubutu mai duhu ko fari, wanda yafi karantawa a bangon ka."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Gefuna"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Madaidaici"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Laushi"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Zagaye"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Zagaye sosai"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Font"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Sans-serif mai tsabta"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Serif"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Zagaye"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Font ɗin shafinka"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Ana amfani da shi a shafukanka. Wannan samfurin yana nuna font na sans-serif."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Inuwa"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Gefen iyaka"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Gradient"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Zaɓuɓɓukan Nuna"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Nuna tutocin ƙasa"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Nuna Labels"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Nuna labels (Daga/Zu)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Nuna \\"Daga\\" da \\"Zu\\" labels a sama da zaɓin kuɗi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Nuna Maballin Canji"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Nuna maballin canji"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Nuna Alamar"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Nuna alamar"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Alamar da za a danna"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Sa \\"Powered by Currency.Wiki\\" ya zama mai danna"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Nuna hanyar \\"Powered by Currency.Wiki\\""
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Powered by Currency.Wiki\" za a rika nunawa koyaushe. Kashe wannan zaɓin yana cire hanyar haɗin da ake iya danna kawai."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Nuna Alamar Kuɗi"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Nuna alamar kuɗi maimakon lambar ISO"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Tsarin Nuna Kuɗi"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "Lambar ISO"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Alama"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Zaɓi yadda za a nuna kuɗaɗen a cikin widget. Lambobin ISO (USD, EUR) suna da amfani, yayin da alamomi ($, €) na iya zama mafi sananne ga masu amfani."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Nuna hanyar \"Powered by Currency.Wiki\""
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Powered by Currency.Wiki\" za a rika nunawa koyaushe. Kashe wannan zaɓin yana cire hanyar haɗin da ake iya danna kawai."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Tsarin Lamba"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Auto (Mai bincike)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Wurin Decimal"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (Amurka)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Saitunan Zane"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "Amurka (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Lokaci"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (EU)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "EU (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (Faransa)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Faransa (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (Indiya)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "Indiya (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Saitin Widget Mai Canza Kuɗi"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Kyawawan widgets masu canza kuɗi don WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Mai Gina Ci gaba"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Dokumenta"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Saitin Kuɗi"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Saitin Fara Da Sauri"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Mai Sauƙi"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Mafi ƙarancin"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Matsakaici"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Multi-Kuɗi"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Jadawali"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Kulle zaɓin kuɗi"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Nuna tutocin kuɗi"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Nuna lakabin kuɗi"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Enable branding link"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Ajiye Saituna"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Gani Kai Tsaye"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Inda zai bayyana"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Maballin lilo a kowane shafi"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Maballin zagaye a kusurwa wanda ke buɗe mai canza kuɗi. Yana amfani da saitunan da ke sama."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Ƙasan dama"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Ƙasan hagu"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Nisan daga ƙasa"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Nisan daga gefe"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Matsa shi sama idan yana rufe maballin hira ko sanarwar kukis."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Samfurin maballin a shafukanka. Danna shi don gwada mai canza kuɗi."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "A ƙasa kowanne rubutun blog"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Rubuce-rubucen da suka riga sun ƙunshi mai canza kuɗi za a tsallake su."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Rubuce-rubuce kawai"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Rubuce-rubuce da shafuka"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Ƙara a yankin widget"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Yana ƙara shi sau ɗaya. Za ka iya matsar da shi ko cire shi daga Bayyanar → Widgets daga baya."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Zaɓi yankin widget"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Ajiye wurin"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Don shafi guda, yi amfani da shortcode ko block da ke ƙasa."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Shortcode"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Kwafi"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "An Kwafi!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Kwafi wannan shortcode kuma liƙa shi a cikin kowanne rubutu, shafi, ko yankin widget:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Daidaicin Jigo:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Wasu jigogi na WordPress na iya sabani da rubutun widget. Idan ka fuskanci matsalolin nunawa, gwada amfani da yanayin iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Iframe Iyakoki:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Menun zabi suna cikin yankin widget"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Jerin kuɗi masu tsawo na iya buƙatar gungura a cikin widget"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Mafi dacewa don nunin kuɗi da aka kulle ko widgets na mai kallo"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Mafi dacewa don kuɗaɗen da aka kulle ko widgets na mai kallo"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Misalan Shortcode"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Asali:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Gajeren suna:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Kudi na musamman:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Jigon duhu:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Salon mini:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "Tare da zane:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Lambar Embed (Shafukan Waje)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Don embed a shafukan yanar gizo na ba na WordPress ba (HTML, Shopify, Wix, da sauransu), yi amfani da lambar da ke ƙasa:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Script (Ana ba da shawarar)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Zabi na Fallback)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Script Embed (Ana ba da shawarar)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Widget mai cikakken fasali tare da menu na zabi da ke bayyana a gaban abun ciki na kewaye. Mafi kyau don zaɓin kuɗi mai hulɗa."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe Embed (Zabi na Fallback)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Yi amfani da wannan idan embed na script yana haifar da sabani tare da shafin yanar gizonku. Yana aiki a cikin sandbox mai zaman kansa."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Iyakoki:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Jerin kuɗi masu tsawo suna buƙatar gungura a cikin widget"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Mafi dacewa don kuɗaɗen da aka kulle ko widgets na mai kallo"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Gutenberg Block"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Hakanan zaka iya ƙara widget ta amfani da editan block na Gutenberg:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Buɗe editan block a kowanne rubutu ko shafi"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Danna maɓallin + don ƙara sabon block"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "Nemo \\"Mai Canza Kuɗi\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "Nemo \"Mai Canza Kuɗi\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Saita widget a cikin saitin block na gefen"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Kuna buƙatar Taimako?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Ziyarci takaddun mu ko tuntuɓi goyon baya don taimako."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Duba Takaddun"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Shin kuna jin daɗin Widget na Mai Canza Kuɗi?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Ra'ayinku yana taimaka mana inganta! Yana ɗaukar ɗan lokaci kaɗan."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Kimanta Yanzu"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Wataƙila Daga baya"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Watsar"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Taimako & Goyon baya"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Samu taimako tare da Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Koyi yadda ake amfani da Currency Kit don ƙara kyawawan kayan aikin mai canza kuɗi zuwa shafin WordPress ɗinku."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Yi amfani da <strong>[currencywiki_converter]</strong> shortcode don ƙara kayan aikin zuwa rubuce-rubuce da shafuka"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Keɓance salon kayan aikin, jigo, da launuka daga Dashboard"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Yi amfani da block na Currency Kit a cikin editan Gutenberg don gyaran gani"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Kwafi lambar embed don amfani da ita a shafukan yanar gizo na waje"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Tambayoyi Masu Yawan Yi"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Ta yaya zan ƙara mai canza kuɗi zuwa shafina?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Yi amfani da shortcode [currencywiki_converter] ko ƙara block na Currency Kit a cikin editan Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Shin zan iya keɓance launukan kayan aikin?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "I, za ku iya! Je zuwa Currency Kit → Dashboard kuma zaɓi launin da kuka fi so daga palette na launi."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Yaushe ake sabunta farashin musayar?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Ana sabunta farashin musayar a cikin lokaci na gaske daga Currency.Wiki API."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Shin kuna buƙatar ƙarin taimako?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Tuntuɓi ƙungiyar goyon bayanmu ko ziyarta takaddunmu don ƙarin bayani."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Samu Taimako"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Nuna mai canza kuɗi a gefen shafin ku. (Tsohon kayan aiki na V2 - yi la'akari da amfani da block na Gutenberg maimakon haka)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Kayan Aikin Mai Canza Kuɗi (Tsoho)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Tsohon Kayan Aiki"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "Wannan kayan aikin tsoho ne na V2. Don ƙarin fasaloli da kyakkyawan keɓancewa, yi amfani da sabon block na Mai Canza Kuɗi a cikin editan Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Suna:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Daga Kuɗi:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "Zuƙowa Kuɗi:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Saituna Masu Ci gaba"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Adadi"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Daga"
-
-#: Widget Frontend
-msgid "To"
-msgstr "Zu"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Sakamako"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Canza Kuɗi"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "An gudanar da Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Ƙara Kuɗi"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count na :max kuɗaɗe"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "An sabunta ƙarshe:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7K"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14K"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30K"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90K"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "SHAHARA"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Bincika kuɗi..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Cire"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Turanci"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Sifaniyanci"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Faransanci"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Jamusanci"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Italiyanci"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Portuguese"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Portuguese (Brazil)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Rasha"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Jafananci"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Sinanci"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Sinanci (Mai sauƙi)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Sinanci (Tsoho)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Larabci"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Hindi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Bengali"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Koriya"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Dutch"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Polish"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Turkish"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "Vietname"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "Thai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "Indonesian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "Malay"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "Ukrainian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "Czech"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "Greek"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "Hebrew"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "Hungarian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "Romanian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "Swedish"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "Danish"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "Finnish"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "Norwegian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "Slovak"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "Bulgarian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "Croatian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "Serbian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "Slovenian"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "Filipino"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "Afrikaans"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "Amharic"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "Bosnian"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "Burmese"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "Estonian"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "Georgian"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "Icelandic"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "Irish"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "Kazakh"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "Khmer"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "Latvian"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "Lithuanian"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "Maltese"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "Mongolian"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "Nepali"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "Persian"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "Sinhala"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "Swahili"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "Tamil"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "Telugu"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "Urdu"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "Uzbek"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "Armenian"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Gani Kai Tsaye"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Dukkan Salon Widget — Samfurin Kai Tsaye"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Kowane salo tare da farashin kai tsaye, suna sabuntawa a nan cikin burauzarka. Kowanne samfurin yana amfani da launi daban don ka ga yadda kowanne launi yake — zaɓi naka a Bayyanar da ke sama."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Wannan launin rubutu na iya zama wahala a karanta a wannan bango."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Launin jigo yana kusa da bango, don haka sakamako zai yi amfani da launin rubutu maimakon haka."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "Blue"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "Green"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "Purple"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "Red"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "Green"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "Orange"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "Red"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "Pink"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "Slate"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "Pink"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Saita mai canza kuɗinka"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Saita mai canza kuɗinka cikin matakai uku"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Ci gaban saitawa"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Salon"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Kallo"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Zaɓi salo"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Za ka iya canza wannan a kowane lokaci. Samfurin kai tsaye yana nuna zabinka tare da farashin gaske."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Daidaita da shafinka"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Bi na'urar baƙo"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Launin jigo"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "Launuka na farko suna fitowa daga jiganka."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Canza daga"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Canza zuwa"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Baƙi har yanzu za su iya zaɓar kowanne daga cikin kuɗaɗe 170+. Ƙarin zaɓuɓɓuka (yare, tsarin lamba, lokacin jadawali) suna kan shafin saituna."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Inda ya kamata ya bayyana?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Zaɓi ɗaya ko fiye. Za ka iya kashe waɗannan daga baya a shafin saituna."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Ƙaramin maballin zagaye a kusurwa. Baƙi suna danna shi don buɗe mai canza kuɗi."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Ana nuna shi a ƙarshen rubutun. Rubuce-rubucen da suka riga sun ƙunshi mai canza kuɗi za a tsallake su."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "A yankin widget"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Yana ƙara shi sau ɗaya a yankin da ka zaɓa, kamar gefen shafi ko ƙasan shafi."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Yankin widget"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Kada a ƙara a yankin widget"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "A kan shafi ɗaya tak"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "A cikin editan, ƙara block na “Currency Converter”, ko liƙa wannan shortcode:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Tsallake saitawa"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Baya"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Gaba"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Gama saitawa"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Samfurin kai tsaye"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Samfurin widget"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Shin kuna jin daɗin Widget na Mai Canza Kuɗi?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Ra'ayinku yana taimaka mana inganta! Yana ɗaukar ɗan lokaci kaɗan."
+
+#~ msgid "Rate Now"
+#~ msgstr "Kimanta Yanzu"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Wataƙila Daga baya"
+
+#~ msgid "Dismiss"
+#~ msgstr "Watsar"
+
+#~ msgid "Compact"
+#~ msgstr "Kankani"
+
+#~ msgid "Mini"
+#~ msgstr "Mini"
+
+#~ msgid "Tall"
+#~ msgstr "Tsawo"
+
+#~ msgid "Inline"
+#~ msgstr "Cikin Layin"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Mini Zane"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Mini + Zane"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Mai Canza da yawa"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Mai Faɗaɗa da yawa"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Mai Tsayayye da yawa"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Farashin Musayar"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Farashin Musayar + Klasik"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Farashin Musayar - Mai Takaitawa"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Farashin Mai Takaitawa"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Mai Duba Farashi"
+
+#~ msgid "Display Charts"
+#~ msgstr "Nuna Zane"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Nuna Zane - Mai Takaitawa"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Mai Duba Farashi Mai Takaitawa"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Tall Sidebar + Classic"
+
+#~ msgid "Small"
+#~ msgstr "Karami"
+
+#~ msgid "Medium"
+#~ msgstr "Matsakaici"
+
+#~ msgid "Large"
+#~ msgstr "Babba"
+
+#~ msgid "Default"
+#~ msgstr "Na Gaba"
+
+#~ msgid "All Currencies"
+#~ msgstr "Duk Kuɗaɗe"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Mafi yawa kudi 10 don Multi-Converter"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "Mafi kyawun 3 (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Auto (Tsarin)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Nuna Alamar"
+
+#~ msgid "Show branding"
+#~ msgstr "Nuna alamar"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (Amurka)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "Amurka (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (EU)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "EU (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (Faransa)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Faransa (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (Indiya)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "Indiya (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Saitin Widget Mai Canza Kuɗi"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Saitin Fara Da Sauri"
+
+#~ msgid "Simple"
+#~ msgstr "Mai Sauƙi"
+
+#~ msgid "Minimal"
+#~ msgstr "Mafi ƙarancin"
+
+#~ msgid "Sidebar"
+#~ msgstr "Matsakaici"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Multi-Kuɗi"
+
+#~ msgid "Chart"
+#~ msgstr "Jadawali"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Kulle zaɓin kuɗi"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Nuna tutocin kuɗi"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Nuna lakabin kuɗi"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Enable branding link"
+
+#~ msgid "Amount"
+#~ msgstr "Adadi"
+
+#~ msgid "From"
+#~ msgstr "Daga"
+
+#~ msgid "To"
+#~ msgstr "Zu"
+
+#~ msgid "Result"
+#~ msgstr "Sakamako"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Canza Kuɗi"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "An gudanar da Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Ƙara Kuɗi"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count na :max kuɗaɗe"
+
+#~ msgid "Last updated:"
+#~ msgstr "An sabunta ƙarshe:"
+
+#~ msgid "7D"
+#~ msgstr "7K"
+
+#~ msgid "14D"
+#~ msgstr "14K"
+
+#~ msgid "30D"
+#~ msgstr "30K"
+
+#~ msgid "90D"
+#~ msgstr "90K"
+
+#~ msgid "POPULAR"
+#~ msgstr "SHAHARA"
+
+#~ msgid "Search currency..."
+#~ msgstr "Bincika kuɗi..."
+
+#~ msgid "Remove"
+#~ msgstr "Cire"
+
+#~ msgid "English"
+#~ msgstr "Turanci"
+
+#~ msgid "Spanish"
+#~ msgstr "Sifaniyanci"
+
+#~ msgid "French"
+#~ msgstr "Faransanci"
+
+#~ msgid "German"
+#~ msgstr "Jamusanci"
+
+#~ msgid "Italian"
+#~ msgstr "Italiyanci"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portuguese"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Portuguese (Brazil)"
+
+#~ msgid "Russian"
+#~ msgstr "Rasha"
+
+#~ msgid "Japanese"
+#~ msgstr "Jafananci"
+
+#~ msgid "Chinese"
+#~ msgstr "Sinanci"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Sinanci (Mai sauƙi)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Sinanci (Tsoho)"
+
+#~ msgid "Arabic"
+#~ msgstr "Larabci"
+
+#~ msgid "Hindi"
+#~ msgstr "Hindi"
+
+#~ msgid "Bengali"
+#~ msgstr "Bengali"
+
+#~ msgid "Korean"
+#~ msgstr "Koriya"
+
+#~ msgid "Dutch"
+#~ msgstr "Dutch"
+
+#~ msgid "Polish"
+#~ msgstr "Polish"
+
+#~ msgid "Turkish"
+#~ msgstr "Turkish"
+
+#~ msgid "Vietnamese"
+#~ msgstr "Vietname"
+
+#~ msgid "Thai"
+#~ msgstr "Thai"
+
+#~ msgid "Indonesian"
+#~ msgstr "Indonesian"
+
+#~ msgid "Malay"
+#~ msgstr "Malay"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Ukrainian"
+
+#~ msgid "Czech"
+#~ msgstr "Czech"
+
+#~ msgid "Greek"
+#~ msgstr "Greek"
+
+#~ msgid "Hebrew"
+#~ msgstr "Hebrew"
+
+#~ msgid "Hungarian"
+#~ msgstr "Hungarian"
+
+#~ msgid "Romanian"
+#~ msgstr "Romanian"
+
+#~ msgid "Swedish"
+#~ msgstr "Swedish"
+
+#~ msgid "Danish"
+#~ msgstr "Danish"
+
+#~ msgid "Norwegian"
+#~ msgstr "Norwegian"
+
+#~ msgid "Slovak"
+#~ msgstr "Slovak"
+
+#~ msgid "Bulgarian"
+#~ msgstr "Bulgarian"
+
+#~ msgid "Croatian"
+#~ msgstr "Croatian"
+
+#~ msgid "Serbian"
+#~ msgstr "Serbian"
+
+#~ msgid "Slovenian"
+#~ msgstr "Slovenian"
+
+#~ msgid "Filipino"
+#~ msgstr "Filipino"
+
+#~ msgid "Afrikaans"
+#~ msgstr "Afrikaans"
+
+#~ msgid "Amharic"
+#~ msgstr "Amharic"
+
+#~ msgid "Bosnian"
+#~ msgstr "Bosnian"
+
+#~ msgid "Burmese"
+#~ msgstr "Burmese"
+
+#~ msgid "Estonian"
+#~ msgstr "Estonian"
+
+#~ msgid "Georgian"
+#~ msgstr "Georgian"
+
+#~ msgid "Icelandic"
+#~ msgstr "Icelandic"
+
+#~ msgid "Irish"
+#~ msgstr "Irish"
+
+#~ msgid "Kazakh"
+#~ msgstr "Kazakh"
+
+#~ msgid "Khmer"
+#~ msgstr "Khmer"
+
+#~ msgid "Latvian"
+#~ msgstr "Latvian"
+
+#~ msgid "Lithuanian"
+#~ msgstr "Lithuanian"
+
+#~ msgid "Maltese"
+#~ msgstr "Maltese"
+
+#~ msgid "Mongolian"
+#~ msgstr "Mongolian"
+
+#~ msgid "Nepali"
+#~ msgstr "Nepali"
+
+#~ msgid "Persian"
+#~ msgstr "Persian"
+
+#~ msgid "Sinhala"
+#~ msgstr "Sinhala"
+
+#~ msgid "Swahili"
+#~ msgstr "Swahili"
+
+#~ msgid "Tamil"
+#~ msgstr "Tamil"
+
+#~ msgid "Telugu"
+#~ msgstr "Telugu"
+
+#~ msgid "Urdu"
+#~ msgstr "Urdu"
+
+#~ msgid "Uzbek"
+#~ msgstr "Uzbek"
+
+#~ msgid "Armenian"
+#~ msgstr "Armenian"

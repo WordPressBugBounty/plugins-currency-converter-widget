@@ -2,13 +2,13 @@
 Contributors: currencywiki
 Tags: currency converter, exchange rates, currency calculator, forex, money converter
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.2.0
+Stable tag: 4.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free, fast, and beautiful currency converter widget with 170+ currencies, live exchange rates, and 11 widget styles.
+Free, fast, and beautiful currency converter widget with 170+ currencies, live exchange rates, and 16 widget styles.
 
 == Description ==
 
@@ -16,11 +16,14 @@ Free, fast, and beautiful currency converter widget with 170+ currencies, live e
 
 [View Full Documentation](https://currency.wiki/tools/wordpress/doc)
 
-Convert currencies on the go with our free Android app: [Currency Converter App](https://play.google.com/store/apps/details?id=com.currencywiki.app)
+Convert currencies on the go with our free apps: [Android app](https://play.google.com/store/apps/details?id=com.currencywiki.app) | [iOS app](https://apps.apple.com/app/currency-converter-ai-scanner/id6806923596)
+
+Selling on Shopify? Show prices in each visitor's currency with our [Shopify app](https://apps.shopify.com/currency-wiki).
 
 = Key Features =
 
-* **11 Widget Styles** - Mini, Square, Tall, Inline, Compact, Mini Chart, Multi Currency, and more
+* **16 Widget Styles** - Mini, Square, Tall, Inline, Compact, Mini Chart, Multi Currency, and more
+* **Your Own Colors** - Five styles (Split, Classic Card, Pocket Table, Rate List, Inline Bar) take your site's background, text and accent colors, with currency symbols instead of flags
 * **170+ Currencies** - All major world currencies with live exchange rates
 * **Gutenberg Block** - Native WordPress block editor support
 * **Shortcode Support** - Use [currencywiki_converter] anywhere
@@ -71,7 +74,7 @@ Search for "Currency Converter" in the block inserter and customize in the sideb
 
 **All Shortcode Attributes:**
 
-* `style` - Widget style (mini, square, tall, inline, compact, mini-chart, multi-expandable, multi-fixed, rates-compact, rates-viewer, rates-viewer-compact)
+* `style` - Widget style (mini, square, tall, inline, compact, mini-chart, multi-expandable, multi-fixed, rates-compact, rates-viewer, rates-viewer-compact, split, card, pocket, rate-list, bar)
 * `theme` - Theme (auto, light, dark)
 * `accent` - Accent color hex without # (2563eb, 059669, 7c3aed, dc2626, ea580c, 475569)
 * `from` - Source currency code (USD, EUR, GBP, etc.)
@@ -86,6 +89,18 @@ Search for "Currency Converter" in the block inserter and customize in the sideb
 * `format` - Number format (auto, en-US, de-DE, fr-FR, de-CH)
 * `decimals` - Decimal places (0-6)
 
+**Colour styles only** (split, card, pocket, rate-list, bar):
+
+* `bg` - Background color hex without # (for example 12284b)
+* `text` - Text color hex without #, or auto (default) to pick dark or white text
+* `radius` - Corner rounding in pixels, 0-24 (default 12)
+* `font` - sans, serif, rounded, or site to use your theme's font
+* `shadow` - Shadow (1/0)
+* `border` - Border (1/0)
+* `gradient` - Gradient background, card and rate-list only (1/0)
+
+Example: `[currencywiki_converter style="split" bg="12284b" accent="ffc23d"]`
+
 == External services ==
 
 This plugin relies on an external service to render the widget and to supply live exchange rates: **Currency.Wiki**, operated by CurrencyWiki Technologies LLC.
@@ -98,7 +113,8 @@ The widget is drawn by a small JavaScript embed hosted at `widget.currency.wiki`
 
 * **On every page view where the widget is displayed**, the visitor's browser loads the widget from `https://widget.currency.wiki/v3/` — either the `script.js` injector or the `/v3/embed` iframe, depending on the embed method you chose. To show live numbers it then requests current rates, and for chart styles historical data, from `https://api.currency.wiki`, and flag images from `https://cdn.currency.wiki/flags/`. These requests carry the display settings you configured — currency pair, amount, style, theme, accent color, language, and similar display options — as URL parameters. As with any web request, the visitor's IP address and user agent are visible to the server.
 * **No personal data is collected, and no cookies are set.** Exchange rates and flags are public reference data; nothing about your visitor is sent beyond the ordinary contents of an HTTP request.
-* **In the WordPress admin**, live previews are loaded from `https://widget.currency.wiki/v3/embed` (flagged `preview=1` so they are not counted as a site using the widget) on two screens: the settings dashboard, which shows a live preview and an "All Widget Styles" gallery, and the block editor, which previews the block as you configure it. These send the same display settings listed above; no personal data is sent from the admin.
+* **Optional uninstall survey.** When you click Deactivate on the Plugins screen, a short optional form asks why. Only if you click "Send and deactivate" does the plugin send a request to `https://currency.wiki/api/wp-plugin/feedback` containing: the reason you picked, any text you typed, the plugin version, the WordPress version, your site language, how many days the plugin was installed, and whether the converter was on your site. It does not send your site address, email or any personal details. Clicking "Skip and deactivate" sends nothing.
+* **In the WordPress admin**, live previews are loaded from `https://widget.currency.wiki/v3/embed` (flagged `preview=1` so they are not counted as a site using the widget) on three screens: the setup screen shown after activation, the settings dashboard, which shows a live preview and an "All Widget Styles" gallery, and the block editor, which previews the block as you configure it. These send the same display settings listed above; no personal data is sent from the admin.
 
 **Terms and privacy**
 
@@ -107,10 +123,10 @@ The widget is drawn by a small JavaScript embed hosted at `widget.currency.wiki`
 
 == Installation ==
 
-1. Upload the `currency-converter-widget` folder to `/wp-content/plugins/`
-2. Activate the plugin through the 'Plugins' menu in WordPress
-3. Go to Settings > Currency Converter to customize defaults
-4. Use the Gutenberg block or shortcode to add the widget
+1. Install the plugin from Plugins → Add New, or upload the `currency-converter-widget` folder to `/wp-content/plugins/`
+2. Activate it. A short setup screen opens: pick a style, match the colors to your site, and choose where the converter appears (a floating button, below your blog posts, or a widget area)
+3. Change anything later under Currency Kit in the admin menu
+4. To place it on a specific page, use the Currency Converter block or the `[currencywiki_converter]` shortcode
 
 == Frequently Asked Questions ==
 
@@ -151,6 +167,32 @@ You can disable the clickable link, but the branding text is always shown.
 6. Gutenberg Block Editor - Settings Panel
 
 == Changelog ==
+= 4.4.0 =
+* New: Five styles that use your site's own colors - Split, Classic Card, Pocket Table (rate, 30-day chart and a table of common amounts), Rate List and Inline Bar
+* New: Pick the background and text color as well as the accent, with swatches from your theme's color palette; borders, softer text and button text are worked out so everything stays readable
+* New: Corner rounding, font (including your theme's own font), shadow, border and gradient options for these styles
+* The new styles show currency symbols instead of flag images, and switching currencies needs no extra requests
+* New: Picking a background also picks an accent color that goes with it (from your theme's palette when it has one); an accent you chose yourself is kept as long as it stays readable
+* New: Floating button position sliders - move it up or in from the corner, so it doesn't cover a chat button or cookie banner
+* New: Live preview of the floating button under "Where it appears" - click it to try the converter
+* Improved: With the new styles, the floating button opens the converter itself, with no extra frame, and the button turns into a close button
+* Improved: The floating button's icon switches to dark on light accent colors so it stays visible
+* Fixed: The settings screens and block editor now appear in your site's language. Translations for 77 languages are included and complete
+* Changed: The review request now waits until the converter has been on your site for a week, and appears on the Dashboard and Plugins screens as well as the settings page. It is easy to dismiss and never shows again after you answer
+* Gutenberg block and shortcode support all of the new options
+
+= 4.3.1 =
+* Fixed: The "converter isn’t on your site yet" reminder no longer appears on sites that show the converter through pasted embed code, Insert Headers and Footers, Oxygen, Breakdance, or Bricks header and footer templates
+
+= 4.3.0 =
+* Added: Setup screen after activation — pick a style, match your theme's colors, and choose where the converter appears, with a live preview
+* Added: One-click placement — a floating converter button on every page, the converter below every blog post, or in a widget area. Change it any time under "Where it appears"
+* Added: Accent color suggestions taken from your theme's own color palette
+* Added: A reminder on the Dashboard and Plugins screens if the converter isn't on your site yet
+* Added: Optional one-question survey when you deactivate the plugin (nothing is sent unless you choose to send it)
+* Improved: The floating button loads the converter only when a visitor opens it, so it adds nothing to page load
+* Improved: The plugin no longer writes to the database on every page view that shows the widget
+
 = 4.2.0 =
 * Added: "All Widget Styles" live gallery on the settings dashboard — every style rendered with live rates, each shown in a different accent color so you can see all eleven at a glance and copy the shortcode for the one you want
 
@@ -195,6 +237,15 @@ You can disable the clickable link, but the branding text is always shown.
 * Initial release
 
 == Upgrade Notice ==
+
+= 4.4.0 =
+Adds five converter styles that take your site's own colors, floating button position controls, and complete translations of the settings screens in 77 languages.
+
+= 4.3.1 =
+Fixes a reminder that could wrongly say the converter isn’t on your site when it was added with embed code or a page builder.
+
+= 4.3.0 =
+Adds a setup screen and one-click placement: a floating converter button, below every blog post, or in a widget area.
 
 = 4.2.0 =
 Adds an "All Widget Styles" live gallery to the settings dashboard so you can preview every style at once.

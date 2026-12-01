@@ -1,1192 +1,1514 @@
-# Lithuanian translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:20+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Lithuanian\n"
-"Language: lt_LT\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 dienos"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 dienų"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 dienų"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 dienų"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Valiutos keitiklis"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Rodyti valiutos keitiklio valdiklį su gyvais valiutų kursais."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "valiuta"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "keitiklis"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "kursai"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "kainos"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "pinigai"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Valiutos"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Užrakinti Valutos Pasirinkimą"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Užkirsti kelią naudotojams keisti valiutas"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Išankstinis"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Pasirinktinos valiutos (atskirtos kableliais)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "pvz., EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "pvz., USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Numatytasis laikotarpis"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Pasirinkus foną, taip pat parenkamas prie jo derantis akcentas. Akcentą vis tiek galite pakeisti žemiau."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Išvalykite, kad tekstas automatiškai būtų tamsus arba baltas."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Kalba"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Rodyti vėliavas"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Rodyti etiketes"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Rodyti \"Iš\" ir \"Į\" etiketes virš valiutų išskleidžiamųjų sąrašų"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Rodyti keitimo mygtuką"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Paspaudžiamas prekės ženklas"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Padaryti \"Powered by Currency.Wiki\" paspaudžiamu"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Rodyti valiutos simbolį"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Rodyti valiutos simbolį vietoj ISO kodo"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Pridėkite gražų, pritaikomą valiutos keitiklio valdiklį prie savo WordPress svetainės. Realaus laiko valiutų kursai, 16 valdiklio stilių, 170+ valiutų. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Valiutos keitiklio valdiklis"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Nustatymai"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Pridėkite gražų, pritaikomą valiutos keitiklio valdiklį prie savo WordPress svetainės. Realaus laiko valiutų kursai, 11 valdiklio stilių, 170+ valiutų. Palaiko Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Valiutos rinkinys"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Pagalba ir parama"
+
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Gaukite pagalbos su Currency Kit"
+
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Dokumentacija"
+
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Sužinokite, kaip naudoti Currency Kit, kad pridėtumėte gražius valiutos konverterių valdiklius prie savo WordPress svetainės."
+
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Naudokite <strong>[currencywiki_converter]</strong> trumpinį, kad pridėtumėte valdiklius į įrašus ir puslapius"
+
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Pridėkite valdiklio stilių, temą ir spalvas iš valdymo pulto"
+
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Naudokite Currency Kit bloką Gutenberg redaktoriuje vizualiam redagavimui"
+
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Kopijuokite įterpimo kodą, kad naudotumėte išorinėse svetainėse"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Dažnai užduodami klausimai"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Kaip pridėti valiutos konverterį prie savo puslapio?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Naudokite trumpinį [currencywiki_converter] arba pridėkite Currency Kit bloką Gutenberg redaktoriuje."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Ar galiu pritaikyti valdiklio spalvas?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Taip! Eikite į Currency Kit → Valdymo pultas ir pasirinkite pageidaujamą akcento spalvą iš spalvų paletės."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Kaip dažnai atnaujinamos valiutų kursai?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Valiutų kursai atnaujinami realiu laiku iš Currency.Wiki API."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Reikia daugiau pagalbos?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Susisiekite su mūsų palaikymo komanda arba apsilankykite mūsų dokumentacijoje, kad gautumėte daugiau informacijos."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Gauti pagalbą"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Nustatymai"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Rodyti valiutos konverterį savo šoninėje juostoje. (Paveldimas V2 valdiklis - apsvarstykite galimybę naudoti Gutenberg bloką vietoj jo)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Valiutos konverterio valdiklis (paveldimas)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Paveldimas valdiklis"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "Tai paveldimas V2 valdiklis. Dėl daugiau funkcijų ir geresnio pritaikymo naudokite naują valiutos konverterio bloką Gutenberg redaktoriuje."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Pavadinimas:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Iš valiutos:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "Į valiutą:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Išplėstiniai nustatymai"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
 msgstr "Valiutos keitiklis"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Rodyti valiutos keitiklio valdiklį su gyvais valiutų kursais."
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Uždaryti valiutos keitiklį"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "valiuta"
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Atidaryti valiutos keitiklį"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "keitiklis"
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Nukopijuota"
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "kursai"
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Kopijuoti"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "kainos"
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Neturite leidimo tai atlikti."
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "pinigai"
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Jūsų valiutos keitiklis dar nėra jūsų svetainėje."
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Pridėkite jį vienu paspaudimu: kaip plaukiojantį mygtuką kiekviename puslapyje, po tinklaraščio įrašais arba šoninėje juostoje."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Pasirinkite, kur jis bus rodomas"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Pridėsiu pats"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Jums neleidžiama to atlikti."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Ačiū, kad naudojate Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Jei jis buvo naudingas jūsų svetainėje, trumpa apžvalga WordPress.org padės kitiems svetainių savininkams jį atrasti. Tai užtruks apie minutę."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Palikti atsiliepimą"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Gal vėliau"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Jau palikau"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Klauskite pagalbos forume"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Kažkas neveikia?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Jūsų valiutos keitiklis jau veikia."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "Jis buvo pridėtas į jūsų pasirinktą valdiklio sritį; perkelkite arba pašalinkite jį Išvaizda → Valdikliai."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Nustatymai išsaugoti."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Pridėkite Currency Converter bloką į bet kurį puslapį arba įklijuokite žemiau pateiktą trumpinį."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Peržiūrėti svetainę"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Įjunkite plaukiojantį mygtuką arba rodykite jį po įrašais skiltyje „Kur jis rodomas“ žemiau, arba pridėkite bloką į bet kurį puslapį."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Slėpti"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Trūksta man reikalingos funkcijos"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Neatitinka mano svetainės dizaino"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Nesupratau, kaip jį pridėti prie savo svetainės"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Neveikė arba rodė klaidą"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Norėjau konvertuoti parduotuvės kainas, o ne rodyti keitiklį"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Laikinai išjungiu"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Kažkas kita"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Prieš išeidami, kas paskatino jus jį išjungti?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Vienas paspaudimas padeda mums išspręsti svarbiausius dalykus. Tai neprivaloma."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Norite ką nors pridėti? (neprivaloma)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Kokios funkcijos trūksta arba kaip ji turėtų atrodyti?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Siųsdami dalinatės savo atsakymu, kiek laiko įskiepis buvo įdiegtas, ar keitiklis buvo jūsų svetainėje, bei savo įskiepio, WordPress ir svetainės kalbos versijomis su Currency.Wiki. Jokio svetainės adreso, el. pašto ar asmeninių duomenų."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Siųsti ir išjungti"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Praleisti ir išjungti"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Atšaukti"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Išjungiama…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Ačiū, kad naudojate Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Gražūs valiutos keitiklio valdikliai WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Diegimo gidas"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Išplėstinis kūrėjas"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Valdiklio stilius"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Valiutos"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Nauja"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Diagramos nustatymai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Išvaizda"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Rodymo parinktys"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Skaičiaus formatas"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Stilius"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Kompaktiškas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Mini"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Kvadratinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Aukštas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Inline"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Mini diagrama"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Mini + diagrama"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Daugiavaldis keitiklis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Daugiaplatis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Daugiakietis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Valiutų kursai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Valiutų kursai + klasikinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Valiutų kursai - Kompaktiškas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Kursai Kompaktiškas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Kursų Peržiūros"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Rodyti Diagramas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Rodyti Diagramas - Kompaktiškas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Kursų Peržiūros Kompaktiškas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Aukštas Šoninis Baras + Klasikinis"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Dydis"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Mažas"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Vidutinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Didelis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Pasirinktinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Numatytasis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Plotis (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Aukštis (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Pasirinktini Išmatavimai"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Plotis (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Aukštis (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Valiutos nustatymai"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Iš Valutos"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "Į Valutą"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Numatytasis Kiekis"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Užrakinti Valutos Pasirinkimą"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Užrakinti valiutas (naudotojai negali keisti)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Užkirsti kelią naudotojams keisti valiutas"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Rodyti Valiutas"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Išankstinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "Top 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "Top 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "Top 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Visos Valiutos"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Visos (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Visos"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Max 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Pasirinktinos valiutos (atskirtos kableliais)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "Top 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "pvz., EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "Top 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "pvz., USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Pasirinktinis"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Pasirinkite iki 10 valiutų."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Visos"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Max 10 valiutų Multi-Converter"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Pridėti valiutos išskleidžiamąjį meniu"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Išskleidžiamojo meniu valiutos"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Valiutos, prieinamos \\"+ Pridėti valiutą\\" išskleidžiamajame meniu"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "3 geriausios (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Populiariausios valiutos"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Populiariausios valiutos: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Ieškoti valiutų..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d valiutų prieinama"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Pasirinkite iki 10 valiutų."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Pridėti valiutos išskleidžiamąjį meniu"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Valiutos, prieinamos \"+ Pridėti valiutą\" išskleidžiamajame meniu"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "Top 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Visos (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "10 geriausių valiutų: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "20 geriausių valiutų, įskaitant BRL, KRW, SGD, HKD, NZD ir kt."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Visos 170+ valiutų su paieškos funkcija"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Pasirinktinė valiutų atranka"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Numatytasis laikotarpis"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Išskleidžiamojo meniu valiutos"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Laikotarpis"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Populiariausios valiutos: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 dienos"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Išvaizda"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 dienų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 dienų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 dienų"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Tema"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Šviesi"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Tamsi"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Automatinė"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Automatinė (sistema)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Automatinė (naršyklė)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Akcento spalva"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Kalba"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Pasirinktinė spalva"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Widget kalba"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Rodyti vėliavas"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Pasirinkite savo svetainės spalvas. Rėmeliai, švelnesnis tekstas ir mygtukų tekstas parenkami automatiškai, kad viskas išliktų įskaitoma."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Fonas"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Spalvos iš jūsų temos"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "Iš jūsų temos:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Pasirinkus foną, taip pat parenkamas prie jo derantis akcentas. Akcentą vis tiek galite pakeisti aukščiau."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Tekstas"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Automatiškai"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Automatinis parenka tamsų arba baltą tekstą – kuris geriau matomas jūsų fone."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Kamputės"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Kvadratinis"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Švelnūs"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Apvalūs"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Labai apvalūs"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Šriftas"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Šriftas be užraitų"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Su užraitymais"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Apvalintas"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Mano svetainės šriftas"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Naudojamas jūsų puslapiuose. Šioje peržiūroje rodomas šriftas be užraitų."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Šešėlis"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Rėmelis"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Gradientas"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Rodymo parinktys"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Rodyti šalių vėliavas"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Rodyti etiketes"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Rodyti etiketes (Iš/Iš)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Rodyti \\"Iš\\" ir \\"Į\\" etiketes virš valiutų išskleidžiamųjų sąrašų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Rodyti keitimo mygtuką"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Rodyti keitimo mygtuką"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Rodyti prekės ženklą"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Rodyti prekės ženklą"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Paspaudžiamas prekės ženklas"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Padaryti \\"Powered by Currency.Wiki\\" paspaudžiamu"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Rodyti \\"Powered by Currency.Wiki\\" nuorodą"
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "„Powered by Currency.Wiki“ visada bus rodoma. Išjungus šią parinktį pašalinama tik spustelėjama nuoroda."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Rodyti valiutos simbolį"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Rodyti valiutos simbolį vietoj ISO kodo"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Valiutos rodymo formatas"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO kodas"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Simbolis"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Pasirinkite, kaip valiutos rodomos widget'e. ISO kodai (USD, EUR) yra universalūs, o simboliai ($, €) gali būti pažįstamesni vartotojams."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Rodyti \"Powered by Currency.Wiki\" nuorodą"
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "„Powered by Currency.Wiki“ visada bus rodoma. Išjungus šią parinktį pašalinama tik spustelėjama nuoroda."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Skaičiaus formatas"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Automatinė (naršyklė)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Po dešimtainio kablelio"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (JAV)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Diagramos nustatymai"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "JAV (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Laikotarpis"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (ES)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "ES (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (Prancūzų)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Prancūzų (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (Indų)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "Indų (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Valiutos keitiklio valdymo nustatymai"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Gražūs valiutos keitiklio valdikliai WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Išplėstinis kūrėjas"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Dokumentacija"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Valiutos nustatymai"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Greito starto nustatymai"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Paprastas"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Minimalus"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Šoninis"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Daugiavalutis"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Diagrama"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Užrakinti valiutos pasirinkimą"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Rodyti valiutos vėliavas"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Rodyti valiutos etiketes"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Įjungti prekės ženklo nuorodą"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Išsaugoti nustatymus"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Gyvas peržiūra"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Kur rodoma"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Plūduriuojantis mygtukas kiekviename puslapyje"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Apvalus mygtukas kampe, kuris atidaro konverterį. Naudojamos aukščiau esančios nuostatos."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Apatinis dešinys kampas"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Apatinis kairys kampas"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Atstumas nuo apačios"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Atstumas nuo šono"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Pakelkite aukščiau, jei uždengia pokalbio mygtuką ar slapukų juostą."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Mygtuko peržiūra jūsų puslapiuose. Spustelėkite, kad išbandytumėte konverterį."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Po kiekvienu tinklaraščio įrašu"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Įrašai, kuriuose jau yra konverteris, praleidžiami."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Tik įrašai"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Įrašai ir puslapiai"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Pridėti į valdiklio sritį"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Pridedama vieną kartą. Vėliau galite perkelti ar pašalinti per Išvaizda → Valdikliai."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Pasirinkite valdiklio sritį"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Išsaugoti vietą"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Vienam puslapiui naudokite žemiau esantį trumpinį arba bloką."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Trumpasis kodas"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Kopijuoti"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Kopijuota!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Kopijuokite šį trumpąjį kodą ir įklijuokite jį į bet kurį įrašą, puslapį ar valdiklio sritį:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Temos suderinamumas:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Kai kurios WordPress temos gali konfliktuoti su valdiklio skriptu. Jei patiriate rodymo problemų, pabandykite naudoti iframe režimą:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Iframe apribojimai:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Išskleidžiami meniu yra valdiklio srityje"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Ilgos valiutų sąrašai gali reikalauti slinkimo viduje valdiklio"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Geriausiai tinka užrakintiems valiutų rodiniams arba žiūrovo stiliaus valdikliams"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Geriausiai tinka užrakintoms valiutoms arba žiūrovo stiliaus valdikliams"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Trumpųjų kodų pavyzdžiai"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Pagrindinis:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Trumpas aliasas:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Pritaikytos valiutos:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Tamsus režimas:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Mini stilius:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "Su grafiku:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Įterpimo kodas (Išorinės svetainės)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Norint įterpti į ne-WordPress svetaines (HTML, Shopify, Wix ir kt.), naudokite žemiau pateiktą kodą:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Scenarijus (Rekomenduojama)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Atsarginis variantas)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Scenarijaus įterpimas (Rekomenduojama)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Visapusiškas valdiklis su išskleidžiamaisiais meniu, kurie rodomi prieš aplinkinius turinius. Geriausiai tinka interaktyviam valiutos pasirinkimui."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe įterpimas (Atsarginis variantas)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Naudokite tai, jei scenarijaus įterpimas sukelia konfliktus su jūsų svetaine. Veikia izoliuotoje smėlio dėžėje."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Apribojimai:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Ilgos valiutų sąrašai reikalauja slinkti viduje valdiklio"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Geriausiai tinka užrakintoms valiutoms arba žiūrovo stiliaus valdikliams"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Gutenberg blokas"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Taip pat galite pridėti valdiklį naudodami Gutenberg blokų redaktorių:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Atidarykite blokų redaktorių bet kuriame įraše ar puslapyje"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Paspauskite + mygtuką, kad pridėtumėte naują bloką"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
 msgstr "Ieškokite \"Valiutos konverteris\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Konfigūruokite valdiklį blokų nustatymų šoninėje juostoje"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Reikia pagalbos?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Apsilankykite mūsų dokumentacijoje arba susisiekite su palaikymo tarnyba dėl pagalbos."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Peržiūrėti dokumentaciją"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Mėgstate Valiutos konverterio valdiklį?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Jūsų atsiliepimai padeda mums tobulėti! Tam reikia tik akimirkos."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Įvertinkite dabar"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Galbūt vėliau"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Užrakinti"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Pagalba ir parama"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Gaukite pagalbos su Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Sužinokite, kaip naudoti Currency Kit, kad pridėtumėte gražius valiutos konverterių valdiklius prie savo WordPress svetainės."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Naudokite <strong>[currencywiki_converter]</strong> trumpinį, kad pridėtumėte valdiklius į įrašus ir puslapius"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Pridėkite valdiklio stilių, temą ir spalvas iš valdymo pulto"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Naudokite Currency Kit bloką Gutenberg redaktoriuje vizualiam redagavimui"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Kopijuokite įterpimo kodą, kad naudotumėte išorinėse svetainėse"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Dažnai užduodami klausimai"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Kaip pridėti valiutos konverterį prie savo puslapio?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Naudokite trumpinį [currencywiki_converter] arba pridėkite Currency Kit bloką Gutenberg redaktoriuje."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Ar galiu pritaikyti valdiklio spalvas?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Taip! Eikite į Currency Kit → Valdymo pultas ir pasirinkite pageidaujamą akcento spalvą iš spalvų paletės."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Kaip dažnai atnaujinamos valiutų kursai?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Valiutų kursai atnaujinami realiu laiku iš Currency.Wiki API."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Reikia daugiau pagalbos?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Susisiekite su mūsų palaikymo komanda arba apsilankykite mūsų dokumentacijoje, kad gautumėte daugiau informacijos."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Gauti pagalbą"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Rodyti valiutos konverterį savo šoninėje juostoje. (Paveldimas V2 valdiklis - apsvarstykite galimybę naudoti Gutenberg bloką vietoj jo)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Valiutos konverterio valdiklis (paveldimas)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Paveldimas valdiklis"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "Tai paveldimas V2 valdiklis. Dėl daugiau funkcijų ir geresnio pritaikymo naudokite naują valiutos konverterio bloką Gutenberg redaktoriuje."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Pavadinimas:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Iš valiutos:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "Į valiutą:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Išplėstiniai nustatymai"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Suma"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Iš"
-
-#: Widget Frontend
-msgid "To"
-msgstr "Į"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Rezultatas"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Keisti valiutas"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Teikia Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Pridėti valiutą"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count iš :max valiutų"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Paskutinį kartą atnaujinta:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7D"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14D"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30D"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90D"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "POPULIARI"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Ieškoti valiutos..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Pašalinti"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Anglų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Ispanų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Prancūzų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Vokiečių"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Italų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Portugalų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Portugalų (Brazilija)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Rusų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Japonų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Kinų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Kinų (supaprastinta)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Kinų (tradicinė)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Arabų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Hindų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Bengalų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Korėjiečių"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Nyderlandų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Lenkų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Turkų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "Vietnamiečių"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "Tajų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "Indoneziečių"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "Malaiziečių"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "Ukrainiečių"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "Čekų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "Graikų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "Hebrajų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "Vengrų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "Rumunų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "Švedų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "Danų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "Suomių"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "Norvegų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "Slovakų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "Bulgarų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "Kroatų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "Serbų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "Slovėnų"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "Filipiniečių"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "Afrikiečių"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "Amharų"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "Bosnių"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "Birmiečių"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "Estų"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "Gruzinių"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "Islandų"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "Airių"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "Kazachų"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "Khmerų"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "Latvių"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "Lietuvių"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "Maltiečių"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "Mongolų"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "Nepaliečių"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "Persų"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "Sinhaliečių"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "Svahelio"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "Tamilų"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "Telugų"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "Urdu"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "Uzbekų"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "Armėnų"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Gyvas peržiūra"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Visi valdiklio stiliai — tiesioginė peržiūra"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Kiekvienas stilius su gyvais kursais, atnaujinamais čia pat jūsų naršyklėje. Kiekviena peržiūra naudoja skirtingą akcento spalvą, kad matytumėte, kaip atrodo bet kuri spalva — pasirinkite savo aukščiau per Išvaizda."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Šią teksto spalvą gali būti sunku įskaityti šiame fone."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Akcentas panašus į foną, todėl rezultatuose naudojama teksto spalva."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "Mėlyna"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "Žalia"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "Violetinė"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "Raudona"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "Žalia"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "Oranžinė"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "Raudona"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "Rožinė"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "Juodai pilka"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "Rožinė"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Nustatykite savo valiutos konverterį"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Nustatykite konverterį trimis žingsniais"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Nustatymo eiga"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Stilius"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Išvaizda"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Pasirinkite stilių"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Tai galite keisti bet kada. Tiesioginė peržiūra rodo jūsų pasirinkimą su realiais kursais."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Priderinkite prie savo svetainės"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Sekti lankytojo įrenginį"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Akcento spalva"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "Pirmos spalvos paimtos iš jūsų temos."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Konvertuoti iš"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Konvertuoti į"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Lankytojai vis tiek gali pasirinkti bet kurią iš 170+ valiutų. Daugiau parinkčių (kalba, skaičių formatas, grafiko laikotarpis) rasite nustatymų puslapyje."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Kur turėtų būti rodoma?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Pasirinkite vieną ar daugiau. Vėliau galite išjungti šias vietas nustatymų puslapyje."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Mažas apvalus mygtukas kampe. Lankytojai jį paspaudžia, kad atidarytų konverterį."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Rodoma įrašo teksto pabaigoje. Įrašai, kuriuose jau yra konverteris, praleidžiami."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "Valdiklio srityje"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Pridedama vieną kartą į pasirinktą sritį, pvz., šoninę juostą ar poraštę."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Valdiklio sritis"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Nedėti į valdiklio sritį"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "Konkretčiame puslapyje"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "Redaktoriuje pridėkite „Currency Converter“ bloką arba įklijuokite šį trumpinį:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Praleisti nustatymą"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Atgal"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Toliau"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Baigti nustatymą"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Tiesioginė peržiūra"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Valdiklio peržiūra"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Mėgstate Valiutos konverterio valdiklį?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Jūsų atsiliepimai padeda mums tobulėti! Tam reikia tik akimirkos."
+
+#~ msgid "Rate Now"
+#~ msgstr "Įvertinkite dabar"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Galbūt vėliau"
+
+#~ msgid "Dismiss"
+#~ msgstr "Užrakinti"
+
+#~ msgid "Compact"
+#~ msgstr "Kompaktiškas"
+
+#~ msgid "Mini"
+#~ msgstr "Mini"
+
+#~ msgid "Tall"
+#~ msgstr "Aukštas"
+
+#~ msgid "Inline"
+#~ msgstr "Inline"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Mini diagrama"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Mini + diagrama"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Daugiavaldis keitiklis"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Daugiaplatis"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Daugiakietis"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Valiutų kursai"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Valiutų kursai + klasikinis"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Valiutų kursai - Kompaktiškas"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Kursai Kompaktiškas"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Kursų Peržiūros"
+
+#~ msgid "Display Charts"
+#~ msgstr "Rodyti Diagramas"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Rodyti Diagramas - Kompaktiškas"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Kursų Peržiūros Kompaktiškas"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Aukštas Šoninis Baras + Klasikinis"
+
+#~ msgid "Small"
+#~ msgstr "Mažas"
+
+#~ msgid "Medium"
+#~ msgstr "Vidutinis"
+
+#~ msgid "Large"
+#~ msgstr "Didelis"
+
+#~ msgid "Default"
+#~ msgstr "Numatytasis"
+
+#~ msgid "All Currencies"
+#~ msgstr "Visos Valiutos"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Max 10 valiutų Multi-Converter"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "3 geriausios (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Automatinė (sistema)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Rodyti prekės ženklą"
+
+#~ msgid "Show branding"
+#~ msgstr "Rodyti prekės ženklą"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (JAV)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "JAV (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (ES)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "ES (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (Prancūzų)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Prancūzų (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (Indų)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "Indų (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Valiutos keitiklio valdymo nustatymai"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Greito starto nustatymai"
+
+#~ msgid "Simple"
+#~ msgstr "Paprastas"
+
+#~ msgid "Minimal"
+#~ msgstr "Minimalus"
+
+#~ msgid "Sidebar"
+#~ msgstr "Šoninis"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Daugiavalutis"
+
+#~ msgid "Chart"
+#~ msgstr "Diagrama"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Užrakinti valiutos pasirinkimą"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Rodyti valiutos vėliavas"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Rodyti valiutos etiketes"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Įjungti prekės ženklo nuorodą"
+
+#~ msgid "Amount"
+#~ msgstr "Suma"
+
+#~ msgid "From"
+#~ msgstr "Iš"
+
+#~ msgid "To"
+#~ msgstr "Į"
+
+#~ msgid "Result"
+#~ msgstr "Rezultatas"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Keisti valiutas"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Teikia Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Pridėti valiutą"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count iš :max valiutų"
+
+#~ msgid "Last updated:"
+#~ msgstr "Paskutinį kartą atnaujinta:"
+
+#~ msgid "7D"
+#~ msgstr "7D"
+
+#~ msgid "14D"
+#~ msgstr "14D"
+
+#~ msgid "30D"
+#~ msgstr "30D"
+
+#~ msgid "90D"
+#~ msgstr "90D"
+
+#~ msgid "POPULAR"
+#~ msgstr "POPULIARI"
+
+#~ msgid "Search currency..."
+#~ msgstr "Ieškoti valiutos..."
+
+#~ msgid "Remove"
+#~ msgstr "Pašalinti"
+
+#~ msgid "English"
+#~ msgstr "Anglų"
+
+#~ msgid "Spanish"
+#~ msgstr "Ispanų"
+
+#~ msgid "French"
+#~ msgstr "Prancūzų"
+
+#~ msgid "German"
+#~ msgstr "Vokiečių"
+
+#~ msgid "Italian"
+#~ msgstr "Italų"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portugalų"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Portugalų (Brazilija)"
+
+#~ msgid "Russian"
+#~ msgstr "Rusų"
+
+#~ msgid "Japanese"
+#~ msgstr "Japonų"
+
+#~ msgid "Chinese"
+#~ msgstr "Kinų"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Kinų (supaprastinta)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Kinų (tradicinė)"
+
+#~ msgid "Arabic"
+#~ msgstr "Arabų"
+
+#~ msgid "Hindi"
+#~ msgstr "Hindų"
+
+#~ msgid "Bengali"
+#~ msgstr "Bengalų"
+
+#~ msgid "Korean"
+#~ msgstr "Korėjiečių"
+
+#~ msgid "Dutch"
+#~ msgstr "Nyderlandų"
+
+#~ msgid "Polish"
+#~ msgstr "Lenkų"
+
+#~ msgid "Turkish"
+#~ msgstr "Turkų"
+
+#~ msgid "Vietnamese"
+#~ msgstr "Vietnamiečių"
+
+#~ msgid "Thai"
+#~ msgstr "Tajų"
+
+#~ msgid "Indonesian"
+#~ msgstr "Indoneziečių"
+
+#~ msgid "Malay"
+#~ msgstr "Malaiziečių"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Ukrainiečių"
+
+#~ msgid "Czech"
+#~ msgstr "Čekų"
+
+#~ msgid "Greek"
+#~ msgstr "Graikų"
+
+#~ msgid "Hebrew"
+#~ msgstr "Hebrajų"
+
+#~ msgid "Hungarian"
+#~ msgstr "Vengrų"
+
+#~ msgid "Romanian"
+#~ msgstr "Rumunų"
+
+#~ msgid "Swedish"
+#~ msgstr "Švedų"
+
+#~ msgid "Danish"
+#~ msgstr "Danų"
+
+#~ msgid "Norwegian"
+#~ msgstr "Norvegų"
+
+#~ msgid "Slovak"
+#~ msgstr "Slovakų"
+
+#~ msgid "Bulgarian"
+#~ msgstr "Bulgarų"
+
+#~ msgid "Croatian"
+#~ msgstr "Kroatų"
+
+#~ msgid "Serbian"
+#~ msgstr "Serbų"
+
+#~ msgid "Slovenian"
+#~ msgstr "Slovėnų"
+
+#~ msgid "Filipino"
+#~ msgstr "Filipiniečių"
+
+#~ msgid "Afrikaans"
+#~ msgstr "Afrikiečių"
+
+#~ msgid "Amharic"
+#~ msgstr "Amharų"
+
+#~ msgid "Bosnian"
+#~ msgstr "Bosnių"
+
+#~ msgid "Burmese"
+#~ msgstr "Birmiečių"
+
+#~ msgid "Estonian"
+#~ msgstr "Estų"
+
+#~ msgid "Georgian"
+#~ msgstr "Gruzinių"
+
+#~ msgid "Icelandic"
+#~ msgstr "Islandų"
+
+#~ msgid "Irish"
+#~ msgstr "Airių"
+
+#~ msgid "Kazakh"
+#~ msgstr "Kazachų"
+
+#~ msgid "Khmer"
+#~ msgstr "Khmerų"
+
+#~ msgid "Latvian"
+#~ msgstr "Latvių"
+
+#~ msgid "Lithuanian"
+#~ msgstr "Lietuvių"
+
+#~ msgid "Maltese"
+#~ msgstr "Maltiečių"
+
+#~ msgid "Mongolian"
+#~ msgstr "Mongolų"
+
+#~ msgid "Nepali"
+#~ msgstr "Nepaliečių"
+
+#~ msgid "Persian"
+#~ msgstr "Persų"
+
+#~ msgid "Sinhala"
+#~ msgstr "Sinhaliečių"
+
+#~ msgid "Swahili"
+#~ msgstr "Svahelio"
+
+#~ msgid "Tamil"
+#~ msgstr "Tamilų"
+
+#~ msgid "Telugu"
+#~ msgstr "Telugų"
+
+#~ msgid "Urdu"
+#~ msgstr "Urdu"
+
+#~ msgid "Uzbek"
+#~ msgstr "Uzbekų"
+
+#~ msgid "Armenian"
+#~ msgstr "Armėnų"

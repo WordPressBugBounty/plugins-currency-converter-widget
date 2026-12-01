@@ -1,1192 +1,1514 @@
-# Vietnamese translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:26+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Vietnamese\n"
-"Language: vi\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 Ngày"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 Ngày"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 Ngày"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 Ngày"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Chuyển đổi Tiền tệ"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Hiển thị một tiện ích chuyển đổi tiền tệ với tỷ giá hối đoái trực tiếp."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "tiền tệ"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "chuyển đổi"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "trao đổi"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "tỷ giá"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "tiền"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Các loại tiền tệ"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Khóa Lựa Chọn Tiền Tệ"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Ngăn người dùng thay đổi tiền tệ"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Cài Đặt Sẵn"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Tiền tệ tùy chỉnh (cách nhau bằng dấu phẩy)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "ví dụ: EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "ví dụ: USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Thời gian mặc định"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Khi chọn nền, màu nhấn phù hợp sẽ được chọn cùng. Bạn vẫn có thể thay đổi màu nhấn bên dưới."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Xóa để tự động chọn văn bản tối hoặc trắng."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Hiển thị cờ"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Hiển thị nhãn"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Hiển thị nhãn \"Từ\" và \"Đến\" ở trên các menu thả xuống tiền tệ"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Hiển thị nút hoán đổi"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Thương hiệu có thể nhấp"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Làm cho \"Powered by Currency.Wiki\" có thể nhấp"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Hiển thị ký hiệu tiền tệ"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Hiển thị ký hiệu tiền tệ thay vì mã ISO"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Thêm một tiện ích chuyển đổi tiền tệ đẹp mắt, tùy chỉnh được vào trang WordPress của bạn. Tỷ giá hối đoái theo thời gian thực, 16 kiểu tiện ích, 170+ loại tiền tệ. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Tiện ích Chuyển đổi Tiền tệ"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Cài đặt"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Thêm một tiện ích chuyển đổi tiền tệ đẹp mắt, tùy chỉnh được vào trang WordPress của bạn. Tỷ giá hối đoái theo thời gian thực, 11 kiểu tiện ích, 170+ loại tiền tệ. Được cung cấp bởi Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Bộ Tiền tệ"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
-msgstr "Chuyển đổi Tiền tệ"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Trợ Giúp & Hỗ Trợ"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Hiển thị một tiện ích chuyển đổi tiền tệ với tỷ giá hối đoái trực tiếp."
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Nhận trợ giúp với Currency Kit"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "tiền tệ"
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Tài liệu"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "chuyển đổi"
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Tìm hiểu cách sử dụng Currency Kit để thêm các widget chuyển đổi tiền tệ đẹp mắt vào trang WordPress của bạn."
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "trao đổi"
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Sử dụng shortcode <strong>[currencywiki_converter]</strong> để thêm widget vào bài viết và trang"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "tỷ giá"
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Tùy chỉnh kiểu dáng, chủ đề và màu sắc của widget từ Bảng điều khiển"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "tiền"
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Sử dụng block Currency Kit trong trình chỉnh sửa Gutenberg để chỉnh sửa trực quan"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Sao chép mã nhúng để sử dụng trên các trang web bên ngoài"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Câu Hỏi Thường Gặp"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Làm thế nào để tôi thêm một bộ chuyển đổi tiền tệ vào trang của mình?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Sử dụng shortcode [currencywiki_converter] hoặc thêm block Currency Kit trong trình chỉnh sửa Gutenberg."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Tôi có thể tùy chỉnh màu sắc của widget không?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Có! Đi đến Currency Kit → Bảng điều khiển và chọn màu sắc ưa thích từ bảng màu."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Tần suất cập nhật tỷ giá hối đoái là bao lâu?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Tỷ giá hối đoái được cập nhật theo thời gian thực từ API của Currency.Wiki."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Cần thêm trợ giúp?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Liên hệ với đội ngũ hỗ trợ của chúng tôi hoặc truy cập tài liệu của chúng tôi để biết thêm thông tin."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Nhận Hỗ Trợ"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Hiển thị bộ chuyển đổi tiền tệ trên thanh bên của bạn. (Widget V2 cũ - hãy xem xét sử dụng block Gutenberg thay thế)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Widget Chuyển Đổi Tiền Tệ (Cũ)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Widget Cũ"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "Đây là một widget V2 cũ. Để có thêm tính năng và tùy chỉnh tốt hơn, hãy sử dụng block Chuyển Đổi Tiền Tệ mới trong trình chỉnh sửa Gutenberg."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Tiêu đề:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Từ Tiền Tệ:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "Đến Tiền Tệ:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Cài Đặt Nâng Cao"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
+msgstr "Bộ chuyển đổi tiền tệ"
+
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Đóng bộ chuyển đổi tiền tệ"
+
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Mở bộ chuyển đổi tiền tệ"
+
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Đã sao chép"
+
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Sao chép"
+
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Bạn không có quyền thực hiện thao tác này."
+
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Bộ chuyển đổi tiền tệ của bạn chưa xuất hiện trên trang web."
+
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Thêm chỉ với một cú nhấp: nút nổi trên mọi trang, bên dưới bài viết blog hoặc trên thanh bên."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Chọn vị trí hiển thị"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Tôi sẽ tự thêm"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Bạn không được phép thực hiện thao tác này."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Cảm ơn bạn đã sử dụng Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Nếu tiện ích hữu ích trên trang của bạn, một đánh giá ngắn trên WordPress.org sẽ giúp các chủ trang khác tìm thấy nó. Chỉ mất khoảng một phút."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Để lại đánh giá"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Để sau"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Tôi đã đánh giá rồi"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Hỏi trên diễn đàn hỗ trợ"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Có sự cố gì không hoạt động?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Bộ chuyển đổi tiền tệ của bạn đã hoạt động."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "Nó đã được thêm vào khu vực widget bạn chọn; di chuyển hoặc xóa tại Giao diện → Widget."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Cài đặt của bạn đã được lưu."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Thêm block Currency Converter vào bất kỳ trang nào, hoặc dán shortcode bên dưới."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Xem trang web của bạn"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Bật nút nổi hoặc hiển thị bên dưới bài viết tại mục “Vị trí hiển thị” bên dưới, hoặc thêm block vào bất kỳ trang nào."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Ẩn"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Thiếu tính năng tôi cần"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Không phù hợp với thiết kế trang web của tôi"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Tôi không biết cách thêm vào trang web"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Không hoạt động hoặc báo lỗi"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Tôi muốn chuyển đổi giá cửa hàng, không chỉ hiển thị bộ chuyển đổi"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Tôi chỉ tạm thời vô hiệu hóa"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Lý do khác"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Trước khi rời đi, điều gì khiến bạn vô hiệu hóa tiện ích?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Một cú nhấp giúp chúng tôi cải thiện điều quan trọng. Không bắt buộc."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Có điều gì bạn muốn bổ sung? (không bắt buộc)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Tính năng nào, hoặc bạn muốn giao diện như thế nào?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Khi gửi, bạn chia sẻ câu trả lời, thời gian cài đặt plugin, trạng thái bộ chuyển đổi trên trang, cùng phiên bản plugin, WordPress và ngôn ngữ trang với Currency.Wiki. Không gửi địa chỉ trang, email hay thông tin cá nhân."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Gửi và vô hiệu hóa"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Bỏ qua và vô hiệu hóa"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Hủy"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Đang vô hiệu hóa…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Cảm ơn bạn đã sử dụng Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Các widget chuyển đổi tiền tệ đẹp cho WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Hướng dẫn thiết lập"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Trình xây dựng nâng cao"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Kiểu Tiện ích"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Các loại tiền tệ"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Mới"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Cài đặt Biểu đồ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Giao diện"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Tùy chọn Hiển thị"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Định dạng Số"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Kiểu"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Gọn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Nhỏ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Hình vuông"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Cao"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Nội tuyến"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Biểu đồ Nhỏ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Nhỏ + Biểu đồ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Chuyển đổi Đa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Mở rộng Đa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Cố định Đa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Tỷ giá Hối đoái"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Tỷ giá Hối đoái + Cổ điển"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Tỷ Giá - Gọn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Tỷ Giá Gọn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Người Xem Tỷ Giá"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Hiển Thị Biểu Đồ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Hiển Thị Biểu Đồ - Gọn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Người Xem Tỷ Giá Gọn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Thanh Bên Cao + Cổ Điển"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Kích Thước"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Nhỏ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Vừa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Lớn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Tùy Chỉnh"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Mặc Định"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Chiều Rộng (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Chiều Cao (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Kích Thước Tùy Chỉnh"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Chiều Rộng (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Chiều Cao (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Cài đặt Tiền tệ"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Từ Tiền Tệ"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "Đến Tiền Tệ"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Số Tiền Mặc Định"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Khóa Lựa Chọn Tiền Tệ"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Khóa tiền tệ (người dùng không thể thay đổi)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Ngăn người dùng thay đổi tiền tệ"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Hiển Thị Tiền Tệ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Cài Đặt Sẵn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "Top 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "Top 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "Top 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Tất Cả Tiền Tệ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Tất Cả (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Tất Cả"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Tối đa 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Tiền tệ tùy chỉnh (cách nhau bằng dấu phẩy)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "Top 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "ví dụ: EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "Top 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "ví dụ: USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Tùy Chỉnh"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Chọn tối đa 10 loại tiền tệ."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Tất Cả"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Tối đa 10 loại tiền tệ cho Multi-Converter"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Thêm danh sách thả tiền tệ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Danh sách thả tiền tệ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Các loại tiền tệ có sẵn trong danh sách thả \"+ Thêm tiền tệ\""
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "3 loại tiền tệ hàng đầu (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Các loại tiền tệ phổ biến nhất"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Các loại tiền tệ phổ biến nhất: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Tìm kiếm tiền tệ..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d loại tiền tệ có sẵn"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Chọn tối đa 10 loại tiền tệ."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Thêm danh sách thả tiền tệ"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Các loại tiền tệ có sẵn trong danh sách thả \"+ Thêm tiền tệ\""
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "Top 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Tất Cả (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "10 loại tiền tệ hàng đầu: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "20 loại tiền tệ hàng đầu bao gồm BRL, KRW, SGD, HKD, NZD, v.v."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Tất cả 170+ loại tiền tệ với chức năng tìm kiếm"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Lựa chọn tiền tệ tùy chỉnh"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Thời gian mặc định"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Danh sách thả tiền tệ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Thời gian"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Các loại tiền tệ phổ biến nhất: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 Ngày"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Giao diện"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 Ngày"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 Ngày"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 Ngày"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Giao diện"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Sáng"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Tối"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Tự động"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Tự động (Hệ thống)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Tự động (Trình duyệt)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Màu sắc nổi bật"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Ngôn ngữ"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Màu tùy chỉnh"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Ngôn ngữ tiện ích"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Hiển thị cờ"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Chọn màu sắc cho trang web của bạn. Viền, màu chữ nhẹ và màu nút sẽ được tự động điều chỉnh để đảm bảo dễ đọc."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Nền"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Màu từ chủ đề của bạn"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "Từ chủ đề của bạn:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Khi chọn nền, màu nhấn phù hợp sẽ được chọn cùng. Bạn vẫn có thể thay đổi màu nhấn bên trên."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Văn bản"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Tự động"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Tự động chọn văn bản tối hoặc trắng, tùy theo nền dễ đọc hơn."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Góc bo"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Hình vuông"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Mềm mại"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Bo tròn"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Bo tròn nhiều"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Phông chữ"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Chữ không chân hiện đại"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Chữ có chân"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Chữ bo tròn"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Phông chữ của trang web tôi"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Được sử dụng trên các trang của bạn. Xem trước này hiển thị phông chữ không chân."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Bóng đổ"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Viền"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Chuyển màu"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Tùy chọn Hiển thị"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Hiển thị cờ quốc gia"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Hiển thị nhãn"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Hiển thị nhãn (Từ/Đến)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Hiển thị nhãn \"Từ\" và \"Đến\" ở trên các menu thả xuống tiền tệ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Hiển thị nút hoán đổi"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Hiển thị nút hoán đổi"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Hiển thị thương hiệu"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Hiển thị thương hiệu"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Thương hiệu có thể nhấp"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Làm cho \"Powered by Currency.Wiki\" có thể nhấp"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Hiển thị liên kết \"Powered by Currency.Wiki\""
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Được cung cấp bởi Currency.Wiki\" sẽ luôn được hiển thị. Tắt tùy chọn này chỉ xóa liên kết có thể nhấp."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Hiển thị ký hiệu tiền tệ"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Hiển thị ký hiệu tiền tệ thay vì mã ISO"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Định dạng hiển thị tiền tệ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "Mã ISO"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Ký hiệu"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Chọn cách hiển thị tiền tệ trong tiện ích. Mã ISO (USD, EUR) là phổ quát, trong khi ký hiệu ($, €) có thể quen thuộc hơn với người dùng."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Hiển thị liên kết \"Powered by Currency.Wiki\""
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Được cung cấp bởi Currency.Wiki\" sẽ luôn được hiển thị. Tắt tùy chọn này chỉ xóa liên kết có thể nhấp."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Định dạng Số"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Tự động (Trình duyệt)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Số thập phân"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (Mỹ)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Cài đặt Biểu đồ"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "Mỹ (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Thời gian"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (EU)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "EU (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (Pháp)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Pháp (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (Ấn Độ)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "Ấn Độ (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Cài đặt Widget Chuyển đổi Tiền tệ"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Các widget chuyển đổi tiền tệ đẹp cho WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Trình xây dựng nâng cao"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Tài liệu"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Cài đặt Tiền tệ"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Cài đặt Bắt đầu Nhanh"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Đơn giản"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Tối thiểu"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Thanh bên"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Đa tiền tệ"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Biểu đồ"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Khóa lựa chọn tiền tệ"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Hiển thị cờ tiền tệ"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Hiển thị nhãn tiền tệ"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Bật liên kết thương hiệu"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Lưu cài đặt"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Xem trước trực tiếp"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Vị trí hiển thị"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Nút nổi trên mọi trang"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Một nút tròn ở góc mở bộ chuyển đổi. Sử dụng các cài đặt ở trên."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Góc dưới bên phải"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Góc dưới bên trái"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Khoảng cách từ dưới lên"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Khoảng cách từ cạnh bên"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Di chuyển lên nếu bị che bởi nút chat hoặc banner cookie."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Xem trước nút trên các trang của bạn. Nhấp để thử bộ chuyển đổi."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Bên dưới mỗi bài viết blog"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Các bài viết đã có bộ chuyển đổi sẽ được bỏ qua."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Chỉ bài viết"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Bài viết và trang"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Thêm vào khu vực widget"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Chỉ thêm một lần. Có thể di chuyển hoặc xóa sau tại Giao diện → Widget."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Chọn khu vực widget"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Lưu vị trí"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Đối với một trang riêng lẻ, hãy sử dụng shortcode hoặc block bên dưới."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Mã ngắn"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Sao chép"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Đã sao chép!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Sao chép mã ngắn này và dán vào bất kỳ bài viết, trang hoặc khu vực widget nào:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Tương thích Chủ đề:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Một số chủ đề WordPress có thể xung đột với kịch bản widget. Nếu bạn gặp vấn đề hiển thị, hãy thử sử dụng chế độ iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Giới hạn Iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Các menu thả xuống nằm trong khu vực widget"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Danh sách tiền tệ dài có thể yêu cầu cuộn bên trong widget"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Phù hợp nhất cho hiển thị tiền tệ đã khóa hoặc widget kiểu người xem"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Phù hợp nhất cho các loại tiền đã khóa hoặc widget kiểu người xem"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Ví dụ về mã ngắn"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Cơ bản:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Biệt danh ngắn:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Tiền tệ tùy chỉnh:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Chủ đề tối:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Kiểu mini:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "Có biểu đồ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Mã nhúng (Trang web bên ngoài)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Để nhúng trên các trang web không phải WordPress (HTML, Shopify, Wix, v.v.), hãy sử dụng mã bên dưới:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Mã kịch bản (Khuyến nghị)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Tùy chọn dự phòng)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Nhúng mã kịch bản (Khuyến nghị)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Tiện ích đầy đủ tính năng với các menu thả xuống hiển thị trước nội dung xung quanh. Tốt nhất cho việc chọn tiền tệ tương tác."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Nhúng Iframe (Tùy chọn dự phòng)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Sử dụng cái này nếu nhúng mã kịch bản gây ra xung đột với trang web của bạn. Hoạt động trong môi trường cách ly."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Hạn chế:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Danh sách tiền tệ dài yêu cầu cuộn bên trong tiện ích"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Phù hợp nhất cho các loại tiền đã khóa hoặc widget kiểu người xem"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Khối Gutenberg"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Bạn cũng có thể thêm tiện ích bằng cách sử dụng trình chỉnh sửa khối Gutenberg:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Mở trình chỉnh sửa khối trong bất kỳ bài viết hoặc trang nào"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Nhấp vào nút + để thêm một khối mới"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "Tìm kiếm \\"Bộ chuyển đổi tiền tệ\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "Tìm kiếm \"Bộ chuyển đổi tiền tệ\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Cấu hình tiện ích trong thanh bên cài đặt khối"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Cần giúp đỡ?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Truy cập tài liệu của chúng tôi hoặc liên hệ với hỗ trợ để được trợ giúp."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Xem tài liệu"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Bạn có thích Tiện ích Bộ chuyển đổi tiền tệ không?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Phản hồi của bạn giúp chúng tôi cải thiện! Chỉ mất một chút thời gian."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Đánh giá ngay"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Có thể sau"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Bỏ qua"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Trợ Giúp & Hỗ Trợ"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Nhận trợ giúp với Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Tìm hiểu cách sử dụng Currency Kit để thêm các widget chuyển đổi tiền tệ đẹp mắt vào trang WordPress của bạn."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Sử dụng shortcode <strong>[currencywiki_converter]</strong> để thêm widget vào bài viết và trang"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Tùy chỉnh kiểu dáng, chủ đề và màu sắc của widget từ Bảng điều khiển"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Sử dụng block Currency Kit trong trình chỉnh sửa Gutenberg để chỉnh sửa trực quan"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Sao chép mã nhúng để sử dụng trên các trang web bên ngoài"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Câu Hỏi Thường Gặp"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Làm thế nào để tôi thêm một bộ chuyển đổi tiền tệ vào trang của mình?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Sử dụng shortcode [currencywiki_converter] hoặc thêm block Currency Kit trong trình chỉnh sửa Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Tôi có thể tùy chỉnh màu sắc của widget không?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Có! Đi đến Currency Kit → Bảng điều khiển và chọn màu sắc ưa thích từ bảng màu."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Tần suất cập nhật tỷ giá hối đoái là bao lâu?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Tỷ giá hối đoái được cập nhật theo thời gian thực từ API của Currency.Wiki."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Cần thêm trợ giúp?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Liên hệ với đội ngũ hỗ trợ của chúng tôi hoặc truy cập tài liệu của chúng tôi để biết thêm thông tin."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Nhận Hỗ Trợ"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Hiển thị bộ chuyển đổi tiền tệ trên thanh bên của bạn. (Widget V2 cũ - hãy xem xét sử dụng block Gutenberg thay thế)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Widget Chuyển Đổi Tiền Tệ (Cũ)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Widget Cũ"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "Đây là một widget V2 cũ. Để có thêm tính năng và tùy chỉnh tốt hơn, hãy sử dụng block Chuyển Đổi Tiền Tệ mới trong trình chỉnh sửa Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Tiêu đề:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Từ Tiền Tệ:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "Đến Tiền Tệ:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Cài Đặt Nâng Cao"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Số Tiền"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Từ"
-
-#: Widget Frontend
-msgid "To"
-msgstr "Đến"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Kết Quả"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Hoán Đổi Tiền Tệ"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Được cung cấp bởi Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Thêm Tiền Tệ"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count của :max tiền tệ"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Cập nhật lần cuối:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7D"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14D"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30D"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90D"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "PHỔ BIẾN"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Tìm kiếm tiền tệ..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Xóa"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Tiếng Anh"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Tiếng Tây Ban Nha"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Tiếng Pháp"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Tiếng Đức"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Tiếng Ý"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Tiếng Bồ Đào Nha"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Tiếng Bồ Đào Nha (Brazil)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Tiếng Nga"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Tiếng Nhật"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Tiếng Trung"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Tiếng Trung (Đơn giản hóa)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Tiếng Trung (Truyền thống)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Tiếng Ả Rập"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Tiếng Hindi"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Tiếng Bengal"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Tiếng Hàn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Tiếng Hà Lan"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Tiếng Ba Lan"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Tiếng Thổ Nhĩ Kỳ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "Tiếng Việt"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "Tiếng Thái"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "Tiếng Indonesia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "Tiếng Mã Lai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "Tiếng Ukraina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "Tiếng Séc"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "Tiếng Hy Lạp"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "Tiếng Hebrew"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "Tiếng Hungary"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "Tiếng Romania"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "Tiếng Thụy Điển"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "Tiếng Đan Mạch"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "Tiếng Phần Lan"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "Tiếng Na Uy"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "Tiếng Slovakia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "Tiếng Bulgaria"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "Tiếng Croatia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "Tiếng Serbia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "Tiếng Slovenia"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "Tiếng Filipino"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "Tiếng Afrikaans"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "Tiếng Amhara"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "Tiếng Bosnia"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "Tiếng Miến Điện"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "Tiếng Estonia"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "Tiếng Georgia"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "Tiếng Iceland"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "Tiếng Ireland"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "Tiếng Kazakhstan"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "Tiếng Khmer"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "Latvia"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "Litva"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "Maltese"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "Mông Cổ"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "Nepal"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "Ba Tư"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "Sinhala"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "Swahili"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "Tamil"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "Telugu"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "Urdu"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "Uzbek"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "Armenia"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Xem trước trực tiếp"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Tất cả kiểu widget — Xem trước trực tiếp"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Mỗi kiểu với tỷ giá trực tiếp, cập nhật ngay trong trình duyệt của bạn. Mỗi bản xem trước dùng một màu nhấn khác nhau để bạn xem thử — chọn màu riêng ở phần Giao diện phía trên."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Màu chữ này có thể khó đọc trên nền này."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Màu nhấn gần giống màu nền, nên kết quả sẽ dùng màu chữ thay thế."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "Xanh dương"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "Xanh lá"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "Tím"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "Đỏ"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "Xanh lá"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "Cam"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "Đỏ"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "Hồng"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "Đá slate"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "Hồng"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Cài đặt bộ chuyển đổi tiền tệ của bạn"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Cài đặt bộ chuyển đổi của bạn trong ba bước"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Tiến trình cài đặt"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Kiểu"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Giao diện"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Chọn kiểu"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Bạn có thể thay đổi bất cứ lúc nào. Xem trước trực tiếp hiển thị lựa chọn của bạn với tỷ giá thực."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Phù hợp với trang web của bạn"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Theo thiết bị của khách truy cập"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Màu nhấn"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "Các màu đầu tiên lấy từ chủ đề của bạn."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Chuyển đổi từ"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Chuyển đổi sang"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Khách truy cập vẫn có thể chọn bất kỳ trong hơn 170 loại tiền tệ. Thêm tùy chọn (ngôn ngữ, định dạng số, khoảng thời gian biểu đồ) có trên trang cài đặt."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Nên hiển thị ở đâu?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Chọn một hoặc nhiều. Bạn có thể tắt các mục này sau trên trang cài đặt."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Một nút tròn nhỏ ở góc. Khách truy cập nhấn để mở bộ chuyển đổi."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Hiển thị ở cuối nội dung bài viết. Các bài đã có bộ chuyển đổi sẽ được bỏ qua."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "Trong khu vực widget"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Chỉ thêm một lần vào khu vực bạn chọn, như thanh bên hoặc chân trang."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Khu vực widget"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Không thêm vào khu vực widget"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "Trên một trang cụ thể"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "Trong trình chỉnh sửa, thêm block “Chuyển Đổi Tiền Tệ” hoặc dán shortcode này:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Bỏ qua cài đặt"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Quay lại"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Tiếp theo"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Hoàn tất cài đặt"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Xem trước trực tiếp"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Xem trước widget"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Bạn có thích Tiện ích Bộ chuyển đổi tiền tệ không?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Phản hồi của bạn giúp chúng tôi cải thiện! Chỉ mất một chút thời gian."
+
+#~ msgid "Rate Now"
+#~ msgstr "Đánh giá ngay"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Có thể sau"
+
+#~ msgid "Dismiss"
+#~ msgstr "Bỏ qua"
+
+#~ msgid "Compact"
+#~ msgstr "Gọn"
+
+#~ msgid "Mini"
+#~ msgstr "Nhỏ"
+
+#~ msgid "Tall"
+#~ msgstr "Cao"
+
+#~ msgid "Inline"
+#~ msgstr "Nội tuyến"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Biểu đồ Nhỏ"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Nhỏ + Biểu đồ"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Chuyển đổi Đa"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Mở rộng Đa"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Cố định Đa"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Tỷ giá Hối đoái"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Tỷ giá Hối đoái + Cổ điển"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Tỷ Giá - Gọn"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Tỷ Giá Gọn"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Người Xem Tỷ Giá"
+
+#~ msgid "Display Charts"
+#~ msgstr "Hiển Thị Biểu Đồ"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Hiển Thị Biểu Đồ - Gọn"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Người Xem Tỷ Giá Gọn"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Thanh Bên Cao + Cổ Điển"
+
+#~ msgid "Small"
+#~ msgstr "Nhỏ"
+
+#~ msgid "Medium"
+#~ msgstr "Vừa"
+
+#~ msgid "Large"
+#~ msgstr "Lớn"
+
+#~ msgid "Default"
+#~ msgstr "Mặc Định"
+
+#~ msgid "All Currencies"
+#~ msgstr "Tất Cả Tiền Tệ"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Tối đa 10 loại tiền tệ cho Multi-Converter"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "3 loại tiền tệ hàng đầu (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Tự động (Hệ thống)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Hiển thị thương hiệu"
+
+#~ msgid "Show branding"
+#~ msgstr "Hiển thị thương hiệu"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (Mỹ)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "Mỹ (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (EU)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "EU (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (Pháp)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Pháp (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (Ấn Độ)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "Ấn Độ (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Cài đặt Widget Chuyển đổi Tiền tệ"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Cài đặt Bắt đầu Nhanh"
+
+#~ msgid "Simple"
+#~ msgstr "Đơn giản"
+
+#~ msgid "Minimal"
+#~ msgstr "Tối thiểu"
+
+#~ msgid "Sidebar"
+#~ msgstr "Thanh bên"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Đa tiền tệ"
+
+#~ msgid "Chart"
+#~ msgstr "Biểu đồ"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Khóa lựa chọn tiền tệ"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Hiển thị cờ tiền tệ"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Hiển thị nhãn tiền tệ"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Bật liên kết thương hiệu"
+
+#~ msgid "Amount"
+#~ msgstr "Số Tiền"
+
+#~ msgid "From"
+#~ msgstr "Từ"
+
+#~ msgid "To"
+#~ msgstr "Đến"
+
+#~ msgid "Result"
+#~ msgstr "Kết Quả"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Hoán Đổi Tiền Tệ"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Được cung cấp bởi Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Thêm Tiền Tệ"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count của :max tiền tệ"
+
+#~ msgid "Last updated:"
+#~ msgstr "Cập nhật lần cuối:"
+
+#~ msgid "7D"
+#~ msgstr "7D"
+
+#~ msgid "14D"
+#~ msgstr "14D"
+
+#~ msgid "30D"
+#~ msgstr "30D"
+
+#~ msgid "90D"
+#~ msgstr "90D"
+
+#~ msgid "POPULAR"
+#~ msgstr "PHỔ BIẾN"
+
+#~ msgid "Search currency..."
+#~ msgstr "Tìm kiếm tiền tệ..."
+
+#~ msgid "Remove"
+#~ msgstr "Xóa"
+
+#~ msgid "English"
+#~ msgstr "Tiếng Anh"
+
+#~ msgid "Spanish"
+#~ msgstr "Tiếng Tây Ban Nha"
+
+#~ msgid "French"
+#~ msgstr "Tiếng Pháp"
+
+#~ msgid "German"
+#~ msgstr "Tiếng Đức"
+
+#~ msgid "Italian"
+#~ msgstr "Tiếng Ý"
+
+#~ msgid "Portuguese"
+#~ msgstr "Tiếng Bồ Đào Nha"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Tiếng Bồ Đào Nha (Brazil)"
+
+#~ msgid "Russian"
+#~ msgstr "Tiếng Nga"
+
+#~ msgid "Japanese"
+#~ msgstr "Tiếng Nhật"
+
+#~ msgid "Chinese"
+#~ msgstr "Tiếng Trung"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Tiếng Trung (Đơn giản hóa)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Tiếng Trung (Truyền thống)"
+
+#~ msgid "Arabic"
+#~ msgstr "Tiếng Ả Rập"
+
+#~ msgid "Hindi"
+#~ msgstr "Tiếng Hindi"
+
+#~ msgid "Bengali"
+#~ msgstr "Tiếng Bengal"
+
+#~ msgid "Korean"
+#~ msgstr "Tiếng Hàn"
+
+#~ msgid "Dutch"
+#~ msgstr "Tiếng Hà Lan"
+
+#~ msgid "Polish"
+#~ msgstr "Tiếng Ba Lan"
+
+#~ msgid "Turkish"
+#~ msgstr "Tiếng Thổ Nhĩ Kỳ"
+
+#~ msgid "Vietnamese"
+#~ msgstr "Tiếng Việt"
+
+#~ msgid "Thai"
+#~ msgstr "Tiếng Thái"
+
+#~ msgid "Indonesian"
+#~ msgstr "Tiếng Indonesia"
+
+#~ msgid "Malay"
+#~ msgstr "Tiếng Mã Lai"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Tiếng Ukraina"
+
+#~ msgid "Czech"
+#~ msgstr "Tiếng Séc"
+
+#~ msgid "Greek"
+#~ msgstr "Tiếng Hy Lạp"
+
+#~ msgid "Hebrew"
+#~ msgstr "Tiếng Hebrew"
+
+#~ msgid "Hungarian"
+#~ msgstr "Tiếng Hungary"
+
+#~ msgid "Romanian"
+#~ msgstr "Tiếng Romania"
+
+#~ msgid "Swedish"
+#~ msgstr "Tiếng Thụy Điển"
+
+#~ msgid "Danish"
+#~ msgstr "Tiếng Đan Mạch"
+
+#~ msgid "Norwegian"
+#~ msgstr "Tiếng Na Uy"
+
+#~ msgid "Slovak"
+#~ msgstr "Tiếng Slovakia"
+
+#~ msgid "Bulgarian"
+#~ msgstr "Tiếng Bulgaria"
+
+#~ msgid "Croatian"
+#~ msgstr "Tiếng Croatia"
+
+#~ msgid "Serbian"
+#~ msgstr "Tiếng Serbia"
+
+#~ msgid "Slovenian"
+#~ msgstr "Tiếng Slovenia"
+
+#~ msgid "Filipino"
+#~ msgstr "Tiếng Filipino"
+
+#~ msgid "Afrikaans"
+#~ msgstr "Tiếng Afrikaans"
+
+#~ msgid "Amharic"
+#~ msgstr "Tiếng Amhara"
+
+#~ msgid "Bosnian"
+#~ msgstr "Tiếng Bosnia"
+
+#~ msgid "Burmese"
+#~ msgstr "Tiếng Miến Điện"
+
+#~ msgid "Estonian"
+#~ msgstr "Tiếng Estonia"
+
+#~ msgid "Georgian"
+#~ msgstr "Tiếng Georgia"
+
+#~ msgid "Icelandic"
+#~ msgstr "Tiếng Iceland"
+
+#~ msgid "Irish"
+#~ msgstr "Tiếng Ireland"
+
+#~ msgid "Kazakh"
+#~ msgstr "Tiếng Kazakhstan"
+
+#~ msgid "Khmer"
+#~ msgstr "Tiếng Khmer"
+
+#~ msgid "Latvian"
+#~ msgstr "Latvia"
+
+#~ msgid "Lithuanian"
+#~ msgstr "Litva"
+
+#~ msgid "Maltese"
+#~ msgstr "Maltese"
+
+#~ msgid "Mongolian"
+#~ msgstr "Mông Cổ"
+
+#~ msgid "Nepali"
+#~ msgstr "Nepal"
+
+#~ msgid "Persian"
+#~ msgstr "Ba Tư"
+
+#~ msgid "Sinhala"
+#~ msgstr "Sinhala"
+
+#~ msgid "Swahili"
+#~ msgstr "Swahili"
+
+#~ msgid "Tamil"
+#~ msgstr "Tamil"
+
+#~ msgid "Telugu"
+#~ msgstr "Telugu"
+
+#~ msgid "Urdu"
+#~ msgstr "Urdu"
+
+#~ msgid "Uzbek"
+#~ msgstr "Uzbek"
+
+#~ msgid "Armenian"
+#~ msgstr "Armenia"

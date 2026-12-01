@@ -1,1192 +1,1499 @@
-# Lao translation for Currency Converter Widget
-# Copyright (C) 2025 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2025-12-22 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-23 00:34+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Lao\n"
-"Language: lo\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 ມື້"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 ມື້"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 ມື້"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 ມື້"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "ການແປງເງິນ"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "ແສດສະແດງວິຈິດແປງເງິນທີ່ມີອັດຕາແປງເງິນສົດ."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "ເງິນ"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "ແປງ"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "ແປງເງິນ"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "ອັດຕາ"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "ເງິນ"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "ສະສິນຄ້າ"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "ចាក់សោរូបិយប័ណ្ណ"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "រារាំងអ្នកប្រើពីការប្តូររូបិយប័ណ្ណ"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "លំនាំ"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "ເງິນສໍາລັບປັດຈຸບັນ (ແຕ່ລະສິດສຽງ)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "ຕົວຢ່າງ, EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "ຕົວຢ່າງ, USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "ເວລາດັ່ງເດີນ"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "ເມື່ອເລືອກພື້ນຫຼັງ ລະບົບຈະເລືອກສີສະເຫຼີມດ້ວຍ. ທ່ານຍັງສາມາດປ່ຽນສີສະເຫຼີມໄດ້ທາງລຸ່ມນີ້."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "ລຶບອອກເພື່ອໃຫ້ລະບົບເລືອກສີຕົວອັກສອນຂາວ ຫຼື ດຳໂດຍອັດຕະໂນມັດ."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "ភាសា"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "បង្ហាញសញ្ញា"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "បង្ហាញស្លាក"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "បង្ហាញស្លាក \"ពី\" និង \"ទៅ\" នៅលើបញ្ជីជ្រើសរើសរូបិយវត្ថុ"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "បង្ហាញប៊ូតុងប្ដូរ"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "ម៉ាកអាចចុចបាន"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "ធ្វើឱ្យ \"Powered by Currency.Wiki\" អាចចុចបាន"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "បង្ហាញសញ្ញារូបិយវត្ថុ"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "បង្ហាញសញ្ញារូបិយវត្ថុ ជំនួសកូដ ISO"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "ເພີ່ມວິຈິດແປງເງິນທີ່ສວຍງາມ ແລະປັບແຕ່ງໄດ້ໃນເວັບໄຊທ໌ WordPress ຂອງທ່ານ. ອັດຕາແປງເງິນໃນເວລາແທ້, 16 ສະຕາຍວິຈິດ, 170+ ເງິນສະສິນຄ້າ. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "ວິຈິດແປງເງິນ"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "ການຕັ້ງຄ່າ"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "ເພີ່ມວິຈິດແປງເງິນທີ່ສວຍງາມ ແລະປັດຕິບັດໄດ້ໃຈໃນເວັບໄຊທ໌ WordPress ຂອງທ່ານ. ອັດຕາແປງເງິນໃນເວລາແທ້, 11 ສະຕາຍວິຈິດ, 170+ ສະສິນຄ້າ. ຂັບເຊີ່ນໂດຍ Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "ຊຸດເງິນ"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
-msgstr "ການແປງເງິນ"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "ຊ່ວຍເຫຼືອ & ສະໜັບສະໜູນ"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "ແສດສະແດງວິຈິດແປງເງິນທີ່ມີອັດຕາແປງເງິນສົດ."
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "ຮັບຄວາມຊ່ວຍເຫຼືອກັບ Currency Kit"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "ເງິນ"
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "ឯកសារ"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "ແປງ"
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "ຮຽນຮູ້ວິທີໃຊ້ Currency Kit ເພື່ອເພີ່ມວິຈິດແປງເງິນທີ່ສວຍງາມໃສ່ເວັບໄຊທ໌ WordPress ຂອງທ່ານ."
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "ແປງເງິນ"
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "ໃຊ້ <strong>[currencywiki_converter]</strong> shortcode ເພື່ອເພີ່ມວິຈິດໃສ່ບົດຄວາມ ແລະເພດ"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "ອັດຕາ"
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "ປັບແຕ່ງສະໄຕ, ຮູບແບບ ແລະສີຂອງວິຈິດໄດ້ຈາກ Dashboard"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "ເງິນ"
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "ໃຊ້ Currency Kit block ໃນ Gutenberg editor ເພື່ອແກ້ໄຂແບບພາບ"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "ຄັດລອກ embed code ເພື່ອໃຊ້ໃນເວັບໄຊທ໌ພາຍນອກ"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "ຄຳຖາມທີ່ພົບເລື້ອຍ"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "ຈະເພີ່ມວິຈິດແປງເງິນໃສ່ເພດຂອງທ່ານໄດ້ຢ່າງໃດ?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "ໃຊ້ shortcode [currencywiki_converter] ຫຼືເພີ່ມ Currency Kit block ໃນ Gutenberg editor."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "ສາມາດປັບແຕ່ງສີຂອງວິຈິດໄດ້ບໍ?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "ໄດ້! ໄປທີ່ Currency Kit → Dashboard ແລະເລືອກສີສະເຫຼີມທີ່ທ່ານຕ້ອງການຈາກພາເລດສີ."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "ອັດຕາແປງເງິນອັບເດດບໍ່?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "ອັດຕາແປງເງິນຈະອັບເດດໃນເວລາແທ້ຈາກ Currency.Wiki API."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "ຕ້ອງການຄວາມຊ່ວຍເພີ່ມເຕີມບໍ?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "ຕິດຕໍ່ທີມສະໜັບສະໜູນຂອງພວກເຮົາ ຫຼືເຂົ້າເບິ່ງເອກະສານສຳລັບຂໍ້ມູນເພີ່ມເຕີມ."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "ຮັບການສະໜັບສະໜູນ"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "ການຕັ້ງຄ່າ"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "ສະແດງວິຈິດແປງເງິນໃນ sidebar ຂອງທ່ານ. (Legacy V2 widget - ແນະນຳໃຫ້ໃຊ້ Gutenberg block ແທນ)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Currency Converter Widget (Legacy)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Legacy Widget"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "ນີ້ແມ່ນ widget V2 ເກົ່າ. ສຳລັບຟີຈເຈີເພີ່ມເຕີມ ແລະການປັບແຕ່ງທີ່ດີກວ່າ, ໃຫ້ໃຊ້ Currency Converter block ໃນ Gutenberg editor."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "ຫົວຂໍ້:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "ແປງຈາກເງິນ:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "ແປງເປັນເງິນ:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "ຕັ້ງຄ່າຂັ້ນສູງ"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
+msgstr "ວິຈິດແປງເງິນ"
+
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "ປິດວິຈິດແປງເງິນ"
+
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "ເປີດວິຈິດແປງເງິນ"
+
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "ຄັດລອກແລ້ວ"
+
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "ចម្លង"
+
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "ທ່ານບໍ່ມີສິດເຮັດການນີ້."
+
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "ວິຈິດແປງເງິນຂອງທ່ານຍັງບໍ່ຢູ່ໃນເວັບໄຊທ໌."
+
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "ເພີ່ມມັນດ້ວຍຄລິກດຽວ: ປຸ່ມລອຍໃນທຸກໜ້າ, ຢູ່ລຸ່ມບົດຄວາມບລັອກ, ຫຼືໃນ sidebar."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "ເລືອກສະຖານທີ່ສະແດງ"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "ຂ້ອຍຈະເພີ່ມເອງ"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "ທ່ານບໍ່ອານຸຍາດໃຫ້ເຮັດການນັ້ນ."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "ຂອບໃຈທີ່ໃຊ້ Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "ຖ້າມັນເປັນປະໂຫຍດໃນເວັບໄຊທ໌ຂອງທ່ານ, ການທົບທວນສັ້ນໆໃນ WordPress.org ຊ່ວຍໃຫ້ເຈົ້າຂອງເວັບຄົນອື່ນພົບມັນ. ໃຊ້ເວລາປະມານ 1 ນາທີ."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "ປະເມີນຜົນ"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "ໄວ້ທີຫຼັງ"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "ເຮັດແລ້ວ"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "ຖາມໃນຟອລັມສະໜັບສະໜູນ"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "ມີບາງຢ່າງບໍ່ທຳງານບໍ?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "ວິຈິດແປງເງິນຂອງທ່ານໃຊ້ງານແລ້ວ."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "ມັນຖືກເພີ່ມໃສ່ບໍລິເວນວິຈິດທີ່ທ່ານເລືອກ; ຍ້າຍ ຫຼືລຶບອອກໄດ້ທີ່ Appearance → Widgets."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "ການຕັ້ງຄ່າຂອງທ່ານຖືກບັນທຶກແລ້ວ."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "ເພີ່ມ Currency Converter block ໃສ່ເພດໃດກໍໄດ້ ຫຼືວາງ shortcode ທີ່ສະແດງດ້ານລຸ່ມນີ້."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "ເບິ່ງເວັບໄຊທ໌ຂອງທ່ານ"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "ເປີດປຸ່ມລອຍ ຫຼືສະແດງຢູ່ລຸ່ມບົດຄວາມຂອງທ່ານໃນ “ສະຖານທີ່ສະແດງ” ດ້ານລຸ່ມ ຫຼືເພີ່ມ block ໃສ່ເພດໃດກໍໄດ້."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "ເຊື່ອງ"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "ຂາດຟີຈເຈີທີ່ຕ້ອງການ"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "ບໍ່ກົງກັບຮູບແບບເວັບໄຊທ໌ຂອງຂ້ອຍ"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "ບໍ່ຮູ້ວິທີເພີ່ມເຂົ້າເວັບໄຊທ໌"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "ບໍ່ສາມາດໃຊ້ງານ ຫຼືມີຂໍ້ຜິດພາດ"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "ຢາກແປງລາຄາສິນຄ້າໃນຮ້ານ, ບໍ່ໃຊ້ວິຈິດແປງເງິນ"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "ພັກການໃຊ້ຊົ່ວຄາວ"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "ອື່ນໆ"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "ກ່ອນທີ່ຈະອອກ, ເຫດຜົນທີ່ທ່ານປິດໃຊ້ມັນແມ່ນຫຍັງ?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "ຄລິກດຽວຊ່ວຍເຮົາແກ້ໄຂສິ່ງທີ່ສຳຄັນ. ບໍ່ຈຳເປັນຕ້ອງຕອບ."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "ມີຫຍັງຢາກເພີ່ມອີກບໍ? (ບໍ່ຈຳເປັນ)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "ຟີຈເຈີໃດ ຫຼືຢາກໃຫ້ເປັນຢ່າງໃດ?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "ການສົ່ງຈະແບ່ງປັນຄຳຕອບຂອງທ່ານ, ເວລາທີ່ຕິດຕັ້ງປລັກອິນ, ວ່າມີວິຈິດໃນເວັບໄຊທ໌ຫຼືບໍ່, ແລະເວີຊັນຂອງປລັກອິນ, WordPress ແລະພາສາເວັບໄຊທ໌ກັບ Currency.Wiki. ບໍ່ມີທີ່ຢູ່ເວັບ, ອີເມວ ຫຼືຂໍ້ມູນສ່ວນຕົວ."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "ສົ່ງແລະປິດໃຊ້ງານ"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "ຂ້າມແລະປິດໃຊ້ງານ"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "ຍົກເລີກ"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "ກຳລັງປິດໃຊ້ງານ…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "ຂອບໃຈທີ່ໃຊ້ Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "វីជិតបំលែងប្រាក់ស្រស់ស្អាតសម្រាប់ WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "ຄູ່ມືການຕິດຕັ້ງ"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "អ្នកបង្កើតកម្រិតខ្ពស់"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "ສະຕາຍວິຈິດ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "ສະສິນຄ້າ"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "ໃໝ່"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "ການຕັ້ງຄ່າແບບສະຖານທີ່"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "ລົດເດັດ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "ຕົວເລກສະຖານທີ່"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "ສະບັດ"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "ສະຕາຍ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "ສະຕາຍສະຖານທີ່"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "ສະຕາຍສະຖານທີ່ສັ່ນ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "ສະຕາຍສະຖານທີ່ບິດ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "ສະຕາຍສະຖານທີ່ສູງ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "ສະຕາຍສະຖານທີ່ສົດ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "ສະຕາຍສະຖານທີ່ບິດ + ການສະແດງສະຖານທີ່"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "ສະຕາຍສະຖານທີ່ສູງ + ການສະແດງສະຖານທີ່"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "ການແປງຫຼາຍ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "ການແປງຫຼາຍສະຖານທີ່ສົດ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "ການແປງຫຼາຍຄັ້ງ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "ອັດຕາແປງເງິນ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "ອັດຕາແປງເງິນ + ສະຖານທີ່ປະເພດ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "អត្រាប្តូរ - ការបង្ហាញតូច"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "អត្រាការបង្ហាញតូច"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "អ្នកមើលអត្រា"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "បង្ហាញក្រាហ្វិក"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "បង្ហាញក្រាហ្វិក - ការបង្ហាញតូច"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "អ្នកមើលអត្រាការបង្ហាញតូច"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "ផ្ទាំងខ្ពស់ + បែបបុរាណ"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "ទំហំ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "តូច"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "មធ្យម"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "ធំ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "កំណត់ផ្ទាល់"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "លំនាំដើម"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "ទទឹង (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "កម្ពស់ (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "ទំហំផ្ទាល់"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "ទទឹង (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "កម្ពស់ (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "ការកំណត់ប្រាក់"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "ពីរូបិយប័ណ្ណ"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "ទៅរូបិយប័ណ្ណ"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "ចំនួនលំនាំដើម"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "ចាក់សោរូបិយប័ណ្ណ"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "ចាក់សោរូបិយប័ណ្ណ (អ្នកប្រើមិនអាចប្តូរ)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "រារាំងអ្នកប្រើពីការប្តូររូបិយប័ណ្ណ"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "បង្ហាញរូបិយប័ណ្ណ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "លំនាំ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "3 លេខ 1"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "10 លេខ 1"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "20 លេខ 1"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "រូបិយប័ណ្ណទាំងអស់"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "ទាំងអស់ (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "ទាំងអស់"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "ສູງສຸດ 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "ເງິນສໍາລັບປັດຈຸບັນ (ແຕ່ລະສິດສຽງ)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "3 លេខ 1"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "ຕົວຢ່າງ, EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "10 លេខ 1"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "ຕົວຢ່າງ, USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "កំណត់ផ្ទាល់"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "ເລືອກເງິນໄດ້ສູງສຸດ 10 ສະກັດ."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "ទាំងអស់"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "ສູງສຸດ 10 ເງິນສໍາລັບ Multi-Converter"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "ເພີ່ມລາຍຊື່ເງິນ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "ເລືອກເງິນສໍາລັບເລີ່ມຕົ້ນ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "ເງິນທີ່ມີໃນ \\"+ ເພີ່ມລາຍຊື່ເງິນ\\""
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "3 ອັນສູງສຸດ (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "ເງິນທີ່ນິຍົມສູງສຸດ"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "ເງິນທີ່ນິຍົມສູງສຸດ: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "ຄົ້ນຫາເງິນ..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d ເງິນສໍາລັບສະເພາະ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "ເລືອກເງິນໄດ້ສູງສຸດ 10 ສະກັດ."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "ເພີ່ມລາຍຊື່ເງິນ"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "ເງິນທີ່ມີໃນ \"+ ເພີ່ມລາຍຊື່ເງິນ\""
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "20 លេខ 1"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "ទាំងអស់ (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "10 ເງິນສູງສຸດ: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "20 ເງິນສູງສຸດລວມທັງ BRL, KRW, SGD, HKD, NZD, ອື່ນໆ."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "ທັງໝົດ 170+ ເງິນສໍາລັບຄະແນນຄົ້ນຫາ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "ການເລືອກເງິນສໍາລັບປັດຈຸບັນ"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "ເວລາດັ່ງເດີນ"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "ເລືອກເງິນສໍາລັບເລີ່ມຕົ້ນ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "ເວລາ"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "ເງິນທີ່ນິຍົມສູງສຸດ: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 ມື້"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "ລົດເດັດ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 ມື້"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 ມື້"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 ມື້"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "ລູບແບບ"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "ແສດສະເລີຍ"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "ດຳ"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "ອັດຕະໂນມັດ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "ອັດຕະໂນມັດ (ລະບົບ)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "ອັດຕະໂນມັດ (ບໍ່ລະບົບ)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "ពណ៌សំខាន់"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "ភាសា"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "ສີກຳນົດເອງ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "ភាសា Widget"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "បង្ហាញសញ្ញា"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "ເລືອກສີຂອງເວັບໄຊທ໌ຂອງທ່ານ. ສີຂອບ, ຕົວອັກສອນອ່ອນໆ ແລະສີປຸ່ມຈະຖືກຄຳນວນຈາກນີ້ເພື່ອໃຫ້ອ່ານງ່າຍ."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "ພື້ນຫຼັງ"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "ສີຈາກຮູບແບບເວັບໄຊທ໌ຂອງທ່ານ"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "ຈາກຮູບແບບເວັບໄຊທ໌:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "ເລືອກພື້ນຫຼັງຈະເລືອກສີຕົດສີທີ່ເໝາະສົມກັນ. ທ່ານຍັງສາມາດປ່ຽນສີຕົດສີດ້ານເທິງນີ້ໄດ້."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "ຕົວອັກສອນ"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "ອັດຕະໂນມັດ"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "ອັດຕະໂນມັດຈະເລືອກສີດຳ ຫຼືສີຂາວ ເພື່ອໃຫ້ອ່ານງ່າຍກັບພື້ນຫຼັງ."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "ມຸມ"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "ສະຕາຍສະຖານທີ່ບິດ"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "ອ່ອນນຸ່ມ"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "ມົນ"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "ມົນພິເສດ"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "ຟອນຕ໌"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "ຟອນຕ໌ສະອາດ sans-serif"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Serif"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "ມົນມົນ"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "ຟອນຕ໌ເວັບໄຊທ໌ຂອງຂ້ອຍ"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "ໃຊ້ໃນໜ້າເວັບຂອງທ່ານ. ຕົວຢ່າງນີ້ສະແດງຟອນຕ໌ sans-serif."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "ເງົາ"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "ຂອບ"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "ແບບລາຍສີ"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "ຕົວເລກສະຖານທີ່"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "បង្ហាញសញ្ញាប្រទេស"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "បង្ហាញស្លាក"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "បង្ហាញស្លាក (ពី/ទៅ)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "បង្ហាញស្លាក \\"ពី\\" និង \\"ទៅ\\" នៅលើបញ្ជីជ្រើសរើសរូបិយវត្ថុ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "បង្ហាញប៊ូតុងប្ដូរ"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "បង្ហាញប៊ូតុងប្ដូរ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "បង្ហាញម៉ាក"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "បង្ហាញម៉ាក"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "ម៉ាកអាចចុចបាន"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "ធ្វើឱ្យ \\"Powered by Currency.Wiki\\" អាចចុចបាន"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "បង្ហាញតំណ \\"Powered by Currency.Wiki\\""
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "ຈະສະແດງ \"Powered by Currency.Wiki\" ຢູ່ສະເໝີ. ການປິດໃຊ້ງານຕົວເລືອກນີ້ຈະລຶບອອກພຽງແຕ່ລິ້ງທີ່ຄລິກໄດ້."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "បង្ហាញសញ្ញារូបិយវត្ថុ"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "បង្ហាញសញ្ញារូបិយវត្ថុ ជំនួសកូដ ISO"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "ទ្រង់ទ្រាយបង្ហាញរូបិយវត្ថុ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "កូដ ISO"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "សញ្ញា"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "ជ្រើសរើសរបៀបដែលរូបិយវត្ថុត្រូវបានបង្ហាញក្នុង Widget។ កូដ ISO (USD, EUR) គឺជាសកល, ខណៈដែលសញ្ញា ($, €) អាចស្គាល់បានច្រើនជាងសម្រាប់អ្នកប្រើប្រាស់។"
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "បង្ហាញតំណ \"Powered by Currency.Wiki\""
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "ຈະສະແດງ \"Powered by Currency.Wiki\" ຢູ່ສະເໝີ. ການປິດໃຊ້ງານຕົວເລືອກນີ້ຈະລຶບອອກພຽງແຕ່ລິ້ງທີ່ຄລິກໄດ້."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "ສະບັດ"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "ອັດຕະໂນມັດ (ບໍ່ລະບົບ)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "កន្លែងទសមាត្រ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (អាមេរិក)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "ການຕັ້ງຄ່າແບບສະຖານທີ່"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "អាមេរិក (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "ເວລາ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (អឺរ៉ុប)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "អឺរ៉ុប (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (បារាំង)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "បារាំង (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (ឥណ្ឌា)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "ឥណ្ឌា (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "ការកំណត់វីជិតបំលែងប្រាក់"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "វីជិតបំលែងប្រាក់ស្រស់ស្អាតសម្រាប់ WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "អ្នកបង្កើតកម្រិតខ្ពស់"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "ឯកសារ"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "ការកំណត់ប្រាក់"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "ការកំណត់លឿន"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "សាមញ្ញ"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "អប្បបរមា"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "ផ្នែកខាង"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "ប្រាក់ច្រើន"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "តារាង"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "ចាក់សោការជ្រើសរើសប្រាក់"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "បង្ហាញរូបសញ្ញាប្រាក់"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "បង្ហាញស្លាកប្រាក់"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "អនុញ្ញាតឱ្យតំណម៉ាក"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "រក្សាទុកការកំណត់"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "មើលជាក់ស្តែង"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "ສະຖານທີ່ປາກົດ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "ປຸ່ມລອຍໃນທຸກໜ້າ"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "ປຸ່ມມົນຢູ່ມຸມທີ່ເປີດວິຈິດແປງເງິນ. ໃຊ້ການຕັ້ງຄ່າດ້ານເທິງນີ້."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "ລຸ່ມຂວາ"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "ລຸ່ມຊ້າຍ"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "ລະຫວ່າງຈາກລຸ່ມ"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "ລະຫວ່າງຈາກຂ້າງ"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "ຍ້າຍຂຶ້ນຖ້າມັນບັງປຸ່ມສົນທະນາ ຫຼືແບນເນີຄຸກກີ້."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "ຕົວຢ່າງປຸ່ມໃນໜ້າເວັບຂອງທ່ານ. ຄລິກເພື່ອທົດລອງວິຈິດ."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "ຢູ່ລຸ່ມທຸກບົດຄວາມບລັອກ"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "ບົດຄວາມທີ່ມີວິຈິດຢູ່ແລ້ວຈະຖືກຂ້າມ."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "ສະເພາະບົດຄວາມ"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "ບົດຄວາມແລະໜ້າເວັບ"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "ເພີ່ມໃນພື້ນທີ່ວິຈິດ"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "ຈະເພີ່ມພຽງຄັ້ງດຽວ. ຍ້າຍ ຫຼືລຶບພາຍໃຕ້ ຮູບແບບ Appearance → Widgets."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "ເລືອກພື້ນທີ່ວິຈິດ"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "ບັນທຶກຕຳແໜ່ງ"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "ສຳລັບໜ້າເວັບດຽວ, ໃຊ້ shortcode ຫຼື block ດ້ານລຸ່ມນີ້."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Shortcode"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "ចម្លង"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "បានចម្លង!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "ចម្លង shortcode នេះ ហើយបិទវាទៅក្នុងអត្ថបទណាមួយ, ទំព័រ, ឬតំបន់វីជិត:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "ការប្រកួតប្រជែងរចនាប័ទ្ម:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "រចនាប័ទ្ម WordPress មួយចំនួនអាចមានការប្រឈមមុខជាមួយស្គ្រីបវីជិត។ ប្រសិនបើអ្នកប្រឈមមុខនឹងបញ្ហាការបង្ហាញ សូមព្យាយាមប្រើម៉ូដ iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "កំណត់រចនាប័ទ្ម Iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "ម៉ឺនុយជ្រើសរើសត្រូវបានគេរក្សាទុកក្នុងតំបន់វីជិត"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "បញ្ជីប្រាក់វែងអាចត្រូវការការបង្វិលនៅក្នុងវីជិត"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "សមស្របបំផុតសម្រាប់ការបង្ហាញប្រាក់ដែលបានចាក់សោ ឬវីជិតស្តាយអ្នកមើល"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "សមស្របបំផុតសម្រាប់ប្រាក់ដែលបានចាក់សោ ឬវីជិតស្តាយអ្នកមើល"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "ឧទាហរណ៍ Shortcode"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "ພື້ນຖານ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "ຊື່ສັ່ງສັ່ນ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "ເງິນສະບັດສໍາລັບສ່ວນບຸກຄົນ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "ແບບສີດຳ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "ສະບັດຂະບວນ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "ມີແບບການສະແດງ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "ລະບົບລະຫັດ (ເວັບໄຊທ໌ຕ່າງໆ)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "ສໍາລັບການແບບສຽງໃນເວັບໄຊທ໌ທີ່ບໍ່ແມ່ນ WordPress (HTML, Shopify, Wix, ແລະອື່ນໆ), ໃຊ້ລະບົບລະຫັດດໍາເນີນການດໍາເນີນການດໍາເນີນ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "ສະກຣິບທີ່ແນະນຳ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (ຕອນສູງ)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "ສະກຣິບແບບສຽງ (ແນະນຳ)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "ເຄື່ອງສະແດງທີ່ມີຄຸນສົມບັດທັງຫມົດທີ່ສະແດງໃນສະຖານທີ່ລອດລອງສິນຄ້າ. ເປັນສິ່ງດີສໍາລັບການເລືອກເງິນສະບັດທີ່ສົນທະນາ."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe Embed (ຕອນສູງ)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "ໃຊ້ນີ້ຖ້າສະກຣິບແບບສຽງເກີດບັດທີ່ກັບເວັບໄຊທ໌ຂອງທ່ານ. ສະເລີຍໃນສະຖານທີ່ສຽງດຽວ."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "ຂອບເຄື່ອງຈຳກັດ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "ລາຍຊື່ເງິນທີ່ຍາວຈະຕ້ອງການກະລຸນາເລື່ອນໃນຄວາມສະດວກ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "សមស្របបំផុតសម្រាប់ប្រាក់ដែលបានចាក់សោ ឬវីជិតស្តាយអ្នកមើល"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "ບລອກ Gutenberg"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "ທ່ານສາມາດເພີ່ມເຄື່ອງສະແດງໃຊ້ບລອກ Gutenberg:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "ເປີດບລອກໃນບົດຄວາມຫຼືເພດໃດໆ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "ແຕ່ກົດປຸ່ມ + ສໍາລັບເພີ່ມບລອກໃໝ່"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "ຄົ້ນຫາ \\"ການແປງເງິນ\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "ຄົ້ນຫາ \"ການແປງເງິນ\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "ກຳນົດເຄື່ອງສະແດງໃນບລອກສະແດງສຽງ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "ຕ້ອງການຄວາມຊ່ວຍ?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "ເຂົ້າເບິ່ງເອກະສານຂອງເຮົາຫຼືຕິດຕໍ່ສະໜັບສະໜູນສໍາລັບຄວາມຊ່ວຍ."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "ເບິ່ງເອກະສານ"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "ກຳລັງເພີ່ມເຄື່ອງສະແດງການແປງເງິນ?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "ຄວາມຄິດເຫັນຂອງທ່ານຊ່ວຍເຮົາເພີ່ມຂຶ້ນ! ມັນໃຊ້ເວລາແຕ່ສັ່ນ."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "ແລະເດີນດຽວ"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "ອາດຈະພິຈາລະນາບໍ່"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "ລະບົບລະຫັດ"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr ""
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr ""
-
-#: Widget Frontend
-msgid "Amount"
-msgstr ""
-
-#: Widget Frontend
-msgid "From"
-msgstr ""
-
-#: Widget Frontend
-msgid "To"
-msgstr ""
-
-#: Widget Frontend
-msgid "Result"
-msgstr ""
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr ""
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "ຂັບເຊີ່ນໂດຍ Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ ເພີ່ມເງິນ"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count ຂອງ :max ເງິນ"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "ແກ່ແລ້ວ:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7ວ"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14ວ"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30ວ"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90ວ"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "ຍອດນິຍົມ"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "ຄົ້ນຫາເງິນ..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "ລຶບ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "ອັງກິດ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "ສະປານິຊ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "ຝຣັ່ງ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "ເອຍເລະນີ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "ປອດຕູກີສ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "ປອດຕູກີສ (ບຣາຊິນ)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "ຣັດເຊຍ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "ຍີ່ປຸ່ນ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "ຈີນ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "ຈີນ (ງ່າຍ)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "ຈີນ (ບົດສິດ)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "ອາລະບິກ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "ຮິນດີ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "ເບັງກາລີ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "ເກົາຫຼີ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "ເດັດ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "ໂປລິດ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "ເຕີກິຊ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Turkish"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "វៀតណាម"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "ថៃ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "ឥណ្ឌូណេស៊ី"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "ម៉ាឡេស៊ី"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "អូក្រែន"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "ចេក"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "ក្រិក"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "ហេប្រ៊ូ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "ហុងគ្រី"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "រ៉ូម៉ានី"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "ស៊ុយអែត"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "ដាណីស"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "ហ្វីនឡង់"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "ន័រវែស"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "ស្លូវ៉ាក់"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "ប៊ុលហ្គារីយ៉ា"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "ក្រូអាស៊ី"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "សេរីប៊ីយ៉ា"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "ស្លូវ៉េនីយ៉ា"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "ហ្វីលីពីន"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "អាហ្វ្រិកាន"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "អាមហារីក"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "បូស្នី"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "ប៊ូម៉ា"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "អេសតូនី"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "ហ្សូហ្ស៊ី"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "អ៊ីស្លង់"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "អាយរ៉េស"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "កាហ្សាក់"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "ខ្មែរ"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "لاتفي"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "لتواني"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "مالطي"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "مغولي"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "نيبالي"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "فارسي"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "سنغالي"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "سواحلي"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "تاميل"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "تيلوجو"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "أردو"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "أوزبكي"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "أرمني"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "មើលជាក់ស្តែង"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "ທຸກສະຕາຍວິຈິດ — ຕົວຢ່າງສົດ"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "ທຸກສະຕາຍມີອັດຕາແປງເງິນສົດ, ອັບເດດທັນທີໃນບຣາວເຊີຂອງທ່ານ. ຕົວຢ່າງແຕ່ລະອັນໃຊ້ສີຕົດສີຕ່າງກັນ ເພື່ອໃຫ້ເຫັນວ່າສີໃດເຫັນງາມ — ເລືອກສີຂອງທ່ານເອງໃນ Appearance ດ້ານເທິງ."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "ສີຕົວອັກສອນນີ້ອາດອ່ານຍາກກັບພື້ນຫຼັງນີ້."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "ສີຕົດສີໃກ້ກັບພື້ນຫຼັງ, ຜົນລັບຈຶ່ງໃຊ້ສີຕົວອັກສອນແທນ."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "نيلي"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "سبز"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "بنفسيجي"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "قرمز"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "سبز"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "نارنجی"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "قرمز"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "صورتی"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "سنگی"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "صورتی"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "ຕັ້ງຄ່າວິຈິດແປງເງິນຂອງທ່ານ"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "ຕັ້ງຄ່າວິຈິດຂອງທ່ານ 3 ຂັ້ນຕອນ"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "ຄວາມຄືບໜ້າການຕິດຕັ້ງ"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "ສະຕາຍ"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "ຮູບລັກສະນະ"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "ເລືອກສະຕາຍ"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "ທ່ານສາມາດປ່ຽນນີ້ໄດ້ທຸກເວລາ. ການສະແດງຕົວຢ່າງສົດຈະສະແດງທາງເລືອກຂອງທ່ານພ້ອມອັດຕາແທ້."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "ໃຫ້ກົງກັບເວັບໄຊທ໌ຂອງທ່ານ"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "ຕາມອຸປະກອນຂອງຜູ້ເຂົ້າຊົມ"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "ສີເນັ້ນ"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "ສີທຳອິດມາຈາກຮູບແບບຂອງທ່ານ."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "ແປງຈາກ"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "ແປງເປັນ"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "ຜູ້ເຂົ້າຊົມຍັງສາມາດເລືອກເງິນໄດ້ທັງ 170+ ສະກຸນ. ຕົວເລືອກເພີ່ມເຕີມ (ພາສາ, ຮູບແບບຕົວເລກ, ໄລຍະການສະແດງກາຟ) ຢູ່ໜ້າການຕັ້ງຄ່າ."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "ຈະໃຫ້ສະແດງຢູ່ທີ່ໃດ?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "ເລືອກໄດ້ຫຼາຍກວ່າໜຶ່ງ. ທ່ານສາມາດປິດພາຍຫຼັງໄດ້ທີ່ໜ້າການຕັ້ງຄ່າ."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "ປຸ່ມກົມນ້ອຍໆຢູ່ມຸມ. ຜູ້ເຂົ້າຊົມຈະແຕະເພື່ອເປີດຕົວແປງເງິນ."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "ສະແດງທ້າຍຂອງຂໍ້ຄວາມໂພສ. ໂພສທີ່ມີຕົວແປງເງິນຢູ່ແລ້ວຈະບໍ່ສຳເພີມ."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "ໃນພື້ນທີ່ວິຈິດ"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "ເພີ່ມເຂົ້າເທື່ອດຽວໃນພື້ນທີ່ທີ່ທ່ານເລືອກ ເຊັ່ນ sidebar ຫຼື footer ຂອງທ່ານ."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "ພື້ນທີ່ວິຈິດ"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "ບໍ່ເພີ່ມໃນພື້ນທີ່ວິຈິດ"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "ໃນໜ້າສະເພາະ"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "ໃນ editor ເພີ່ມບລອກ “Currency Converter” ຫຼືວາງ shortcode ນີ້:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "ຂ້າມການຕັ້ງຄ່າ"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "ກັບຄືນ"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "ຖັດໄປ"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "ສຳເລັດການຕັ້ງຄ່າ"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "ສະແດງຕົວຢ່າງສົດ"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "ຕົວຢ່າງວິຈິດ"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "ກຳລັງເພີ່ມເຄື່ອງສະແດງການແປງເງິນ?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "ຄວາມຄິດເຫັນຂອງທ່ານຊ່ວຍເຮົາເພີ່ມຂຶ້ນ! ມັນໃຊ້ເວລາແຕ່ສັ່ນ."
+
+#~ msgid "Rate Now"
+#~ msgstr "ແລະເດີນດຽວ"
+
+#~ msgid "Maybe Later"
+#~ msgstr "ອາດຈະພິຈາລະນາບໍ່"
+
+#~ msgid "Dismiss"
+#~ msgstr "ລະບົບລະຫັດ"
+
+#~ msgid "Compact"
+#~ msgstr "ສະຕາຍສະຖານທີ່"
+
+#~ msgid "Mini"
+#~ msgstr "ສະຕາຍສະຖານທີ່ສັ່ນ"
+
+#~ msgid "Tall"
+#~ msgstr "ສະຕາຍສະຖານທີ່ສູງ"
+
+#~ msgid "Inline"
+#~ msgstr "ສະຕາຍສະຖານທີ່ສົດ"
+
+#~ msgid "Mini Chart"
+#~ msgstr "ສະຕາຍສະຖານທີ່ບິດ + ການສະແດງສະຖານທີ່"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "ສະຕາຍສະຖານທີ່ສູງ + ການສະແດງສະຖານທີ່"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "ການແປງຫຼາຍ"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "ການແປງຫຼາຍສະຖານທີ່ສົດ"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "ການແປງຫຼາຍຄັ້ງ"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "ອັດຕາແປງເງິນ"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "ອັດຕາແປງເງິນ + ສະຖານທີ່ປະເພດ"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "អត្រាប្តូរ - ការបង្ហាញតូច"
+
+#~ msgid "Rates Compact"
+#~ msgstr "អត្រាការបង្ហាញតូច"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "អ្នកមើលអត្រា"
+
+#~ msgid "Display Charts"
+#~ msgstr "បង្ហាញក្រាហ្វិក"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "បង្ហាញក្រាហ្វិក - ការបង្ហាញតូច"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "អ្នកមើលអត្រាការបង្ហាញតូច"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "ផ្ទាំងខ្ពស់ + បែបបុរាណ"
+
+#~ msgid "Small"
+#~ msgstr "តូច"
+
+#~ msgid "Medium"
+#~ msgstr "មធ្យម"
+
+#~ msgid "Large"
+#~ msgstr "ធំ"
+
+#~ msgid "Default"
+#~ msgstr "លំនាំដើម"
+
+#~ msgid "All Currencies"
+#~ msgstr "រូបិយប័ណ្ណទាំងអស់"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "ສູງສຸດ 10 ເງິນສໍາລັບ Multi-Converter"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "3 ອັນສູງສຸດ (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "ອັດຕະໂນມັດ (ລະບົບ)"
+
+#~ msgid "Show Branding"
+#~ msgstr "បង្ហាញម៉ាក"
+
+#~ msgid "Show branding"
+#~ msgstr "បង្ហាញម៉ាក"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (អាមេរិក)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "អាមេរិក (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (អឺរ៉ុប)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "អឺរ៉ុប (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (បារាំង)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "បារាំង (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (ឥណ្ឌា)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "ឥណ្ឌា (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "ការកំណត់វីជិតបំលែងប្រាក់"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "ការកំណត់លឿន"
+
+#~ msgid "Simple"
+#~ msgstr "សាមញ្ញ"
+
+#~ msgid "Minimal"
+#~ msgstr "អប្បបរមា"
+
+#~ msgid "Sidebar"
+#~ msgstr "ផ្នែកខាង"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "ប្រាក់ច្រើន"
+
+#~ msgid "Chart"
+#~ msgstr "តារាង"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "ចាក់សោការជ្រើសរើសប្រាក់"
+
+#~ msgid "Show currency flags"
+#~ msgstr "បង្ហាញរូបសញ្ញាប្រាក់"
+
+#~ msgid "Show currency labels"
+#~ msgstr "បង្ហាញស្លាកប្រាក់"
+
+#~ msgid "Enable branding link"
+#~ msgstr "អនុញ្ញាតឱ្យតំណម៉ាក"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "ຂັບເຊີ່ນໂດຍ Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ ເພີ່ມເງິນ"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count ຂອງ :max ເງິນ"
+
+#~ msgid "Last updated:"
+#~ msgstr "ແກ່ແລ້ວ:"
+
+#~ msgid "7D"
+#~ msgstr "7ວ"
+
+#~ msgid "14D"
+#~ msgstr "14ວ"
+
+#~ msgid "30D"
+#~ msgstr "30ວ"
+
+#~ msgid "90D"
+#~ msgstr "90ວ"
+
+#~ msgid "POPULAR"
+#~ msgstr "ຍອດນິຍົມ"
+
+#~ msgid "Search currency..."
+#~ msgstr "ຄົ້ນຫາເງິນ..."
+
+#~ msgid "Remove"
+#~ msgstr "ລຶບ"
+
+#~ msgid "English"
+#~ msgstr "ອັງກິດ"
+
+#~ msgid "Spanish"
+#~ msgstr "ສະປານິຊ"
+
+#~ msgid "French"
+#~ msgstr "ຝຣັ່ງ"
+
+#~ msgid "German"
+#~ msgstr "ເອຍເລະນີ"
+
+#~ msgid "Italian"
+#~ msgstr "ປອດຕູກີສ"
+
+#~ msgid "Portuguese"
+#~ msgstr "ປອດຕູກີສ (ບຣາຊິນ)"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "ຣັດເຊຍ"
+
+#~ msgid "Russian"
+#~ msgstr "ຍີ່ປຸ່ນ"
+
+#~ msgid "Japanese"
+#~ msgstr "ຈີນ"
+
+#~ msgid "Chinese"
+#~ msgstr "ຈີນ (ງ່າຍ)"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "ຈີນ (ບົດສິດ)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "ອາລະບິກ"
+
+#~ msgid "Arabic"
+#~ msgstr "ຮິນດີ"
+
+#~ msgid "Hindi"
+#~ msgstr "ເບັງກາລີ"
+
+#~ msgid "Bengali"
+#~ msgstr "ເກົາຫຼີ"
+
+#~ msgid "Korean"
+#~ msgstr "ເດັດ"
+
+#~ msgid "Dutch"
+#~ msgstr "ໂປລິດ"
+
+#~ msgid "Polish"
+#~ msgstr "ເຕີກິຊ"
+
+#~ msgid "Turkish"
+#~ msgstr "Turkish"
+
+#~ msgid "Vietnamese"
+#~ msgstr "វៀតណាម"
+
+#~ msgid "Thai"
+#~ msgstr "ថៃ"
+
+#~ msgid "Indonesian"
+#~ msgstr "ឥណ្ឌូណេស៊ី"
+
+#~ msgid "Malay"
+#~ msgstr "ម៉ាឡេស៊ី"
+
+#~ msgid "Ukrainian"
+#~ msgstr "អូក្រែន"
+
+#~ msgid "Czech"
+#~ msgstr "ចេក"
+
+#~ msgid "Greek"
+#~ msgstr "ក្រិក"
+
+#~ msgid "Hebrew"
+#~ msgstr "ហេប្រ៊ូ"
+
+#~ msgid "Hungarian"
+#~ msgstr "ហុងគ្រី"
+
+#~ msgid "Romanian"
+#~ msgstr "រ៉ូម៉ានី"
+
+#~ msgid "Swedish"
+#~ msgstr "ស៊ុយអែត"
+
+#~ msgid "Danish"
+#~ msgstr "ដាណីស"
+
+#~ msgid "Norwegian"
+#~ msgstr "ន័រវែស"
+
+#~ msgid "Slovak"
+#~ msgstr "ស្លូវ៉ាក់"
+
+#~ msgid "Bulgarian"
+#~ msgstr "ប៊ុលហ្គារីយ៉ា"
+
+#~ msgid "Croatian"
+#~ msgstr "ក្រូអាស៊ី"
+
+#~ msgid "Serbian"
+#~ msgstr "សេរីប៊ីយ៉ា"
+
+#~ msgid "Slovenian"
+#~ msgstr "ស្លូវ៉េនីយ៉ា"
+
+#~ msgid "Filipino"
+#~ msgstr "ហ្វីលីពីន"
+
+#~ msgid "Afrikaans"
+#~ msgstr "អាហ្វ្រិកាន"
+
+#~ msgid "Amharic"
+#~ msgstr "អាមហារីក"
+
+#~ msgid "Bosnian"
+#~ msgstr "បូស្នី"
+
+#~ msgid "Burmese"
+#~ msgstr "ប៊ូម៉ា"
+
+#~ msgid "Estonian"
+#~ msgstr "អេសតូនី"
+
+#~ msgid "Georgian"
+#~ msgstr "ហ្សូហ្ស៊ី"
+
+#~ msgid "Icelandic"
+#~ msgstr "អ៊ីស្លង់"
+
+#~ msgid "Irish"
+#~ msgstr "អាយរ៉េស"
+
+#~ msgid "Kazakh"
+#~ msgstr "កាហ្សាក់"
+
+#~ msgid "Khmer"
+#~ msgstr "ខ្មែរ"
+
+#~ msgid "Latvian"
+#~ msgstr "لاتفي"
+
+#~ msgid "Lithuanian"
+#~ msgstr "لتواني"
+
+#~ msgid "Maltese"
+#~ msgstr "مالطي"
+
+#~ msgid "Mongolian"
+#~ msgstr "مغولي"
+
+#~ msgid "Nepali"
+#~ msgstr "نيبالي"
+
+#~ msgid "Persian"
+#~ msgstr "فارسي"
+
+#~ msgid "Sinhala"
+#~ msgstr "سنغالي"
+
+#~ msgid "Swahili"
+#~ msgstr "سواحلي"
+
+#~ msgid "Tamil"
+#~ msgstr "تاميل"
+
+#~ msgid "Telugu"
+#~ msgstr "تيلوجو"
+
+#~ msgid "Urdu"
+#~ msgstr "أردو"
+
+#~ msgid "Uzbek"
+#~ msgstr "أوزبكي"
+
+#~ msgid "Armenian"
+#~ msgstr "أرمني"

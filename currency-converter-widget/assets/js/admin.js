@@ -68,6 +68,31 @@
     // Current embed type (script is now default/primary, iframe is fallback)
     let currentEmbedType = 'script';
 
+    // Styles that take the site's own colours and show symbols instead of flags.
+    // Their height follows their content, so the preview sizes itself to the widget.
+    const designStyles = ['split', 'card', 'pocket', 'rate-list', 'bar'];
+    const gradientStyles = ['card', 'rate-list'];
+
+    function isDesignStyle(style) {
+        return designStyles.indexOf(style) !== -1;
+    }
+
+    // Colour parameters for the colour styles (empty for every other style)
+    function designParams(style) {
+        if (!isDesignStyle(style)) return {};
+        const p = {};
+        const bg = ($('#cwc_bg').val() || '').toLowerCase();
+        if (/^[0-9a-f]{6}$/.test(bg)) p.bg = bg;
+        const text = ($('#cwc_text_color').val() || 'auto').toLowerCase();
+        p.text = /^[0-9a-f]{6}$/.test(text) ? text : 'auto';
+        p.radius = $('#cwc_radius').val() || '12';
+        p.font = $('#cwc_font').val() || 'sans';
+        p.shadow = $('input[name="cwc_widget_options[shadow]"]').is(':checked') ? '1' : '0';
+        p.border = $('input[name="cwc_widget_options[border]"]').is(':checked') ? '1' : '0';
+        p.gradient = $('input[name="cwc_widget_options[gradient]"]').is(':checked') ? '1' : '0';
+        return p;
+    }
+
     // Initialize when DOM is ready
     $(document).ready(function() {
         initStyleSelection();
@@ -88,50 +113,43 @@
         initCurrencyDisplayMode();
         initAddCurrencyDropdown();
         initToastNotifications();
+        initDesignColors();
+        initPreviewHeight();
+        initFloatPreview();
+
+        $('.cwc-offset input[type="range"]').on('input', function () {
+            $(this).closest('.cwc-offset').find('output').text($(this).val());
+        });
     });
 
     // Review Notice Handlers
+    // Review request modal: opens a moment after the page loads, once per page view
     function initReviewNotice() {
-        // Rate Now button - opens WordPress plugin review page
-        $('#cwc-rate-now').on('click', function(e) {
-            e.preventDefault();
-            // Open review page in new tab
-            window.open('https://wordpress.org/support/plugin/currency-converter-widget/reviews/?filter=5#new-post', '_blank');
-            // Dismiss the notice after clicking
-            dismissReviewNotice('rated');
-        });
+        const $modal = $('#cwc-review-modal');
+        if (!$modal.length) return;
+        let lastFocus = null;
 
-        // Remind Later button
-        $('#cwc-remind-later').on('click', function(e) {
-            e.preventDefault();
-            dismissReviewNotice('remind');
-        });
+        function close(action) {
+            $modal.prop('hidden', true);
+            $(document).off('keydown.cwcReview');
+            if (lastFocus) lastFocus.focus();
+            $.post(cwcAdmin.ajaxUrl, { action: 'cwc_dismiss_review', dismiss_action: action, nonce: cwcAdmin.nonce });
+        }
 
-        // Dismiss X button
-        $('#cwc-dismiss-review').on('click', function(e) {
-            e.preventDefault();
-            dismissReviewNotice('dismiss');
-        });
-    }
+        setTimeout(function () {
+            lastFocus = document.activeElement;
+            $modal.prop('hidden', false);
+            $modal.find('[data-review="rated"]').trigger('focus');
+            $(document).on('keydown.cwcReview', function (e) {
+                if (e.key === 'Escape') close('remind');
+            });
+        }, 1200);
 
-    // Dismiss review notice via AJAX
-    function dismissReviewNotice(action) {
-        $.ajax({
-            url: cwcAdmin.ajaxUrl,
-            type: 'POST',
-            data: {
-                action: 'cwc_dismiss_review',
-                dismiss_action: action,
-                nonce: cwcAdmin.nonce
-            },
-            success: function(response) {
-                if (response.success) {
-                    // Animate and remove the notice
-                    $('.cwc-review-notice').slideUp(300, function() {
-                        $(this).remove();
-                    });
-                }
-            }
+        // The review link opens normally in a new tab; record the answer either way
+        $modal.on('click', '[data-review]', function (e) {
+            const action = $(this).data('review');
+            if (action !== 'rated') e.preventDefault();
+            close(action);
         });
     }
 
@@ -161,7 +179,7 @@
     function updateDisplayCurrenciesVisibility() {
         const style = $('input[name="cwc_widget_options[style]"]:checked').val() || 'compact';
         // Styles that use Display Currencies instead of Dropdown Menu Currencies
-        const displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact'];
+        const displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact', 'rate-list'];
         // Styles that have chart settings
         const chartStyles = ['mini-chart', 'rates-viewer', 'rates-viewer-compact'];
         // Styles that use Show Labels (only "+ Classic" widgets)
@@ -169,7 +187,16 @@
         // Styles that have 10 currency limit (multi-expandable and Display Charts styles)
         const limitedStyles = ['multi-expandable', 'rates-viewer', 'rates-viewer-compact'];
         // Styles that don't need "To Currency" dropdown (they use Display Currencies for results)
-        const viewerStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact'];
+        const viewerStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact', 'rate-list'];
+
+        // Colour styles: own colour panel instead of Light/Dark, symbols instead of flags
+        const design = isDesignStyle(style);
+        $('#cwc-design-colors').toggle(design);
+        $('#cwc-theme-row').toggle(!design);
+        $('#cwc-show-flags-option').toggle(!design);
+        $('.cwc-currency-display-section').toggle(!design);
+        $('#cwc-gradient-option').toggle(gradientStyles.includes(style));
+        $('#cwc_custom_height').closest('.cwc-form-group').toggle(!design);
 
         if (displayCurrencyStyles.includes(style)) {
             $('#cwc-display-currencies-section').slideDown(200);
@@ -219,7 +246,7 @@
         }
 
         // Show/hide Show Labels option (only for + Classic widgets: tall, multi-fixed)
-        if (labelStyles.includes(style)) {
+        if (labelStyles.includes(style) && !design) {
             $('#cwc-show-labels-option').show();
         } else {
             $('#cwc-show-labels-option').hide();
@@ -527,9 +554,9 @@
         const dimensions = getCurrentDimensions();
 
         // Multi-currency styles - determine which currencies param to use
-        const displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact'];
+        const displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact', 'rate-list'];
         // Viewer styles (non multi-expandable) that should sync dropdown with display currencies
-        const viewerStyles = ['multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact'];
+        const viewerStyles = ['multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact', 'rate-list'];
         let currenciesParam = dropdownCurrencies;
         let dropdownParam = dropdownCurrencies;
 
@@ -561,6 +588,7 @@
 
         // Build URL
         const params = new URLSearchParams({
+            preview: '1',
             style: style,
             theme: theme,
             accent: accent,
@@ -584,12 +612,17 @@
             w: dimensions.width,
             h: dimensions.height
         });
+        $.each(designParams(style), function (k, v) { params.set(k, v); });
 
         // Add cache-busting parameter to force iframe reload
         const url = 'https://widget.currency.wiki/v3/embed?' + params.toString() + '&_t=' + Date.now();
 
         // Update iframe dimensions - add extra height for dropdown visibility in preview
-        const previewHeight = dimensions.height + 150; // Extra space for dropdown
+        // Colour styles use the browser's own currency list, so they need no extra
+        // room; their exact height arrives from the widget (see initPreviewHeight).
+        const previewHeight = isDesignStyle(style)
+            ? ($iframe.data('cwcDesignStyle') === style && $iframe.data('cwcDesignHeight') ? $iframe.data('cwcDesignHeight') : dimensions.height)
+            : dimensions.height + 150; // Extra space for dropdown
 
         // Scale down wide widgets (like inline 480px) to fit preview container
         const maxPreviewWidth = 400;
@@ -632,7 +665,94 @@
         });
 
         // Update dimensions display text (show actual widget dimensions, not preview height)
-        $('#cwc-preview-dimensions').text(dimensions.width + ' × ' + dimensions.height + 'px');
+        $('#cwc-preview-dimensions').text(isDesignStyle(style) ? dimensions.width + 'px wide' : dimensions.width + ' × ' + dimensions.height + 'px');
+
+        floatPreview.src = url;
+        floatPreview.w = dimensions.width;
+        floatPreview.h = isDesignStyle(style) ? previewHeight : dimensions.height;
+        renderFloatPreview();
+    }
+
+    // Floating button preview in "Where it appears"
+    const floatPreview = { src: '', loaded: '', w: 300, h: 250, open: false };
+
+    function renderFloatPreview() {
+        const $wrap = $('#cwc-float-preview');
+        if (!$wrap.length) return;
+        const on = $('input[name="floating"]').is(':checked');
+        $wrap.prop('hidden', !on);
+        if (!on) return;
+
+        const style = $('input[name="cwc_widget_options[style]"]:checked').val() || 'compact';
+        const theme = $('input[name="cwc_widget_options[theme]"]:checked').val() || 'auto';
+        const design = isDesignStyle(style);
+        const side = $('input[name="floating_side"]:checked').val() === 'left' ? 'left' : 'right';
+        const other = side === 'left' ? 'right' : 'left';
+        const y = parseInt($('#cwc-offset-y').val(), 10) || 0;
+        const x = parseInt($('#cwc-offset-x').val(), 10) || 0;
+        const accentVal = $('input[name="cwc_widget_options[accent]"]:checked').val() || '';
+        const accent = '#' + (/^[0-9a-f]{6}$/i.test(accentVal) ? accentVal : '2563eb');
+        const icon = contrastRatio(accent, '#ffffff') >= contrastRatio(accent, '#0f1512') ? '#ffffff' : '#0f1512';
+
+        const $frame = $wrap.find('.cwc-float-preview-frame');
+        const $btn = $wrap.find('.cwc-float-preview-btn');
+        const $panel = $wrap.find('.cwc-float-preview-panel');
+        const $iframe = $panel.find('iframe');
+
+        const btnPos = { bottom: y + 'px', background: accent, color: icon };
+        btnPos[side] = x + 'px';
+        btnPos[other] = 'auto';
+        $btn.css(btnPos).attr('aria-expanded', floatPreview.open ? 'true' : 'false');
+        $wrap.toggleClass('is-open', floatPreview.open);
+
+        // Panel: the colour styles are frameless; the classic styles sit in a white (or dark) frame
+        const bgVal = $('#cwc_bg').val() || '';
+        const dark = theme === 'dark';
+        const panelBg = design ? '#' + (/^[0-9a-f]{6}$/i.test(bgVal) ? bgVal : (dark ? '141b24' : 'ffffff')) : (dark ? '#111827' : '#ffffff');
+        const padX = design ? 0 : 10, padTop = design ? 0 : 34, padBottom = design ? 0 : 10;
+        const avail = Math.max(160, $frame.innerWidth() - x - 16);
+        const scale = Math.min(1, (avail - padX * 2) / floatPreview.w);
+        const panelW = Math.round(floatPreview.w * scale) + padX * 2;
+        const panelH = Math.round(floatPreview.h * scale) + padTop + padBottom;
+
+        const panelPos = {
+            bottom: (y + 68) + 'px',
+            width: panelW + 'px',
+            height: panelH + 'px',
+            padding: padTop + 'px ' + padX + 'px ' + padBottom + 'px',
+            background: panelBg,
+            'border-radius': design ? (parseInt($('#cwc_radius').val(), 10) || 0) + 'px' : '16px'
+        };
+        panelPos[side] = x + 'px';
+        panelPos[other] = 'auto';
+        $panel.css(panelPos).prop('hidden', !floatPreview.open);
+        $panel.find('.cwc-float-preview-close').toggle(!design).css('color', dark ? '#cbd5e1' : '#475569');
+        $iframe.attr({ width: floatPreview.w, height: floatPreview.h }).css('transform', scale < 1 ? 'scale(' + scale + ')' : 'none');
+
+        if (floatPreview.open && floatPreview.loaded !== floatPreview.src && floatPreview.src) {
+            floatPreview.loaded = floatPreview.src;
+            $iframe.attr('src', floatPreview.src);
+        }
+
+        const needed = floatPreview.open ? y + 68 + panelH + 50 : y + 56 + 40;
+        $frame.css('height', Math.max(360, needed) + 'px');
+    }
+
+    function initFloatPreview() {
+        const $wrap = $('#cwc-float-preview');
+        if (!$wrap.length) return;
+        $('input[name="floating"], input[name="floating_side"]').on('change', renderFloatPreview);
+        $('#cwc-offset-y, #cwc-offset-x').on('input change', renderFloatPreview);
+        $wrap.find('.cwc-float-preview-btn').on('click', function () {
+            floatPreview.open = !floatPreview.open;
+            renderFloatPreview();
+        });
+        $wrap.find('.cwc-float-preview-close').on('click', function () {
+            floatPreview.open = false;
+            renderFloatPreview();
+        });
+        $(window).on('resize', renderFloatPreview);
+        renderFloatPreview();
     }
 
     // Update Shortcode
@@ -670,10 +790,21 @@
             iframeShortcode += ' accent="' + accent + '"';
         }
 
+        // Colour styles: add the colour settings that differ from the defaults
+        if (isDesignStyle(style)) {
+            const shortcodeDefaults = { text: 'auto', radius: '12', font: 'sans', shadow: '0', border: '0', gradient: '0' };
+            $.each(designParams(style), function (k, v) {
+                if (k === 'gradient' && !gradientStyles.includes(style)) return;
+                if (shortcodeDefaults[k] !== undefined && String(shortcodeDefaults[k]) === String(v)) return;
+                shortcode += ' ' + k + '="' + v + '"';
+                iframeShortcode += ' ' + k + '="' + v + '"';
+            });
+        }
+
         // Only add custom dimensions if using custom size
         // Note: size attribute is not supported in shortcode, only width/height for custom
         if (size === 'custom') {
-            shortcode += ' width="' + dimensions.width + '" height="' + dimensions.height + '"';
+            shortcode += isDesignStyle(style) ? ' width="' + dimensions.width + '"' : ' width="' + dimensions.width + '" height="' + dimensions.height + '"';
             iframeShortcode += ' width="' + dimensions.width + '" height="' + dimensions.height + '"';
         }
 
@@ -886,9 +1017,9 @@
         const dimensions = getCurrentDimensions();
 
         // Multi-currency styles - determine which currencies param to use
-        const displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact'];
+        const displayCurrencyStyles = ['multi-expandable', 'multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact', 'rate-list'];
         // Viewer styles (non multi-expandable) that should sync dropdown with display currencies
-        const viewerStyles = ['multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact'];
+        const viewerStyles = ['multi-fixed', 'rates-compact', 'rates-viewer', 'rates-viewer-compact', 'rate-list'];
         let currenciesParam = dropdownCurrencies;
         let dropdownParam = dropdownCurrencies;
 
@@ -948,6 +1079,12 @@
             params.set('adddropdown', addDropdownCurrencies);
         }
 
+        // Colour styles: drop the flag/label/height settings they don't use, add their colours
+        if (isDesignStyle(style)) {
+            ['flags', 'labels', 'display', 'chartperiod', 'height'].forEach(function (k) { params.delete(k); });
+            $.each(designParams(style), function (k, v) { params.set(k, v); });
+        }
+
         // Use production widget subdomain URL
         const baseUrl = 'https://widget.currency.wiki';
 
@@ -962,7 +1099,7 @@
             embedCode = `<iframe
   src="${baseUrl}/v3/embed?${params.toString()}"
   width="${dimensions.width}"
-  height="${dimensions.height}"
+  height="${isDesignStyle(style) ? ($('#cwc-preview-iframe').data('cwcDesignHeight') || dimensions.height) : dimensions.height}"
   frameborder="0"
   style="border-radius: 12px; overflow: hidden;"
 ></iframe>`;
@@ -1505,6 +1642,199 @@
     }
 
     // Toast Notification System
+    // Colour panel for the colour styles (background, text, theme swatches)
+    function initDesignColors() {
+        if (!$('#cwc-design-colors').length) return;
+
+        function refresh() {
+            updatePreview();
+            updateShortcode();
+            updateEmbedCode();
+            showContrast();
+        }
+
+        let autoAccent = null;
+
+        // Pick an accent that goes with the background, unless the user chose one that still reads well
+        function matchAccent(bg) {
+            const current = $('input[name="cwc_widget_options[accent]"]:checked').val() || '';
+            const chosen = /^[0-9a-f]{6}$/i.test(current) && current !== '2563eb' && current !== autoAccent;
+            if (chosen && contrastRatio('#' + current, bg) >= 3) return;
+            const palette = $('.cwc-site-swatch').map(function () { return String($(this).data('hex')); }).get();
+            const bare = suggestAccent(bg, palette).slice(1);
+            autoAccent = bare;
+            const $preset = $('.cwc-color-option').not('.cwc-color-custom').find('input[value="' + bare + '"]');
+            $('.cwc-color-option').removeClass('selected');
+            if ($preset.length) {
+                $('.cwc-color-custom').removeAttr('style');
+                $('.cwc-accent-custom-hex').val('');
+                $preset.prop('checked', true).closest('.cwc-color-option').addClass('selected');
+            } else {
+                $('.cwc-color-custom').addClass('selected').css({ 'background-color': '#' + bare, 'background-image': 'none' });
+                $('.cwc-accent-custom-radio').val(bare).prop('checked', true);
+                $('.cwc-accent-custom-picker').val('#' + bare);
+                $('.cwc-accent-custom-hex').val('#' + bare.toUpperCase());
+            }
+        }
+
+        function setBg(value) {
+            const hex = normalizeAccentHex(value);
+            if (!hex || hex.length !== 7) return;
+            $('#cwc_bg').val(hex.slice(1));
+            $('#cwc_bg_picker').val(hex);
+            $('#cwc_bg_hex').val(hex.toUpperCase());
+            $('.cwc-site-swatch').removeClass('selected').filter('[data-hex="' + hex.slice(1) + '"]').addClass('selected');
+            matchAccent(hex);
+            refresh();
+        }
+
+        function setText(value) {
+            const hex = normalizeAccentHex(value);
+            if (!hex || hex.length !== 7) return;
+            $('#cwc_text_color').val(hex.slice(1));
+            $('#cwc_text_picker').val(hex);
+            $('#cwc_text_hex').val(hex.toUpperCase());
+            refresh();
+        }
+
+        $('#cwc_bg_picker').on('input change', function () { setBg($(this).val()); });
+        $('#cwc_bg_hex').on('change', function () { setBg($(this).val()); });
+        $('.cwc-site-swatch').on('click', function () { setBg(String($(this).data('hex'))); });
+        $('.cwc-site-swatch[data-hex="' + ($('#cwc_bg').val() || '') + '"]').addClass('selected');
+
+        $('#cwc_text_picker').on('input change', function () { setText($(this).val()); });
+        $('#cwc_text_hex').on('change', function () { setText($(this).val()); });
+        $('#cwc_text_auto').on('change', function () {
+            const auto = $(this).is(':checked');
+            $('#cwc_text_picker, #cwc_text_hex').prop('disabled', auto);
+            if (auto) {
+                $('#cwc_text_color').val('auto');
+                refresh();
+            } else {
+                setText($('#cwc_text_picker').val());
+            }
+        });
+
+        $('#cwc_font').on('change', function () {
+            $('#cwc-font-site-hint').toggle($(this).val() === 'site');
+        });
+
+        // Accent changes affect the contrast check too
+        $(document).on('change', 'input[name="cwc_widget_options[accent]"], .cwc-accent-custom-picker, .cwc-accent-custom-hex', function () { setTimeout(showContrast, 0); });
+        $('.cwc-color-option').on('click', function () { setTimeout(showContrast, 0); });
+        showContrast();
+    }
+
+    // Same contrast maths as the widget, so the warning matches what visitors see
+    function luminance(hex) {
+        const n = parseInt(hex.replace('#', ''), 16);
+        const c = [n >> 16 & 255, n >> 8 & 255, n & 255].map(function (v) {
+            v /= 255;
+            return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+        });
+        return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+    }
+
+    function contrastRatio(a, b) {
+        const x = luminance(a), y = luminance(b);
+        return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
+    }
+
+    function hslHex(h, s, l) {
+        const k = function (n) { return (n + h / 30) % 12; };
+        const a = s * Math.min(l, 1 - l);
+        const f = function (n) { return l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1))); };
+        return '#' + [f(0), f(8), f(4)].map(function (v) { return ('0' + Math.round(v * 255).toString(16)).slice(-2); }).join('');
+    }
+
+    // A theme colour that reads on the background, else one derived from it:
+    // gold on dark backgrounds (sky blue on gold/brown ones), a deeper shade of the same hue on light ones
+    // (navy on yellow and orange)
+    function suggestAccent(bgHex, palette) {
+        const bg = '#' + bgHex.replace('#', '').toLowerCase();
+        const dark = luminance(bg) < 0.25;
+        const rgb = function (hex) { const n = parseInt(hex.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; };
+        for (let i = 0; i < palette.length; i++) {
+            const p = '#' + String(palette[i]).replace('#', '').toLowerCase();
+            if (!/^#[0-9a-f]{6}$/.test(p) || p === bg) continue;
+            const pc = rgb(p);
+            if (Math.max.apply(null, pc) - Math.min.apply(null, pc) >= 60 && contrastRatio(p, bg) >= 3) return p;
+        }
+        const c = rgb(bg).map(function (v) { return v / 255; });
+        const mx = Math.max.apply(null, c), mn = Math.min.apply(null, c), d = mx - mn;
+        const neutral = d * 255 < 16;
+        if (neutral && !dark && contrastRatio('#2563eb', bg) >= 3) return '#2563eb';
+        let hue = 217;
+        if (!neutral) {
+            hue = 60 * (mx === c[0] ? ((c[1] - c[2]) / d + 6) % 6 : mx === c[1] ? (c[2] - c[0]) / d + 2 : (c[0] - c[1]) / d + 4);
+        }
+        const walk = function (h, s, from, step, min) {
+            for (let l = from; l > 0.04 && l < 0.96; l += step) {
+                const out = hslHex(h, s, l);
+                if (contrastRatio(out, bg) >= min) return out;
+            }
+            return null;
+        };
+        const brightHue = !neutral && hue >= 20 && hue <= 75 ? 200 : 42;
+        const deepHue = !neutral && hue >= 30 && hue <= 75 ? 245 : hue;
+        const bright = walk(brightHue, 0.9, 0.55, 0.02, 3.5) || walk(brightHue, 0.9, 0.55, 0.02, 3);
+        const deep = walk(deepHue, neutral ? 0.85 : 0.75, 0.45, -0.02, 3.5) || walk(deepHue, neutral ? 0.85 : 0.75, 0.45, -0.02, 3);
+        return (dark ? (bright || deep) : (deep || bright)) || (dark ? '#ffffff' : '#0f1512');
+    }
+
+    function showContrast() {
+        const $box = $('#cwc-design-contrast');
+        if (!$box.length) return;
+        const bgVal = $('#cwc_bg').val() || '';
+        const bg = '#' + (/^[0-9a-f]{6}$/i.test(bgVal) ? bgVal : 'ffffff');
+        const accentVal = $('input[name="cwc_widget_options[accent]"]:checked').val() || '2563eb';
+        const accent = '#' + (/^[0-9a-f]{6}$/i.test(accentVal) ? accentVal : '2563eb');
+        const textVal = $('#cwc_text_color').val() || 'auto';
+        const text = (typeof cwcDesignText !== 'undefined') ? cwcDesignText : {};
+
+        // With Automatic on, show the colour the widget will actually use
+        if (!/^[0-9a-f]{6}$/i.test(textVal)) {
+            const auto = contrastRatio(bg, '#0f1512') >= contrastRatio(bg, '#ffffff') ? '#0f1512' : '#ffffff';
+            $('#cwc_text_picker').val(auto);
+            $('#cwc_text_hex').val(auto.toUpperCase());
+        }
+        const notes = [];
+        if (/^[0-9a-f]{6}$/i.test(textVal) && contrastRatio('#' + textVal, bg) < 4.5) {
+            notes.push(text.textLow || 'This text color may be hard to read on this background.');
+        }
+        if (contrastRatio(accent, bg) < 3) {
+            notes.push(text.accentLow || 'The accent is close to the background, so results use the text color instead.');
+        }
+        $box.text(notes.join(' ')).toggle(notes.length > 0);
+    }
+
+    // The colour styles report their height, so the preview fits them exactly
+    function initPreviewHeight() {
+        window.addEventListener('message', function (e) {
+            if (e.origin !== 'https://widget.currency.wiki' || !e.data || e.data.type !== 'cwd-height') return;
+            const floatFrame = $('#cwc-float-preview iframe')[0];
+            if (floatFrame && e.source === floatFrame.contentWindow) {
+                const fh = parseInt(e.data.height, 10);
+                if (fh && fh <= 2000 && fh !== floatPreview.h) {
+                    floatPreview.h = fh;
+                    renderFloatPreview();
+                }
+                return;
+            }
+            const $iframe = $('#cwc-preview-iframe');
+            if (!$iframe.length || e.source !== $iframe[0].contentWindow) return;
+            const h = parseInt(e.data.height, 10);
+            if (!h || h > 2000) return;
+            $iframe.data('cwcDesignHeight', h).data('cwcDesignStyle', e.data.style);
+            $iframe.attr('height', h);
+            const key = $iframe.data('cwcSizeKey');
+            if (key) {
+                $iframe.data('cwcSizeKey', key.replace(/\|\d+x\d+\|/, '|' + $iframe.attr('width') + 'x' + h + '|'));
+            }
+            updateEmbedCode();
+        });
+    }
+
     function initToastNotifications() {
         // Create toast container if it doesn't exist
         if ($('#cwc-toast-container').length === 0) {

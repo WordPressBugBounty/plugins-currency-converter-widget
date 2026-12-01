@@ -1,1192 +1,1514 @@
-# Irish translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:23+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Irish\n"
-"Language: ga\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 Lá"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 Lá"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 Lá"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 Lá"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Gníomhaire Conraithe Airgeadra"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Taispeáin gníomhaire conraithe airgeadra le rátaí malartaithe beo."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "airgeadra"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "conraitheoir"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "malartú"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "rátaí"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "airgead"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Airgeadraí"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Dún Roghnú Airgeadra"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Cosain úsáideoirí ó athrú airgeadra"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Réamhshocraithe"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Airgeadraí Saincheaptha (comhoiriúnachtaí le comhoiriúnachtaí)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "m.sh., EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "m.sh., USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Tréimhse Réamhshocraithe"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Nuair a roghnaíonn tú cúlra, roghnaítear dath béime a oireann dó freisin. Is féidir leat an béim a athrú thíos fós."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Glan é chun téacs dorcha nó bán a roghnú go huathoibríoch."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Teanga"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Taispeáin bratacha"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Taispeáin lipéid"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Taispeáin lipéid \"Ó\" agus \"Go\" os cionn na roghanna airgeadra"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Taispeáin cnaipe malartaithe"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Branda inrochtana"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Déanaigh \"Tacaítear ag Currency.Wiki\" inrochtana"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Taispeáin siombail airgeadra"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Taispeáin siombail airgeadra seachas cód ISO"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Cuir gníomhaire comhoiriúnóra airgeadra álainn, inathraithe le do shuíomh WordPress. Rátaí malartaithe i bhfíor-am, 16 stíl gníomhaire, 170+ airgeadra. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Gníomhaire Conraithe Airgeadra"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Socruithe"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Cuir gníomhaire conraithe airgeadra álainn, inathraithe le do shuíomh WordPress. Rátaí malartaithe i bhfíor-am, 11 stíl gníomhaire, 170+ airgeadra. Treoraithe ag Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Conradh Airgeadra"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
-msgstr "Gníomhaire Conraithe Airgeadra"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Cabhair & Tacaíocht"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Taispeáin gníomhaire conraithe airgeadra le rátaí malartaithe beo."
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Faigh cabhair le Currency Kit"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "airgeadra"
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Doiciméadú"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "conraitheoir"
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Foghlaim conas Currency Kit a úsáid chun widgets áille comhoiriúnóra airgeadra a chur leis do shuíomh WordPress."
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "malartú"
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Úsáid an <strong>[currencywiki_converter]</strong> shortcode chun widgets a chur le postanna agus le leathanach"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "rátaí"
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Saincheap an stíl widget, téama, agus dathanna óna Painéal Rialaithe"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "airgead"
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Úsáid an bloc Currency Kit san eagarthóir Gutenberg le haghaidh eagarthóireacht fhisiciúil"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Cóipeáil an cód embed le húsáid ar shuímh ghréasáin sheachtracha"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Ceisteanna a Chuirtear Go Minic"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Conas a chuirim comhoiriúnóir airgeadra ar mo leathanach?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Úsáid an shortcode [currencywiki_converter] nó cuir an bloc Currency Kit san eagarthóir Gutenberg."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "An féidir liom dathanna an widget a shaincheapadh?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Sea! Téigh chuig Currency Kit → Painéal Rialaithe agus roghnaigh do dhath accent is fearr ón phailéad dathanna."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Cén minic a nuashonraítear na rátaí malairte?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Nuashonraítear na rátaí malairte i bhfíor-am ó API Currency.Wiki."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Teastaíonn Tuilleadh Cabhair?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Déan teagmháil lenár bhfoireann tacaíochta nó tabhair cuairt ar ár ndoiciméadacht le haghaidh tuilleadh eolais."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Faigh Tacaíocht"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Socruithe"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Taispeáin comhoiriúnóir airgeadra ar do thaobh. (Widget Oidhreachta V2 - smaoinigh ar úsáid an bloc Gutenberg in ionad é)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Widget Comhoiriúnóra Airgeadra (Oidhreachta)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Widget Oidhreachta"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "Is widget Oidhreachta V2 é seo. Le haghaidh níos mó gnéithe agus níos fearr saincheaptha, bain úsáid as an bloc Comhoiriúnóra Airgeadra nua san eagarthóir Gutenberg."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Teideal:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Ó Airgeadra:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "Chun Airgeadra:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Socruithe Casta"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
+msgstr "Comhoiriúnóir airgeadra"
+
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Dún comhoiriúnóir airgeadra"
+
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Oscail comhoiriúnóir airgeadra"
+
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Cóipeálta"
+
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Cóip"
+
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Níl cead agat é seo a dhéanamh."
+
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Níl do chomhoiriúnóir airgeadra ar do shuíomh fós."
+
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Cuir leis le cliceáil amháin: cnaipe snámh ar gach leathanach, faoi do phoist bhlag, nó ar do thaobh."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Roghnaigh cá dtaispeántar é"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Cuirfidh mé leis féin é"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Níl cead agat é sin a dhéanamh."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Go raibh maith agat as Currency Converter Widget a úsáid."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Má bhí sé úsáideach ar do shuíomh, cabhraíonn léirmheas gairid ar WordPress.org le húinéirí eile é a aimsiú. Tógann sé thart ar nóiméad."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Fág léirmheas"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "B'fhéidir níos déanaí"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Rinne mé cheana"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Fiafraigh ar an bhfóram tacaíochta"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Níl rud éigin ag obair?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Tá do chomhoiriúnóir airgeadra beo."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "Cuireadh leis sa limistéar gníomhaire a roghnaigh tú; bog nó bain é faoi Cuma → Gníomhairí."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Sábháladh do shocruithe."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Cuir an bloc Comhoiriúnóra Airgeadra le haon leathanach, nó greamaigh an shortcode thíos."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Féach ar do shuíomh"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Cuir cnaipe snámh ar siúl nó taispeáin é faoi do phoist faoi “Cá dtaispeántar é” thíos, nó cuir an bloc le haon leathanach."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Folaigh"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Níl an ghné atá uaim ann"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Ní oireann sé do dhearadh mo shuímh"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Níor éirigh liom é a chur le mo shuíomh"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Níor oibrigh sé nó thaispeáin sé earráid"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Ba mhaith liom praghsanna mo shiopa a thiontú, ní comhoiriúnóir a thaispeáint"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Níl mé ach á dhíghníomhachtú ar feadh tamaill"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Rud eile"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Sula n-imíonn tú, cad a spreag thú chun é a dhíghníomhachtú?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Cabhraíonn cliceáil amháin linn an rud is tábhachtaí a fheabhsú. Roghnach."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Aon rud eile ba mhaith leat a lua? (roghnach)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Cén ghné, nó cén chuma ba chóir a bheith air?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Nuair a sheoltar, roinntear do fhreagra, cé chomh fada a bhí an breiseán suiteáilte, an raibh an comhoiriúnóir ar do shuíomh, agus leaganacha do bhreiseáin, WordPress agus teanga an tsuímh le Currency.Wiki. Ní roinntear seoladh an tsuímh, ríomhphost ná sonraí pearsanta."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Seol agus díghníomhachtaigh"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Fág ar lár agus díghníomhachtaigh"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Cealaigh"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Díghníomhachtú…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Go raibh maith agat as Currency Converter Widget a úsáid"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Gníomhaire comhoibrithe airgeadra álainn do WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Treoir socraithe"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Tógálaí Casta"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Stíl Gníomhaire"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Airgeadraí"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Nua"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Socruithe Graif"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Cuma"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Roghaí Taispeána"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Foirmle Uimhreacha"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Stíl"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Comhoiriúnach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Mion"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Cearnóg"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Ard"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Laistigh"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Graif Mion"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Mion + Graif"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Il-Conraitheoir"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Il-Expandáil"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Il-Dhíreach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Rátaí Malartaithe"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Rátaí Malartaithe + Clasaiceach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Rátaí Malartaithe - Comhoiriúnach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Rátaí Comhoiriúnach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Léitheoir Rátaí"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Taispeáin Graif"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Taispeáin Graif - Comhoiriúnach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Léitheoir Rátaí Comhoiriúnach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Bord Taobh Ard + Clasaiceach"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Méid"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Beag"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Meán"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Mór"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Saincheaptha"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Réamhshocraithe"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Leithead (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Airde (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Toisí Saincheaptha"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Leithead (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Airde (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Socruithe Airgeadra"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Ó Airgeadra"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "Chun Airgeadra"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Méid Réamhshocraithe"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Dún Roghnú Airgeadra"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Dún airgeadra (ní féidir le húsáideoirí a athrú)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Cosain úsáideoirí ó athrú airgeadra"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Taispeáin Airgeadraí"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Réamhshocraithe"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "3 Barr"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "10 Barr"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "20 Barr"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Gach Airgeadra"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Gach (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Gach"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Uasmhéad 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Airgeadraí Saincheaptha (comhoiriúnachtaí le comhoiriúnachtaí)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "3 Barr"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "m.sh., EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "10 Barr"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "m.sh., USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Saincheaptha"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Roghnaigh suas le 10 airgeadraí."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Gach"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Uasmhéad 10 airgeadraí do Multi-Converter"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Cuir Liosta Airgeadraí leis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Liosta Tíleanna Airgeadraí"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Airgeadraí ar fáil sa \\"+ Cuir Airgeadra leis\\" liosta"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "3 Barr (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Na h-airgeadraí is coitianta"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Na h-airgeadraí is coitianta: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Cuardaigh airgeadraí..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d airgeadraí ar fáil"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Roghnaigh suas le 10 airgeadraí."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Cuir Liosta Airgeadraí leis"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Airgeadraí ar fáil sa \"+ Cuir Airgeadra leis\" liosta"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "20 Barr"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Gach (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "10 Barr airgeadraí: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "20 Barr airgeadraí lena n-áirítear BRL, KRW, SGD, HKD, NZD, srl."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Gach 170+ airgeadraí le feidhmiúlacht cuardaigh"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Rogha shaincheaptha airgeadraí"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Tréimhse Réamhshocraithe"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Liosta Tíleanna Airgeadraí"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Tréimhse"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Na h-airgeadraí is coitianta: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 Lá"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Cuma"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 Lá"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 Lá"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 Lá"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Téama"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Éadrom"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Dorcha"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Uathoibríoch"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Uathoibríoch (Córas)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Uathoibríoch (Brabhsálaí)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Dath aibhsí"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Teanga"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Dath saincheaptha"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Teanga an widget"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Taispeáin bratacha"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Roghnaigh dathanna do shuímh. Déantar teorainneacha, téacs níos séimhe agus téacs cnaipe a oiriúnú uathu ionas go mbeidh gach rud inléite."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Cúlra"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Dathanna ó do théama"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "Ó do théama:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Nuair a roghnaíonn tú cúlra, roghnaítear dath béime a oireann dó freisin. Is féidir leat an béim a athrú thuas fós."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Téacs"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Uathoibríoch"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Roghnaíonn uathoibríoch téacs dorcha nó bán, cibé ceann is inléite ar do chúlra."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Coirnéil"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Cearnóg"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Bog"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Babhta"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "An-bhabhta"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Cló"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Sans-serif ghlan"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Serif"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Babhta"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Cló mo shuímh"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Úsáidtear ar do leathanaigh é. Taispeánann an réamhamharc seo an cló sans-serif."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Scáth"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Teorainn"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Grádán"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Roghaí Taispeána"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Taispeáin bratacha tíre"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Taispeáin lipéid"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Taispeáin lipéid (Ó/Go)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Taispeáin lipéid \\"Ó\\" agus \\"Go\\" os cionn na roghanna airgeadra"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Taispeáin cnaipe malartaithe"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Taispeáin cnaipe malartaithe"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Taispeáin branda"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Taispeáin branda"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Branda inrochtana"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Déanaigh \\"Tacaítear ag Currency.Wiki\\" inrochtana"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Taispeáin naisc \\"Tacaítear ag Currency.Wiki\\""
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "Taispeánfar \"Powered by Currency.Wiki\" i gcónaí. Ní bhainfidh an rogha seo a dhíchumasú ach an nasc inchliceáilte."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Taispeáin siombail airgeadra"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Taispeáin siombail airgeadra seachas cód ISO"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Formáid Taispeána Airgeadra"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "Cód ISO"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Siombail"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Roghnaigh conas a thaispeántar airgeadraí sa widget. Tá cóid ISO (USD, EUR) uilíoch, cé go bhféadfadh siombailí ($, €) a bheith níos eolach do na húsáideoirí."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Taispeáin naisc \"Tacaítear ag Currency.Wiki\""
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "Taispeánfar \"Powered by Currency.Wiki\" i gcónaí. Ní bhainfidh an rogha seo a dhíchumasú ach an nasc inchliceáilte."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Foirmle Uimhreacha"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Uathoibríoch (Brabhsálaí)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Áiteanna deachúla"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (US)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Socruithe Graif"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "US (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Tréimhse"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (AE)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "AE (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (Frainc)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Frainc (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (India)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "Indiach (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Socruithe Gníomhaire Converteora Airgeadra"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Gníomhaire comhoibrithe airgeadra álainn do WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Tógálaí Casta"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Doiciméadú"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Socruithe Airgeadra"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Réamhshocruithe Tús Tapa"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Simplí"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Íosta"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Bóthar Taobh"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Il-Airgeadra"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Graif"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Cuir rogha airgeadra i gcuimhne"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Taispeáin bratacha airgeadra"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Taispeáin lipéid airgeadra"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Cuir nasc brandaíochta ar chumas"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Sábháil Socruithe"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Réamhamharc Beo"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Cá dtaispeántar é"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Cnaipe snámh ar gach leathanach"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Cnaipe cruinn sa chúinne a osclaíonn an comhoiriúnóir. Úsáideann sé na socruithe thuas."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Bun ar dheis"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Bun ar chlé"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Fad ón mbun"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Fad ón taobh"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Bog suas é má chlúdaíonn sé cnaipe comhrá nó barra fianán."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Réamhamharc ar an gcnaipe ar do leathanaigh. Cliceáil air chun an comhoiriúnóir a thriail."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Faoi gach post blag"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Scoirtear poist a bhfuil an comhoiriúnóir iontu cheana."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Poist amháin"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Poist agus leathanaigh"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Cuir le limistéar gníomhaire"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Cuirtear leis uair amháin. Is féidir é a bhogadh nó a bhaint níos déanaí faoi Chuma → Gníomhairí."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Roghnaigh limistéar gníomhaire"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Sábháil suíomh"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Le haghaidh leathanach amháin, úsáid an shortcode nó an bloc thíos."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Cód Gearr"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Cóip"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Cóipithe!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Cóipigh an cód gearr seo agus greamaigh é isteach in aon phost, leathanach, nó limistéar gníomhaire:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Comhoiriúnacht Téama:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "D'fhéadfadh go mbeadh coimhlint ag roinnt téamaí WordPress leis an script gníomhaire. Má tá fadhbanna taispeána agat, bain triail as mód iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Teorainneacha Iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Tá na comhoibrithe anuas faoi réir laistigh den limistéar gníomhaire"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "D'fhéadfadh go mbeadh gá le scrolláil laistigh den gníomhaire le liostaí airgeadra fada"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Is fearr oiriúnach do thaispeántais airgeadra greamaithe nó gníomhaire stíl lucht féachana"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Is fearr oiriúnach do airgeadra greamaithe nó gníomhaire stíl lucht féachana"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Samplaí Cód Gearr"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Básach:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Ainm gearr:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Airgeadraí saincheaptha:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Téama dorcha:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Stíl mini:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "Le graif:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Cód Embed (Suímh Sheachtracha)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Chun é a embedáil ar shuímh nach WordPress é (HTML, Shopify, Wix, etc.), bain úsáid as an gcód thíos:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Script (Moltar)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Rogha Tacaíochta)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Cód Embed Script (Moltar)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Gníomhaire iomlán le comhoibriú a thaispeánann os comhair ábhair thimpeall. Is fearr le haghaidh roghnú airgeadra idirghníomhach."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe Embed (Rogha Tacaíochta)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Bain úsáid as seo má dhéanann an cód embed script comhoibrithe le do shuíomh. Oibríonn sé i sandbox aonair."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Teorainneacha:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Liostaí airgeadra fada ag teastáil scrolla laistigh den gníomhaire"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Is fearr oiriúnach do airgeadra greamaithe nó gníomhaire stíl lucht féachana"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Bloc Gutenberg"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Is féidir leat an gníomhaire a chur leis an eagarthóir bloc Gutenberg:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Oscail an t-eagarthóir bloc in aon phoist nó leathanach"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Cliceáil ar an gcnaipe + chun bloc nua a chur leis"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "Cuardaigh ar \\"Converteoir Airgeadra\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "Cuardaigh ar \"Converteoir Airgeadra\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Confighuraigh an gníomhaire i gcluaisín socruithe an bloc"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Teastaíonn Cabhair?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Tabhair cuairt ar ár dhoiciméad nó déan teagmháil le tacaíocht le haghaidh cúnamh."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Féach ar Doiciméad"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "An bhfuil tú ag baint taitneamh as Gníomhaire Converteoir Airgeadra?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Cuireann do thuairimí le feabhsú! Ní thógann sé ach nóiméad."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Ráta anois"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "B'fhéidir níos déanaí"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Díscaoileadh"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Cabhair & Tacaíocht"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Faigh cabhair le Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Foghlaim conas Currency Kit a úsáid chun widgets áille comhoiriúnóra airgeadra a chur leis do shuíomh WordPress."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Úsáid an <strong>[currencywiki_converter]</strong> shortcode chun widgets a chur le postanna agus le leathanach"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Saincheap an stíl widget, téama, agus dathanna óna Painéal Rialaithe"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Úsáid an bloc Currency Kit san eagarthóir Gutenberg le haghaidh eagarthóireacht fhisiciúil"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Cóipeáil an cód embed le húsáid ar shuímh ghréasáin sheachtracha"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Ceisteanna a Chuirtear Go Minic"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Conas a chuirim comhoiriúnóir airgeadra ar mo leathanach?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Úsáid an shortcode [currencywiki_converter] nó cuir an bloc Currency Kit san eagarthóir Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "An féidir liom dathanna an widget a shaincheapadh?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Sea! Téigh chuig Currency Kit → Painéal Rialaithe agus roghnaigh do dhath accent is fearr ón phailéad dathanna."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Cén minic a nuashonraítear na rátaí malairte?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Nuashonraítear na rátaí malairte i bhfíor-am ó API Currency.Wiki."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Teastaíonn Tuilleadh Cabhair?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Déan teagmháil lenár bhfoireann tacaíochta nó tabhair cuairt ar ár ndoiciméadacht le haghaidh tuilleadh eolais."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Faigh Tacaíocht"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Taispeáin comhoiriúnóir airgeadra ar do thaobh. (Widget Oidhreachta V2 - smaoinigh ar úsáid an bloc Gutenberg in ionad é)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Widget Comhoiriúnóra Airgeadra (Oidhreachta)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Widget Oidhreachta"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "Is widget Oidhreachta V2 é seo. Le haghaidh níos mó gnéithe agus níos fearr saincheaptha, bain úsáid as an bloc Comhoiriúnóra Airgeadra nua san eagarthóir Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Teideal:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Ó Airgeadra:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "Chun Airgeadra:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Socruithe Casta"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Méid"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Ó"
-
-#: Widget Frontend
-msgid "To"
-msgstr "Chun"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Torthaí"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Malartigh Airgeadra"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Tacaítear le Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Cuir Airgeadra Leis"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count de :max airgeadra"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Nuashonraithe deireanach:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7D"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14D"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30D"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90D"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "COITIANTA"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Cuardaigh airgeadra..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Bain"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Béarla"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Spáinnis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Fraincis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Gearmáinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Iodáilis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Portaingéilis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Portaingéilis (An Bhrasaíl)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Rúisis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Seapáinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Sínis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Sínis (Simplí)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Sínis (Traidisiúnta)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Araibis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Hiondúis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Bengálais"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Cóiréis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Dúitsis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Polainnis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Tuircis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "Vítneamais"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "Téarma Thai"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "Indonéisis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "Malaise"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "Úcráinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "Seicis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "Gréigis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "Heabhróinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "Ungáiris"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "Rómáinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "Sualannach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "Dánach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "Fionnlannach"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "Iorua"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "Slóvaicis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "Bulgáiris"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "Cróitis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "Seirbias"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "Slóivéinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "Filipínis"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "Afraicigh"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "Amhairic"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "Bosnaigh"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "Birmigh"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "Eistónach"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "Seoirsia"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "Oileán Íosla"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "Gaeilge"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "Cásac"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "Khmer"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "Laitvis"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "Liotuáinis"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "Máltais"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "Mongóilis"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "Neapaileach"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "Pearsis"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "Sínhalese"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "Swahili"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "Taimil"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "Telegu"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "Úrdú"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "Úzbék"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "Airméinis"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Réamhamharc Beo"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Gach Stíl Gníomhaire — Réamhamharc Beo"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Gach stíl le rátaí beo, ag nuashonrú anseo i do bhrabhsálaí. Úsáideann gach réamhamharc dath accent difriúil ionas gur féidir leat féachaint cén chuma atá ar aon dath — roghnaigh do cheann féin faoi Chuma thuas."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "D'fhéadfadh go mbeadh an dath téacs seo deacair a léamh ar an gcúlra seo."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Tá an accent gar don chúlra, mar sin úsáidtear an dath téacs ar na torthaí ina ionad."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "Gorm"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "Glas"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "Corcra"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "Dearg"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "Glas"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "Oráiste"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "Dearg"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "Rós"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "Slate"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "Rós"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Socraigh do chomhoiriúnóir airgeadra"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Socraigh do chomhoiriúnóir i dtrí chéim"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Dul chun cinn socraithe"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Stíl"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Cuma"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Roghnaigh stíl"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Is féidir é seo a athrú am ar bith. Taispeánann an réamhamharc beo do rogha le fíor-rátaí."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Comhoiriúnaigh le do shuíomh"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Lean gléas an chuairteora"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Dath accent"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "Tagann na chéad dathanna ó do théama."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Tiontaigh ó"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Tiontaigh go"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Is féidir le cuairteoirí aon cheann de na 170+ airgeadraí a roghnú fós. Tá níos mó roghanna (teanga, formáid uimhreach, tréimhse cairte) ar an leathanach socruithe."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Cá háit ar chóir dó a bheith le feiceáil?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Roghnaigh ceann nó níos mó. Is féidir iad seo a mhúchadh níos déanaí ar an leathanach socruithe."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Cnaipe beag cruinn sa chúinne. Tapálann cuairteoirí air chun an comhoiriúnóir a oscailt."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Taispeántar ag deireadh an téacs phoist. Scoirtear poist a bhfuil an comhoiriúnóir iontu cheana."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "I limistéar gníomhaire"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Cuirtear leis uair amháin sa limistéar a roghnaíonn tú, mar shampla do thaobhbharr nó do bhuntásc."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Limistéar gníomhaire"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Ná cuir le limistéar gníomhaire"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "Ar leathanach ar leith"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "San eagarthóir, cuir an bloc “Comhoiriúnóir Airgeadra” leis, nó greamaigh an shortcode seo:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Scipeáil socrú"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Ar ais"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Ar aghaidh"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Cuir socrú i gcrích"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Réamhamharc beo"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Réamhamharc gníomhaire"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "An bhfuil tú ag baint taitneamh as Gníomhaire Converteoir Airgeadra?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Cuireann do thuairimí le feabhsú! Ní thógann sé ach nóiméad."
+
+#~ msgid "Rate Now"
+#~ msgstr "Ráta anois"
+
+#~ msgid "Maybe Later"
+#~ msgstr "B'fhéidir níos déanaí"
+
+#~ msgid "Dismiss"
+#~ msgstr "Díscaoileadh"
+
+#~ msgid "Compact"
+#~ msgstr "Comhoiriúnach"
+
+#~ msgid "Mini"
+#~ msgstr "Mion"
+
+#~ msgid "Tall"
+#~ msgstr "Ard"
+
+#~ msgid "Inline"
+#~ msgstr "Laistigh"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Graif Mion"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Mion + Graif"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Il-Conraitheoir"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Il-Expandáil"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Il-Dhíreach"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Rátaí Malartaithe"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Rátaí Malartaithe + Clasaiceach"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Rátaí Malartaithe - Comhoiriúnach"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Rátaí Comhoiriúnach"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Léitheoir Rátaí"
+
+#~ msgid "Display Charts"
+#~ msgstr "Taispeáin Graif"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Taispeáin Graif - Comhoiriúnach"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Léitheoir Rátaí Comhoiriúnach"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Bord Taobh Ard + Clasaiceach"
+
+#~ msgid "Small"
+#~ msgstr "Beag"
+
+#~ msgid "Medium"
+#~ msgstr "Meán"
+
+#~ msgid "Large"
+#~ msgstr "Mór"
+
+#~ msgid "Default"
+#~ msgstr "Réamhshocraithe"
+
+#~ msgid "All Currencies"
+#~ msgstr "Gach Airgeadra"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Uasmhéad 10 airgeadraí do Multi-Converter"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "3 Barr (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Uathoibríoch (Córas)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Taispeáin branda"
+
+#~ msgid "Show branding"
+#~ msgstr "Taispeáin branda"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (US)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "US (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (AE)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "AE (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (Frainc)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Frainc (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (India)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "Indiach (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Socruithe Gníomhaire Converteora Airgeadra"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Réamhshocruithe Tús Tapa"
+
+#~ msgid "Simple"
+#~ msgstr "Simplí"
+
+#~ msgid "Minimal"
+#~ msgstr "Íosta"
+
+#~ msgid "Sidebar"
+#~ msgstr "Bóthar Taobh"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Il-Airgeadra"
+
+#~ msgid "Chart"
+#~ msgstr "Graif"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Cuir rogha airgeadra i gcuimhne"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Taispeáin bratacha airgeadra"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Taispeáin lipéid airgeadra"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Cuir nasc brandaíochta ar chumas"
+
+#~ msgid "Amount"
+#~ msgstr "Méid"
+
+#~ msgid "From"
+#~ msgstr "Ó"
+
+#~ msgid "To"
+#~ msgstr "Chun"
+
+#~ msgid "Result"
+#~ msgstr "Torthaí"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Malartigh Airgeadra"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Tacaítear le Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Cuir Airgeadra Leis"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count de :max airgeadra"
+
+#~ msgid "Last updated:"
+#~ msgstr "Nuashonraithe deireanach:"
+
+#~ msgid "7D"
+#~ msgstr "7D"
+
+#~ msgid "14D"
+#~ msgstr "14D"
+
+#~ msgid "30D"
+#~ msgstr "30D"
+
+#~ msgid "90D"
+#~ msgstr "90D"
+
+#~ msgid "POPULAR"
+#~ msgstr "COITIANTA"
+
+#~ msgid "Search currency..."
+#~ msgstr "Cuardaigh airgeadra..."
+
+#~ msgid "Remove"
+#~ msgstr "Bain"
+
+#~ msgid "English"
+#~ msgstr "Béarla"
+
+#~ msgid "Spanish"
+#~ msgstr "Spáinnis"
+
+#~ msgid "French"
+#~ msgstr "Fraincis"
+
+#~ msgid "German"
+#~ msgstr "Gearmáinis"
+
+#~ msgid "Italian"
+#~ msgstr "Iodáilis"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portaingéilis"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Portaingéilis (An Bhrasaíl)"
+
+#~ msgid "Russian"
+#~ msgstr "Rúisis"
+
+#~ msgid "Japanese"
+#~ msgstr "Seapáinis"
+
+#~ msgid "Chinese"
+#~ msgstr "Sínis"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Sínis (Simplí)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Sínis (Traidisiúnta)"
+
+#~ msgid "Arabic"
+#~ msgstr "Araibis"
+
+#~ msgid "Hindi"
+#~ msgstr "Hiondúis"
+
+#~ msgid "Bengali"
+#~ msgstr "Bengálais"
+
+#~ msgid "Korean"
+#~ msgstr "Cóiréis"
+
+#~ msgid "Dutch"
+#~ msgstr "Dúitsis"
+
+#~ msgid "Polish"
+#~ msgstr "Polainnis"
+
+#~ msgid "Turkish"
+#~ msgstr "Tuircis"
+
+#~ msgid "Vietnamese"
+#~ msgstr "Vítneamais"
+
+#~ msgid "Thai"
+#~ msgstr "Téarma Thai"
+
+#~ msgid "Indonesian"
+#~ msgstr "Indonéisis"
+
+#~ msgid "Malay"
+#~ msgstr "Malaise"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Úcráinis"
+
+#~ msgid "Czech"
+#~ msgstr "Seicis"
+
+#~ msgid "Greek"
+#~ msgstr "Gréigis"
+
+#~ msgid "Hebrew"
+#~ msgstr "Heabhróinis"
+
+#~ msgid "Hungarian"
+#~ msgstr "Ungáiris"
+
+#~ msgid "Romanian"
+#~ msgstr "Rómáinis"
+
+#~ msgid "Swedish"
+#~ msgstr "Sualannach"
+
+#~ msgid "Danish"
+#~ msgstr "Dánach"
+
+#~ msgid "Norwegian"
+#~ msgstr "Iorua"
+
+#~ msgid "Slovak"
+#~ msgstr "Slóvaicis"
+
+#~ msgid "Bulgarian"
+#~ msgstr "Bulgáiris"
+
+#~ msgid "Croatian"
+#~ msgstr "Cróitis"
+
+#~ msgid "Serbian"
+#~ msgstr "Seirbias"
+
+#~ msgid "Slovenian"
+#~ msgstr "Slóivéinis"
+
+#~ msgid "Filipino"
+#~ msgstr "Filipínis"
+
+#~ msgid "Afrikaans"
+#~ msgstr "Afraicigh"
+
+#~ msgid "Amharic"
+#~ msgstr "Amhairic"
+
+#~ msgid "Bosnian"
+#~ msgstr "Bosnaigh"
+
+#~ msgid "Burmese"
+#~ msgstr "Birmigh"
+
+#~ msgid "Estonian"
+#~ msgstr "Eistónach"
+
+#~ msgid "Georgian"
+#~ msgstr "Seoirsia"
+
+#~ msgid "Icelandic"
+#~ msgstr "Oileán Íosla"
+
+#~ msgid "Irish"
+#~ msgstr "Gaeilge"
+
+#~ msgid "Kazakh"
+#~ msgstr "Cásac"
+
+#~ msgid "Khmer"
+#~ msgstr "Khmer"
+
+#~ msgid "Latvian"
+#~ msgstr "Laitvis"
+
+#~ msgid "Lithuanian"
+#~ msgstr "Liotuáinis"
+
+#~ msgid "Maltese"
+#~ msgstr "Máltais"
+
+#~ msgid "Mongolian"
+#~ msgstr "Mongóilis"
+
+#~ msgid "Nepali"
+#~ msgstr "Neapaileach"
+
+#~ msgid "Persian"
+#~ msgstr "Pearsis"
+
+#~ msgid "Sinhala"
+#~ msgstr "Sínhalese"
+
+#~ msgid "Swahili"
+#~ msgstr "Swahili"
+
+#~ msgid "Tamil"
+#~ msgstr "Taimil"
+
+#~ msgid "Telugu"
+#~ msgstr "Telegu"
+
+#~ msgid "Urdu"
+#~ msgstr "Úrdú"
+
+#~ msgid "Uzbek"
+#~ msgstr "Úzbék"
+
+#~ msgid "Armenian"
+#~ msgstr "Airméinis"

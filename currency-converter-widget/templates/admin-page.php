@@ -12,28 +12,11 @@ if (!defined('ABSPATH')) {
 
 $options = get_option('cwc_widget_options', []);
 
-// Get review notice status
-$review_status = get_option('cwc_review_status', [
-    'dismissed' => false,
-    'remind_later' => false,
-    'remind_date' => 0,
-]);
-$activation_date = get_option('cwc_activation_date', time());
-$usage_count = get_option('cwc_usage_count', 0);
-
-// Determine if we should show the review notice
-$show_review_notice = false;
-$days_since_activation = (time() - $activation_date) / DAY_IN_SECONDS;
-
-if (!$review_status['dismissed']) {
-    if ($review_status['remind_later'] && time() > $review_status['remind_date']) {
-        // Remind later period has passed
-        $show_review_notice = true;
-    } elseif (!$review_status['remind_later'] && $days_since_activation >= 7 && $usage_count >= 2) {
-        // First time showing: 7+ days and 2+ uses
-        $show_review_notice = true;
-    }
-}
+// Review request: once the converter is on the site and has been for a while (not right after saving)
+$show_review_notice = CWC_Onboarding::review_eligible()
+    && !isset($_GET['cwc-setup-complete'])
+    && !isset($_GET['cwc-placement-saved'])
+    && !isset($_GET['settings-updated']);
 
 $defaults = [
     'style' => 'compact',
@@ -56,6 +39,13 @@ $defaults = [
     'decimals' => 2,
     'chart_period' => '7d',
     'currency_display' => 'iso', // 'iso' for ISO codes (USD), 'symbol' for symbols ($)
+    'bg' => '',
+    'text_color' => 'auto',
+    'radius' => 12,
+    'font' => 'sans',
+    'shadow' => false,
+    'border' => false,
+    'gradient' => false,
 ];
 $options = wp_parse_args($options, $defaults);
 
@@ -65,7 +55,14 @@ $currencies = cwc_get_all_currencies();
 $top10 = cwc_get_top10_currencies();
 $top20 = cwc_get_top20_currencies();
 
+// The colour styles take the site's own background, text and accent colours and show
+// currency symbols instead of flags. Their height follows their content.
 $widget_styles = [
+    'split' => ['name' => 'Split', 'desc' => 'Your colors (300 wide)', 'icon' => 'image-flip-vertical', 'width' => 300, 'height' => 270, 'design' => true],
+    'card' => ['name' => 'Classic Card', 'desc' => 'Your colors (300 wide)', 'icon' => 'id-alt', 'width' => 300, 'height' => 360, 'design' => true],
+    'pocket' => ['name' => 'Pocket Table', 'desc' => 'Your colors (300 wide)', 'icon' => 'editor-table', 'width' => 300, 'height' => 520, 'design' => true],
+    'rate-list' => ['name' => 'Rate List', 'desc' => 'Your colors (300 wide)', 'icon' => 'editor-ol', 'width' => 300, 'height' => 440, 'design' => true],
+    'bar' => ['name' => 'Inline Bar', 'desc' => 'Your colors (640 wide)', 'icon' => 'ellipsis', 'width' => 640, 'height' => 100, 'design' => true],
     'mini' => ['name' => 'Mini', 'desc' => 'Compact (250x140)', 'icon' => 'minus', 'width' => 250, 'height' => 140],
     'square' => ['name' => 'Square', 'desc' => '1:1 Ratio (250x250)', 'icon' => 'grid-view', 'width' => 250, 'height' => 250],
     'tall' => ['name' => 'Tall Sidebar + Classic', 'desc' => 'Vertical (200x280)', 'icon' => 'align-right', 'width' => 200, 'height' => 280],
@@ -81,6 +78,31 @@ $widget_styles = [
 
 // Size options per style
 $size_options = [
+    'split' => [
+        'default' => ['label' => 'Default (300 wide)', 'width' => 300, 'height' => 270],
+        'wide' => ['label' => 'Wide (360 wide)', 'width' => 360, 'height' => 270],
+        'custom' => ['label' => 'Custom', 'width' => 300, 'height' => 270],
+    ],
+    'card' => [
+        'default' => ['label' => 'Default (300 wide)', 'width' => 300, 'height' => 360],
+        'wide' => ['label' => 'Wide (360 wide)', 'width' => 360, 'height' => 360],
+        'custom' => ['label' => 'Custom', 'width' => 300, 'height' => 360],
+    ],
+    'pocket' => [
+        'default' => ['label' => 'Default (300 wide)', 'width' => 300, 'height' => 520],
+        'wide' => ['label' => 'Wide (360 wide)', 'width' => 360, 'height' => 520],
+        'custom' => ['label' => 'Custom', 'width' => 300, 'height' => 520],
+    ],
+    'rate-list' => [
+        'default' => ['label' => 'Default (300 wide)', 'width' => 300, 'height' => 440],
+        'narrow' => ['label' => 'Narrow (240 wide)', 'width' => 240, 'height' => 440],
+        'custom' => ['label' => 'Custom', 'width' => 300, 'height' => 440],
+    ],
+    'bar' => [
+        'default' => ['label' => 'Default (640 wide)', 'width' => 640, 'height' => 100],
+        'medium' => ['label' => 'Medium (520 wide)', 'width' => 520, 'height' => 100],
+        'custom' => ['label' => 'Custom', 'width' => 640, 'height' => 100],
+    ],
     'mini' => [
         'small' => ['label' => 'Default (250x140)', 'width' => 250, 'height' => 140],
         'custom' => ['label' => 'Custom', 'width' => 250, 'height' => 140],
@@ -157,26 +179,23 @@ $accent_colors = [
 ?>
 
 <div class="wrap cwc-admin-wrap">
-    <!-- Review Notice Bar -->
     <?php if ($show_review_notice) : ?>
-    <div class="cwc-review-notice" id="cwc-review-notice">
-        <div class="cwc-review-content">
-            <span class="cwc-review-icon">⭐</span>
-            <div class="cwc-review-text">
-                <strong><?php esc_html_e('Enjoying Currency Converter Widget?', 'currency-converter-widget'); ?></strong>
-                <span><?php esc_html_e('Your feedback helps us improve! It only takes a moment.', 'currency-converter-widget'); ?></span>
+    <div class="cwc-review-modal" id="cwc-review-modal" hidden>
+        <div class="cwc-review-backdrop" data-review="remind"></div>
+        <div class="cwc-review-dialog" role="dialog" aria-modal="true" aria-labelledby="cwc-review-title">
+            <button type="button" class="cwc-review-close" data-review="remind" aria-label="<?php esc_attr_e('Maybe later', 'currency-converter-widget'); ?>"><span class="dashicons dashicons-no-alt" aria-hidden="true"></span></button>
+            <div class="cwc-review-stars" aria-hidden="true">★★★★★</div>
+            <h2 id="cwc-review-title"><?php esc_html_e('Thanks for using Currency Converter Widget', 'currency-converter-widget'); ?></h2>
+            <p><?php esc_html_e('If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute.', 'currency-converter-widget'); ?></p>
+            <div class="cwc-review-buttons">
+                <a href="<?php echo esc_url(CWC_Onboarding::REVIEW_URL); ?>" target="_blank" rel="noopener" class="button button-primary button-hero" data-review="rated"><?php esc_html_e('Leave a review', 'currency-converter-widget'); ?></a>
+                <button type="button" class="button button-hero" data-review="remind"><?php esc_html_e('Maybe later', 'currency-converter-widget'); ?></button>
             </div>
-        </div>
-        <div class="cwc-review-actions">
-            <a href="https://wordpress.org/support/plugin/currency-converter-widget/reviews/#new-post" target="_blank" class="cwc-review-btn cwc-review-btn-primary" id="cwc-rate-now">
-                <?php esc_html_e('Rate Now', 'currency-converter-widget'); ?> ★
-            </a>
-            <button type="button" class="cwc-review-btn cwc-review-btn-secondary" id="cwc-remind-later">
-                <?php esc_html_e('Maybe Later', 'currency-converter-widget'); ?>
-            </button>
-            <button type="button" class="cwc-review-dismiss" id="cwc-dismiss-review" title="<?php esc_attr_e('Dismiss', 'currency-converter-widget'); ?>">
-                <span class="dashicons dashicons-no-alt"></span>
-            </button>
+            <p class="cwc-review-small">
+                <button type="button" class="button-link" data-review="done"><?php esc_html_e('I already did', 'currency-converter-widget'); ?></button>
+                <span aria-hidden="true">·</span>
+                <?php esc_html_e('Something not working?', 'currency-converter-widget'); ?> <a href="<?php echo esc_url(CWC_Onboarding::SUPPORT_URL); ?>" target="_blank" rel="noopener"><?php esc_html_e('Ask on the support forum', 'currency-converter-widget'); ?></a>
+            </p>
         </div>
     </div>
     <?php endif; ?>
@@ -197,6 +216,10 @@ $accent_colors = [
             </div>
         </div>
         <div class="cwc-header-actions">
+            <a href="<?php echo esc_url(CWC_Onboarding::setup_url()); ?>" class="button">
+                <span class="dashicons dashicons-welcome-learn-more"></span>
+                <?php esc_html_e('Setup guide', 'currency-converter-widget'); ?>
+            </a>
             <a href="https://currency.wiki/tools/widget-builder" target="_blank" class="button">
                 <span class="dashicons dashicons-external"></span>
                 <?php esc_html_e('Advanced Builder', 'currency-converter-widget'); ?>
@@ -207,6 +230,8 @@ $accent_colors = [
             </a>
         </div>
     </div>
+
+    <?php CWC_Onboarding::render_page_banner(); ?>
 
     <!-- Main Content -->
     <div class="cwc-admin-content">
@@ -223,8 +248,11 @@ $accent_colors = [
                     <div class="cwc-card-body">
                         <div class="cwc-style-grid">
                             <?php foreach ($widget_styles as $style_key => $style_data) : ?>
-                                <label class="cwc-style-option <?php echo $options['style'] === $style_key ? 'selected' : ''; ?>">
+                                <label class="cwc-style-option <?php echo $options['style'] === $style_key ? 'selected' : ''; ?><?php echo !empty($style_data['design']) ? ' cwc-style-design' : ''; ?>">
                                     <input type="radio" name="cwc_widget_options[style]" value="<?php echo esc_attr($style_key); ?>" <?php checked($options['style'], $style_key); ?>>
+                                    <?php if (!empty($style_data['design'])) : ?>
+                                        <span class="cwc-style-new"><?php esc_html_e('New', 'currency-converter-widget'); ?></span>
+                                    <?php endif; ?>
                                     <span class="style-icon"><span class="dashicons dashicons-<?php echo esc_attr($style_data['icon']); ?>"></span></span>
                                     <span class="style-name"><?php echo esc_html($style_data['name']); ?></span>
                                     <span class="style-desc"><?php echo esc_html($style_data['desc']); ?></span>
@@ -557,7 +585,7 @@ $accent_colors = [
                         <h2><span class="dashicons dashicons-art"></span> <?php esc_html_e('Appearance', 'currency-converter-widget'); ?></h2>
                     </div>
                     <div class="cwc-card-body">
-                        <div class="cwc-form-row">
+                        <div class="cwc-form-row" id="cwc-theme-row">
                             <div class="cwc-form-group">
                                 <label><?php esc_html_e('Theme', 'currency-converter-widget'); ?></label>
                                 <div class="cwc-theme-options">
@@ -619,6 +647,91 @@ $accent_colors = [
                                 </select>
                             </div>
                         </div>
+
+                        <?php
+                        $cwc_bg_hex      = preg_match('/^[0-9a-fA-F]{6}$/', (string) $options['bg']) ? strtolower($options['bg']) : '';
+                        $cwc_text_hex    = preg_match('/^[0-9a-fA-F]{6}$/', (string) $options['text_color']) ? strtolower($options['text_color']) : '';
+                        $cwc_site_colors = class_exists('CWC_Onboarding') ? CWC_Onboarding::get_theme_colors() : [];
+                        ?>
+                        <!-- Colors for the colour styles (Split, Classic Card, Pocket Table, Rate List, Inline Bar) -->
+                        <div id="cwc-design-colors" class="cwc-design-colors" style="display: none;">
+                            <p class="cwc-design-intro"><?php esc_html_e('Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable.', 'currency-converter-widget'); ?></p>
+
+                            <div class="cwc-design-row">
+                                <label for="cwc_bg_hex"><?php esc_html_e('Background', 'currency-converter-widget'); ?></label>
+                                <div class="cwc-design-color">
+                                    <input type="color" id="cwc_bg_picker" value="#<?php echo esc_attr($cwc_bg_hex ?: 'ffffff'); ?>" aria-label="<?php esc_attr_e('Background', 'currency-converter-widget'); ?>">
+                                    <input type="text" id="cwc_bg_hex" class="cwc-hex-input" maxlength="7" spellcheck="false" placeholder="#FFFFFF" value="<?php echo $cwc_bg_hex ? '#' . esc_attr(strtoupper($cwc_bg_hex)) : ''; ?>">
+                                    <input type="hidden" name="cwc_widget_options[bg]" id="cwc_bg" value="<?php echo esc_attr($cwc_bg_hex); ?>">
+                                </div>
+                                <?php if ($cwc_site_colors) : ?>
+                                    <div class="cwc-site-swatches" role="group" aria-label="<?php esc_attr_e('Colors from your theme', 'currency-converter-widget'); ?>">
+                                        <span class="cwc-site-swatches-label"><?php esc_html_e('From your theme:', 'currency-converter-widget'); ?></span>
+                                        <?php foreach ($cwc_site_colors as $cwc_hex => $cwc_name) : ?>
+                                            <button type="button" class="cwc-site-swatch" data-hex="<?php echo esc_attr($cwc_hex); ?>" style="background:#<?php echo esc_attr($cwc_hex); ?>" title="<?php echo esc_attr($cwc_name); ?>"><span class="screen-reader-text"><?php echo esc_html($cwc_name); ?></span></button>
+                                        <?php endforeach; ?>
+                                    </div>
+                                <?php endif; ?>
+                                <p class="cwc-design-hint"><?php esc_html_e('Picking a background also picks an accent that goes with it. You can still change the accent above.', 'currency-converter-widget'); ?></p>
+                            </div>
+
+                            <div class="cwc-design-row">
+                                <label for="cwc_text_hex"><?php esc_html_e('Text', 'currency-converter-widget'); ?></label>
+                                <div class="cwc-design-color">
+                                    <label class="cwc-text-auto"><input type="checkbox" id="cwc_text_auto" <?php checked(!$cwc_text_hex); ?>> <?php esc_html_e('Automatic', 'currency-converter-widget'); ?></label>
+                                    <input type="color" id="cwc_text_picker" value="#<?php echo esc_attr($cwc_text_hex ?: '0f1512'); ?>" aria-label="<?php esc_attr_e('Text', 'currency-converter-widget'); ?>" <?php disabled(!$cwc_text_hex); ?>>
+                                    <input type="text" id="cwc_text_hex" class="cwc-hex-input" maxlength="7" spellcheck="false" placeholder="#0F1512" value="<?php echo $cwc_text_hex ? '#' . esc_attr(strtoupper($cwc_text_hex)) : ''; ?>" <?php disabled(!$cwc_text_hex); ?>>
+                                    <input type="hidden" name="cwc_widget_options[text_color]" id="cwc_text_color" value="<?php echo esc_attr($cwc_text_hex ?: 'auto'); ?>">
+                                </div>
+                                <p class="cwc-design-hint"><?php esc_html_e('Automatic picks dark or white text, whichever reads better on your background.', 'currency-converter-widget'); ?></p>
+                            </div>
+
+                            <div class="cwc-design-contrast" id="cwc-design-contrast" aria-live="polite"></div>
+
+                            <div class="cwc-form-row">
+                                <div class="cwc-form-group">
+                                    <label for="cwc_radius"><?php esc_html_e('Corners', 'currency-converter-widget'); ?></label>
+                                    <select name="cwc_widget_options[radius]" id="cwc_radius">
+                                        <?php
+                                        $cwc_radii = [
+                                            '0'  => __('Square', 'currency-converter-widget'),
+                                            '6'  => __('Soft', 'currency-converter-widget'),
+                                            '12' => __('Round', 'currency-converter-widget'),
+                                            '20' => __('Extra round', 'currency-converter-widget'),
+                                        ];
+                                        foreach ($cwc_radii as $cwc_r => $cwc_label) :
+                                        ?>
+                                            <option value="<?php echo esc_attr($cwc_r); ?>" <?php selected((string) $options['radius'], (string) $cwc_r); ?>><?php echo esc_html($cwc_label); ?></option>
+                                        <?php endforeach; ?>
+                                    </select>
+                                </div>
+                                <div class="cwc-form-group">
+                                    <label for="cwc_font"><?php esc_html_e('Font', 'currency-converter-widget'); ?></label>
+                                    <select name="cwc_widget_options[font]" id="cwc_font">
+                                        <option value="sans" <?php selected($options['font'], 'sans'); ?>><?php esc_html_e('Clean sans-serif', 'currency-converter-widget'); ?></option>
+                                        <option value="serif" <?php selected($options['font'], 'serif'); ?>><?php esc_html_e('Serif', 'currency-converter-widget'); ?></option>
+                                        <option value="rounded" <?php selected($options['font'], 'rounded'); ?>><?php esc_html_e('Rounded', 'currency-converter-widget'); ?></option>
+                                        <option value="site" <?php selected($options['font'], 'site'); ?>><?php esc_html_e('My site’s font', 'currency-converter-widget'); ?></option>
+                                    </select>
+                                    <p class="cwc-design-hint" id="cwc-font-site-hint" style="<?php echo $options['font'] === 'site' ? '' : 'display:none;'; ?>"><?php esc_html_e('Used on your pages. This preview shows the sans-serif font.', 'currency-converter-widget'); ?></p>
+                                </div>
+                            </div>
+
+                            <div class="cwc-checkbox-grid">
+                                <label class="cwc-checkbox-label">
+                                    <input type="checkbox" name="cwc_widget_options[shadow]" value="1" <?php checked($options['shadow'], true); ?>>
+                                    <?php esc_html_e('Shadow', 'currency-converter-widget'); ?>
+                                </label>
+                                <label class="cwc-checkbox-label">
+                                    <input type="checkbox" name="cwc_widget_options[border]" value="1" <?php checked($options['border'], true); ?>>
+                                    <?php esc_html_e('Border', 'currency-converter-widget'); ?>
+                                </label>
+                                <label class="cwc-checkbox-label" id="cwc-gradient-option">
+                                    <input type="checkbox" name="cwc_widget_options[gradient]" value="1" <?php checked($options['gradient'], true); ?>>
+                                    <?php esc_html_e('Gradient', 'currency-converter-widget'); ?>
+                                </label>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -629,7 +742,7 @@ $accent_colors = [
                     </div>
                     <div class="cwc-card-body">
                         <div class="cwc-checkbox-grid">
-                            <label class="cwc-checkbox-label">
+                            <label class="cwc-checkbox-label" id="cwc-show-flags-option">
                                 <input type="checkbox" name="cwc_widget_options[show_flags]" value="1" <?php checked($options['show_flags'], true); ?>>
                                 <?php esc_html_e('Show country flags', 'currency-converter-widget'); ?>
                             </label>
@@ -742,6 +855,109 @@ $accent_colors = [
                     <?php submit_button(__('Save Settings', 'currency-converter-widget'), 'primary large', 'submit', false); ?>
                 </div>
             </form>
+
+            <!-- Where it appears -->
+            <?php
+            $cwc_placement = CWC_Onboarding::get_placement();
+            $cwc_sidebars = CWC_Onboarding::get_sidebars();
+            ?>
+            <div class="cwc-card" id="cwc-placement" style="margin-top: 24px;">
+                <div class="cwc-card-header">
+                    <h2><span class="dashicons dashicons-location"></span> <?php esc_html_e('Where it appears', 'currency-converter-widget'); ?></h2>
+                </div>
+                <div class="cwc-card-body">
+                    <form method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>" class="cwc-placement-list">
+                        <input type="hidden" name="action" value="cwc_save_placement">
+                        <?php wp_nonce_field('cwc_save_placement'); ?>
+
+                        <div class="cwc-placement-item">
+                            <label>
+                                <input type="checkbox" name="floating" value="1" <?php checked(!empty($cwc_placement['floating'])); ?>>
+                                <span>
+                                    <strong><?php esc_html_e('Floating button on every page', 'currency-converter-widget'); ?></strong>
+                                    <small><?php esc_html_e('A round button in the corner that opens the converter. Uses the settings above.', 'currency-converter-widget'); ?></small>
+                                </span>
+                            </label>
+                            <div class="cwc-placement-extra">
+                                <label><input type="radio" name="floating_side" value="right" <?php checked($cwc_placement['floating_side'], 'right'); ?>> <?php esc_html_e('Bottom right', 'currency-converter-widget'); ?></label>
+                                <label><input type="radio" name="floating_side" value="left" <?php checked($cwc_placement['floating_side'], 'left'); ?>> <?php esc_html_e('Bottom left', 'currency-converter-widget'); ?></label>
+                            </div>
+                            <div class="cwc-placement-offsets">
+                                <label class="cwc-offset">
+                                    <span><?php esc_html_e('Distance from bottom', 'currency-converter-widget'); ?> <output for="cwc-offset-y"><?php echo (int) $cwc_placement['floating_offset_y']; ?></output> px</span>
+                                    <input type="range" id="cwc-offset-y" name="floating_offset_y" min="0" max="300" step="2" value="<?php echo (int) $cwc_placement['floating_offset_y']; ?>">
+                                </label>
+                                <label class="cwc-offset">
+                                    <span><?php esc_html_e('Distance from side', 'currency-converter-widget'); ?> <output for="cwc-offset-x"><?php echo (int) $cwc_placement['floating_offset_x']; ?></output> px</span>
+                                    <input type="range" id="cwc-offset-x" name="floating_offset_x" min="0" max="200" step="2" value="<?php echo (int) $cwc_placement['floating_offset_x']; ?>">
+                                </label>
+                                <small><?php esc_html_e('Move it up if it covers a chat button or cookie banner.', 'currency-converter-widget'); ?></small>
+                            </div>
+                            <div class="cwc-float-preview" id="cwc-float-preview" <?php echo empty($cwc_placement['floating']) ? 'hidden' : ''; ?>>
+                                <div class="cwc-float-preview-frame">
+                                    <div class="cwc-float-preview-page" aria-hidden="true">
+                                        <span class="cwc-fp-bar"></span>
+                                        <span class="cwc-fp-title"></span>
+                                        <span class="cwc-fp-line"></span>
+                                        <span class="cwc-fp-line"></span>
+                                        <span class="cwc-fp-line cwc-fp-short"></span>
+                                        <span class="cwc-fp-block"></span>
+                                        <span class="cwc-fp-line"></span>
+                                        <span class="cwc-fp-line cwc-fp-short"></span>
+                                    </div>
+                                    <div class="cwc-float-preview-panel" hidden>
+                                        <button type="button" class="cwc-float-preview-close" aria-label="<?php esc_attr_e('Close currency converter', 'currency-converter-widget'); ?>">&times;</button>
+                                        <iframe title="<?php esc_attr_e('Currency converter', 'currency-converter-widget'); ?>" scrolling="no"></iframe>
+                                    </div>
+                                    <button type="button" class="cwc-float-preview-btn" aria-expanded="false" aria-label="<?php esc_attr_e('Open currency converter', 'currency-converter-widget'); ?>">
+                                        <svg class="cwc-fp-icon-open" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 7h11l-3-3M17 17H6l3 3"/></svg>
+                                        <svg class="cwc-fp-icon-close" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+                                    </button>
+                                </div>
+                                <small><?php esc_html_e('Preview of the button on your pages. Click it to try the converter.', 'currency-converter-widget'); ?></small>
+                            </div>
+                        </div>
+
+                        <div class="cwc-placement-item">
+                            <label>
+                                <input type="checkbox" name="after_content" value="1" <?php checked(!empty($cwc_placement['after_content'])); ?>>
+                                <span>
+                                    <strong><?php esc_html_e('Below every blog post', 'currency-converter-widget'); ?></strong>
+                                    <small><?php esc_html_e('Posts that already include the converter are skipped.', 'currency-converter-widget'); ?></small>
+                                </span>
+                            </label>
+                            <div class="cwc-placement-extra">
+                                <label><input type="radio" name="after_content_types" value="post" <?php checked($cwc_placement['after_content_types'], 'post'); ?>> <?php esc_html_e('Posts only', 'currency-converter-widget'); ?></label>
+                                <label><input type="radio" name="after_content_types" value="post_page" <?php checked($cwc_placement['after_content_types'], 'post_page'); ?>> <?php esc_html_e('Posts and pages', 'currency-converter-widget'); ?></label>
+                            </div>
+                        </div>
+
+                        <?php if ($cwc_sidebars) : ?>
+                        <div class="cwc-placement-item">
+                            <label for="cwc-placement-sidebar">
+                                <span>
+                                    <strong><?php esc_html_e('Add to a widget area', 'currency-converter-widget'); ?></strong>
+                                    <small><?php esc_html_e('Adds it once. Move or remove it later under Appearance → Widgets.', 'currency-converter-widget'); ?></small>
+                                </span>
+                            </label>
+                            <div class="cwc-placement-extra">
+                                <select name="sidebar" id="cwc-placement-sidebar">
+                                    <option value=""><?php esc_html_e('Choose a widget area', 'currency-converter-widget'); ?></option>
+                                    <?php foreach ($cwc_sidebars as $cwc_sid => $cwc_sname) : ?>
+                                        <option value="<?php echo esc_attr($cwc_sid); ?>"><?php echo esc_html($cwc_sname); ?></option>
+                                    <?php endforeach; ?>
+                                </select>
+                            </div>
+                        </div>
+                        <?php endif; ?>
+
+                        <div class="cwc-placement-actions">
+                            <button type="submit" class="button button-primary"><?php esc_html_e('Save placement', 'currency-converter-widget'); ?></button>
+                            <span class="cwc-info-text"><?php esc_html_e('For a single page, use the shortcode or block below.', 'currency-converter-widget'); ?></span>
+                        </div>
+                    </form>
+                </div>
+            </div>
 
             <!-- Shortcode (moved to left panel) -->
             <div class="cwc-card" style="margin-top: 24px;">
@@ -929,7 +1145,7 @@ $accent_colors = [
                     <div class="cwc-preview-container" id="cwc-preview-container">
                         <iframe
                             id="cwc-preview-iframe"
-                            src="https://widget.currency.wiki/v3/embed?style=<?php echo esc_attr($options['style']); ?>&theme=<?php echo esc_attr($options['theme']); ?>&accent=<?php echo esc_attr($options['accent']); ?>&from=<?php echo esc_attr($options['from']); ?>&to=<?php echo esc_attr($options['to']); ?>&amount=<?php echo esc_attr($options['amount']); ?>&lang=<?php echo esc_attr($options['language']); ?>&flags=<?php echo $options['show_flags'] ? '1' : '0'; ?>&labels=<?php echo $options['show_labels'] ? '1' : '0'; ?>&swap=<?php echo $options['show_swap'] ? '1' : '0'; ?>&branding=1&brandinglink=<?php echo $options['show_branding_link'] ? '1' : '0'; ?>"
+                            src="https://widget.currency.wiki/v3/embed?preview=1&style=<?php echo esc_attr($options['style']); ?>&theme=<?php echo esc_attr($options['theme']); ?>&accent=<?php echo esc_attr($options['accent']); ?>&from=<?php echo esc_attr($options['from']); ?>&to=<?php echo esc_attr($options['to']); ?>&amount=<?php echo esc_attr($options['amount']); ?>&lang=<?php echo esc_attr($options['language']); ?>&flags=<?php echo $options['show_flags'] ? '1' : '0'; ?>&labels=<?php echo $options['show_labels'] ? '1' : '0'; ?>&swap=<?php echo $options['show_swap'] ? '1' : '0'; ?>&branding=1&brandinglink=<?php echo $options['show_branding_link'] ? '1' : '0'; ?>"
                             width="<?php echo esc_attr($widget_styles[$options['style']]['width'] ?? 300); ?>"
                             height="<?php echo esc_attr($widget_styles[$options['style']]['height'] ?? 180); ?>"
                             frameborder="0"
@@ -960,7 +1176,15 @@ $accent_colors = [
         'rates-viewer-compact' => 'd97706', // amber  (chart)
     ];
     // The 480px-wide inline embed gets a full-width row so it is not clipped.
-    $cwc_wide_styles = ['inline'];
+    // The colour styles each show a different site palette.
+    $cwc_gallery_designs = [
+        'split'     => ['bg' => '12284b', 'accent' => 'ffc23d', 'shadow' => '1'],
+        'card'      => ['bg' => 'ffffff', 'accent' => '2563eb', 'border' => '1'],
+        'pocket'    => ['bg' => 'fffbf2', 'text' => '2b1d12', 'accent' => 'b4232a', 'font' => 'serif', 'border' => '1'],
+        'rate-list' => ['bg' => '6366f1', 'text' => 'ffffff', 'accent' => 'ffffff', 'gradient' => '1', 'radius' => '6'],
+        'bar'       => ['bg' => '1f4d38', 'accent' => 'f2c14e', 'radius' => '20'],
+    ];
+    $cwc_wide_styles = ['inline', 'bar'];
     $cwc_gallery_lang = !empty($options['language']) ? $options['language'] : 'en';
     ?>
     <div class="cwc-card cwc-style-gallery-card">
@@ -977,7 +1201,7 @@ $accent_colors = [
                     $cwc_gw      = (int) (isset($cwc_gs['width']) ? $cwc_gs['width'] : 300);
                     $cwc_gh      = (int) (isset($cwc_gs['height']) ? $cwc_gs['height'] : 200);
                     $cwc_is_wide = in_array($cwc_gk, $cwc_wide_styles, true);
-                    $cwc_url     = 'https://widget.currency.wiki/v3/embed?' . http_build_query([
+                    $cwc_url     = 'https://widget.currency.wiki/v3/embed?' . http_build_query(array_merge([
                         'style'        => $cwc_gk,
                         'theme'        => $options['theme'],
                         'accent'       => $cwc_acc,
@@ -991,7 +1215,16 @@ $accent_colors = [
                         'branding'     => '1',
                         'brandinglink' => '0',
                         'preview'      => '1',
-                    ]);
+                    ], isset($cwc_gallery_designs[$cwc_gk]) ? $cwc_gallery_designs[$cwc_gk] : []));
+                    $cwc_design_atts = '';
+                    if (isset($cwc_gallery_designs[$cwc_gk])) {
+                        foreach ($cwc_gallery_designs[$cwc_gk] as $cwc_ak => $cwc_av) {
+                            if ($cwc_ak !== 'accent') {
+                                $cwc_design_atts .= ' ' . $cwc_ak . '="' . $cwc_av . '"';
+                            }
+                        }
+                        $cwc_acc = $cwc_gallery_designs[$cwc_gk]['accent'];
+                    }
                 ?>
                     <div class="cwc-gallery-item<?php echo $cwc_is_wide ? ' is-wide' : ''; ?>">
                         <div class="cwc-gallery-frame">
@@ -1010,7 +1243,7 @@ $accent_colors = [
                             <span class="cwc-gallery-name"><?php echo esc_html($cwc_gs['name']); ?></span>
                             <span class="cwc-gallery-dim"><?php echo esc_html($cwc_gw . ' × ' . $cwc_gh); ?></span>
                         </div>
-                        <code class="cwc-gallery-shortcode">[currencywiki_converter style="<?php echo esc_attr($cwc_gk); ?>" accent="<?php echo esc_attr($cwc_acc); ?>"]</code>
+                        <code class="cwc-gallery-shortcode">[currencywiki_converter style="<?php echo esc_attr($cwc_gk); ?>" accent="<?php echo esc_attr($cwc_acc); ?>"<?php echo esc_html($cwc_design_atts); ?>]</code>
                     </div>
                 <?php endforeach; ?>
             </div>
@@ -1022,4 +1255,8 @@ $accent_colors = [
 // Pass size options and currencies to JavaScript
 var cwcSizeOptions = <?php echo json_encode($size_options); ?>;
 var cwcCurrencies = <?php echo json_encode($currencies); ?>;
+var cwcDesignText = <?php echo wp_json_encode([
+    'textLow'   => __('This text color may be hard to read on this background.', 'currency-converter-widget'),
+    'accentLow' => __('The accent is close to the background, so results use the text color instead.', 'currency-converter-widget'),
+]); ?>;
 </script>

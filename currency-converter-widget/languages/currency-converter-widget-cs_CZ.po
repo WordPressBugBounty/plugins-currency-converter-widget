@@ -1,1192 +1,1514 @@
-# Czech translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:01+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Czech\n"
-"Language: cs_CZ\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 dní"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 dní"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 dní"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 dní"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "Převodník měn"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "Zobrazte widget pro převod měn s živými směnnými kurzy."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "měna"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "převodník"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "směna"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "kurzy"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "peníze"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "Měny"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "Zamknout výběr měny"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "Zabránit uživatelům ve změně měn"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "Přednastavené"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "Vlastní měny (oddělené čárkami)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "např. EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "např. USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "Výchozí období"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Výběrem pozadí se automaticky zvolí i akcent, který s ním ladí. Akcent můžete dále upravit níže."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "Vymazáním této volby se barva textu (tmavá nebo bílá) vybere automaticky."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "Jazyk"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "Zobrazit vlajky"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "Zobrazit štítky"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "Zobrazit štítky \"Od\" a \"Do\" nad rozbalovacími seznamy měn"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "Zobrazit tlačítko pro výměnu"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "Klikací branding"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "Udělat \"Poháněno Currency.Wiki\" klikací"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "Zobrazit symbol měny"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "Zobrazit symbol měny místo ISO kódu"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "Přidejte na svůj WordPress web krásný, přizpůsobitelný widget pro převod měn. Aktuální směnné kurzy, 16 stylů widgetu, 170+ měn. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "Widget pro převod měn"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "Nastavení"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "Přidejte na svůj WordPress web krásný, přizpůsobitelný widget pro převod měn. Aktuální směnné kurzy, 11 stylů widgetu, 170+ měn. Napájeno Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "Sada měn"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "Nápověda a podpora"
+
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Získejte pomoc s Currency Kit"
+
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "Dokumentace"
+
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Zjistěte, jak používat Currency Kit k přidání krásných widgetů pro převod měn na váš WordPress web."
+
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "Použijte <strong>[currencywiki_converter]</strong> zkrácený kód pro přidání widgetů do příspěvků a stránek"
+
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "Přizpůsobte styl widgetu, téma a barvy z řídicího panelu"
+
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "Použijte blok Currency Kit v editoru Gutenberg pro vizuální úpravy"
+
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "Zkopírujte kód pro vložení pro použití na externích webech"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "Často kladené otázky"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "Jak přidám převodník měn na svou stránku?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "Použijte zkrácený kód [currencywiki_converter] nebo přidejte blok Currency Kit v editoru Gutenberg."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "Mohu přizpůsobit barvy widgetu?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "Ano! Přejděte na Currency Kit → Řídicí panel a vyberte svou preferovanou akcentovou barvu z barevné palety."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "Jak často se aktualizují směnné kurzy?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "Směnné kurzy se aktualizují v reálném čase z Currency.Wiki API."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "Potřebujete další pomoc?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "Kontaktujte náš tým podpory nebo navštivte naši dokumentaci pro více informací."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "Získat podporu"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "Nastavení"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "Zobrazit převodník měn na vašem postranním panelu. (Zastaralý widget V2 - zvažte použití bloku Gutenberg místo toho)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "Widget převodníku měn (zastaralý)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Zastaralý widget"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "Toto je zastaralý widget V2. Pro více funkcí a lepší přizpůsobení použijte nový blok převodníku měn v editoru Gutenberg."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "Název:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "Z měny:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "Do měny:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "Pokročilé nastavení"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
 msgstr "Převodník měn"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "Zobrazte widget pro převod měn s živými směnnými kurzy."
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "Zavřít převodník měn"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "měna"
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "Otevřít převodník měn"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "převodník"
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "Zkopírováno"
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "směna"
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "Kopírovat"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "kurzy"
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "Nemáte oprávnění toto provést."
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "peníze"
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "Váš převodník měn ještě není na vašem webu."
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "Přidejte ho jedním kliknutím: jako plovoucí tlačítko na každé stránce, pod příspěvky blogu nebo do postranního panelu."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "Vyberte, kde se zobrazí"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "Přidám ho sám"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "Nemáte oprávnění toto udělat."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Děkujeme, že používáte Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "Pokud byl na vašem webu užitečný, krátká recenze na WordPress.org pomůže dalším majitelům webů jej najít. Zabere to asi minutu."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "Napsat recenzi"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "Možná později"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "Už jsem hodnotil"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "Zeptejte se na fóru podpory"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "Něco nefunguje?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "Váš převodník měn je aktivní."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "Byl přidán do vámi zvolené oblasti widgetů; přesunout nebo odebrat jej můžete v Vzhled → Widgety."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "Vaše nastavení bylo uloženo."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Přidejte blok Převodník měn na libovolnou stránku nebo vložte níže uvedený krátký kód."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "Zobrazit web"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "Zapněte plovoucí tlačítko nebo zobrazte pod příspěvky v sekci „Kde se zobrazí“ níže, případně přidejte blok na libovolnou stránku."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "Skrýt"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "Chybí mi funkce, kterou potřebuji"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "Nevypadá to jako můj web"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "Nevěděl jsem, jak ho přidat na web"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "Nefungovalo to nebo se zobrazila chyba"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "Chtěl jsem převádět ceny v obchodě, ne zobrazovat převodník"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "Deaktivuji jen dočasně"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "Něco jiného"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "Než odejdete, co vás vedlo k deaktivaci?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "Jedno kliknutí nám pomůže opravit to, na čem záleží. Je to dobrovolné."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "Chcete něco doplnit? (nepovinné)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "Která funkce, nebo jak by to mělo vypadat?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "Odesláním sdílíte svou odpověď, dobu instalace pluginu, zda byl převodník na webu, a verze pluginu, WordPressu a jazyk webu s Currency.Wiki. Nezahrnuje adresu webu, e-mail ani osobní údaje."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "Odeslat a deaktivovat"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "Přeskočit a deaktivovat"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "Deaktivace…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Děkujeme, že používáte Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Krásné widgety pro převod měn pro WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "Průvodce nastavením"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "Pokročilý tvůrce"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "Styl widgetu"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "Měny"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "Nové"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "Nastavení grafu"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "Vzhled"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "Možnosti zobrazení"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "Formát čísla"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "Styl"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "Kompaktní"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "Mini"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "Čtvercový"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "Vysoký"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "Inline"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "Mini graf"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "Mini + graf"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "Multi-převodník"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "Multi rozšiřitelný"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "Multi pevný"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "Směnné kurzy"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "Směnné kurzy + klasický"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "Směnné kurzy - Kompaktní"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "Kompaktní kurzy"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "Prohlížeč kurzů"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "Zobrazit grafy"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "Zobrazit grafy - Kompaktní"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "Kompaktní prohlížeč kurzů"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "Vysoký postranní panel + Klasický"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "Velikost"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "Malý"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "Střední"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "Velký"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "Vlastní"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "Výchozí"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "Šířka (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "Výška (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "Vlastní rozměry"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "Šířka (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "Výška (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "Nastavení měn"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "Z měny"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "Do měny"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "Výchozí částka"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "Zamknout výběr měny"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "Zamknout měny (uživatelé nemohou měnit)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "Zabránit uživatelům ve změně měn"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "Zobrazit měny"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "Přednastavené"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "Top 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "Top 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "Top 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "Všechny měny"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "Všechny (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "Vše"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "Max 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "Vlastní měny (oddělené čárkami)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "Top 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "např. EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "Top 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "např. USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "Vlastní"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "Vyberte až 10 měn."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "Vše"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "Max 10 měn pro Multi-Converter"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "Přidat rozbalovací nabídku měn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "Měny v rozbalovací nabídce"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "Měny dostupné v \\"+ Přidat měnu\\" rozbalovací nabídce"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "Top 3 (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "Nejoblíbenější měny"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "Nejoblíbenější měny: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "Hledat měny..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d měn dostupných"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "Vyberte až 10 měn."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "Přidat rozbalovací nabídku měn"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "Měny dostupné v \"+ Přidat měnu\" rozbalovací nabídce"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "Top 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "Všechny (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "Top 10 měn: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "Top 20 měn včetně BRL, KRW, SGD, HKD, NZD atd."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "Všechny měny 170+ s funkcí vyhledávání"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "Vlastní výběr měn"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "Výchozí období"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "Měny v rozbalovací nabídce"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "Období"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "Nejoblíbenější měny: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 dní"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "Vzhled"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 dní"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 dní"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 dní"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "Téma"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "Světlé"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "Tmavé"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "Automatické"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "Automatické (systémové)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "Automatické (prohlížeč)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "Akcentová barva"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "Jazyk"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "Vlastní barva"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "Jazyk widgetu"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "Zobrazit vlajky"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "Vyberte barvy svého webu. Okraje, jemnější text a text tlačítek se odvozují z těchto barev, aby vše zůstalo čitelné."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "Pozadí"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "Barvy z vašeho motivu"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "Z vašeho motivu:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "Výběrem pozadí se automaticky zvolí i akcent, který s ním ladí. Akcent můžete dále upravit výše."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "Text"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "Automaticky"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "Automatický výběr tmavého nebo bílého textu podle čitelnosti na pozadí."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "Rohy"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "Čtvercový"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "Jemné"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "Zaoblené"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "Extra zaoblené"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "Písmo"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "Čisté bezpatkové písmo"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Patkové písmo"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "Zaoblené písmo"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "Písmo mého webu"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "Používá se na vašich stránkách. Tato ukázka zobrazuje bezpatkové písmo."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "Stín"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "Okraj"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "Přechod"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "Možnosti zobrazení"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "Zobrazit vlajky zemí"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "Zobrazit štítky"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "Zobrazit štítky (Od/Do)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "Zobrazit štítky \\"Od\\" a \\"Do\\" nad rozbalovacími seznamy měn"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "Zobrazit tlačítko pro výměnu"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "Zobrazit tlačítko pro výměnu"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "Zobrazit branding"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "Zobrazit branding"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "Klikací branding"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "Udělat \\"Poháněno Currency.Wiki\\" klikací"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "Zobrazit odkaz \\"Poháněno Currency.Wiki\\""
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Powered by Currency.Wiki\" se bude vždy zobrazovat. Vypnutím této možnosti odstraníte pouze klikací odkaz."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "Zobrazit symbol měny"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "Zobrazit symbol měny místo ISO kódu"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "Formát zobrazení měny"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO kód"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "Symbol"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "Vyberte, jak se měny zobrazují ve widgetu. ISO kódy (USD, EUR) jsou univerzální, zatímco symboly ($, €) mohou být uživatelům známější."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "Zobrazit odkaz \"Poháněno Currency.Wiki\""
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Powered by Currency.Wiki\" se bude vždy zobrazovat. Vypnutím této možnosti odstraníte pouze klikací odkaz."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "Formát čísla"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "Automatické (prohlížeč)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "Desetinná místa"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (US)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "Nastavení grafu"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "US (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "Období"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (EU)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "EU (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (francouzsky)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "Francouzsky (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (indicky)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "Indická (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "Nastavení widgetu pro převod měn"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Krásné widgety pro převod měn pro WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "Pokročilý tvůrce"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "Dokumentace"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "Nastavení měn"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "Rychlé startovní předvolby"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "Jednoduché"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "Minimální"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "Postranní panel"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "Více měn"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "Graf"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "Zamknout výběr měny"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "Zobrazit vlajky měn"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "Zobrazit názvy měn"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "Povolit odkaz na značku"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "Uložit nastavení"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "Živý náhled"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "Kde se zobrazí"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "Plovoucí tlačítko na každé stránce"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "Kulaté tlačítko v rohu, které otevře převodník. Používá nastavení výše."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "Dolní pravý roh"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "Dolní levý roh"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "Vzdálenost odspodu"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "Vzdálenost od strany"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "Posuňte výše, pokud překrývá tlačítko chatu nebo lištu cookies."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "Náhled tlačítka na vašich stránkách. Klikněte pro vyzkoušení převodníku."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "Pod každým blogovým příspěvkem"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "Příspěvky, které již převodník obsahují, jsou přeskočeny."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "Pouze příspěvky"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "Příspěvky a stránky"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "Přidat do oblasti widgetu"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "Přidá jednou. Později můžete přesunout nebo odebrat v Vzhled → Widgety."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "Vyberte oblast widgetu"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "Uložit umístění"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "Pro jednu stránku použijte níže uvedený krátký kód nebo blok."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "Krátký kód"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "Kopírovat"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "Zkopírováno!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Zkopírujte tento krátký kód a vložte ho do jakéhokoli příspěvku, stránky nebo oblasti widgetu:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "Kompatibilita s tématem:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Některá WordPress témata mohou být v konfliktu se skriptem widgetu. Pokud máte problémy s zobrazením, zkuste použít režim iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Omezení iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Rozbalovací nabídky jsou obsaženy v oblasti widgetu"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Dlouhé seznamy měn mohou vyžadovat posouvání uvnitř widgetu"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Nejlépe se hodí pro zamčené zobrazení měn nebo widgety ve stylu diváka"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "Nejlépe se hodí pro zamčené měny nebo widgety ve stylu diváka"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "Příklady krátkých kódů"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "Základní:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "Krátký alias:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "Vlastní měny:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "Tmavé téma:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "Mini styl:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "S grafem:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Kód pro vložení (externí stránky)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Pro vložení na weby, které nejsou na WordPressu (HTML, Shopify, Wix atd.), použijte níže uvedený kód:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "Skript (doporučeno)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (náhradní)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "Vložení skriptu (doporučeno)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Plně funkční widget s rozbalovacími menu, které se zobrazují před okolním obsahem. Nejlepší pro interaktivní výběr měny."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Vložení Iframe (náhradní možnost)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Použijte to, pokud vložení skriptu způsobuje konflikty s vaším webem. Funguje v izolovaném pískovišti."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "Omezení:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Dlouhé seznamy měn vyžadují rolování uvnitř widgetu"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "Nejlépe se hodí pro zamčené měny nebo widgety ve stylu diváka"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "Gutenberg blok"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Widget můžete také přidat pomocí editoru bloků Gutenberg:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "Otevřete editor bloků v jakémkoli příspěvku nebo stránce"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "Klikněte na tlačítko + pro přidání nového bloku"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
 msgstr "Hledejte \"Currency Converter\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Nakonfigurujte widget v postranním panelu nastavení bloku"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "Potřebujete pomoc?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Navštivte naši dokumentaci nebo kontaktujte podporu pro pomoc."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "Zobrazit dokumentaci"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Líbí se vám widget pro převod měn?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "Vaše zpětná vazba nám pomáhá zlepšovat! Zabere to jen chvíli."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "Ohodnoťte nyní"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "Možná později"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "Zavřít"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "Nápověda a podpora"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Získejte pomoc s Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Zjistěte, jak používat Currency Kit k přidání krásných widgetů pro převod měn na váš WordPress web."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "Použijte <strong>[currencywiki_converter]</strong> zkrácený kód pro přidání widgetů do příspěvků a stránek"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "Přizpůsobte styl widgetu, téma a barvy z řídicího panelu"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "Použijte blok Currency Kit v editoru Gutenberg pro vizuální úpravy"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "Zkopírujte kód pro vložení pro použití na externích webech"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "Často kladené otázky"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "Jak přidám převodník měn na svou stránku?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "Použijte zkrácený kód [currencywiki_converter] nebo přidejte blok Currency Kit v editoru Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "Mohu přizpůsobit barvy widgetu?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "Ano! Přejděte na Currency Kit → Řídicí panel a vyberte svou preferovanou akcentovou barvu z barevné palety."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "Jak často se aktualizují směnné kurzy?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "Směnné kurzy se aktualizují v reálném čase z Currency.Wiki API."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "Potřebujete další pomoc?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "Kontaktujte náš tým podpory nebo navštivte naši dokumentaci pro více informací."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "Získat podporu"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "Zobrazit převodník měn na vašem postranním panelu. (Zastaralý widget V2 - zvažte použití bloku Gutenberg místo toho)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "Widget převodníku měn (zastaralý)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Zastaralý widget"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "Toto je zastaralý widget V2. Pro více funkcí a lepší přizpůsobení použijte nový blok převodníku měn v editoru Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "Název:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "Z měny:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "Do měny:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "Pokročilé nastavení"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "Částka"
-
-#: Widget Frontend
-msgid "From"
-msgstr "Z"
-
-#: Widget Frontend
-msgid "To"
-msgstr "Do"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "Výsledek"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "Prohodit měny"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Poháněno Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ Přidat měnu"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count z :max měn"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "Poslední aktualizace:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7D"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14D"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30D"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90D"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "POPULÁRNÍ"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "Hledat měnu..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "Odebrat"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "Angličtina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "Španělština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "Francouzština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "Němčina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "Italština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "Portugalština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "Portugalština (Brazílie)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "Ruština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "Japonština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "Čínština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "Čínština (zjednodušená)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "Čínština (tradiční)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "Arabština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "Hindština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "Bengálština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "Korejština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "Nizozemština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "Polština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "Turečtina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "Vietnamština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "Thajština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "Indonéština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "Malajština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "Ukrajinština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "Čeština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "Řečtina"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "Hebrejština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "Maďarština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "Rumunština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "Švédština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "Dánština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "Finština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "Norština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "Slovenština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "Bulharština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "Chorvatština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "Srbština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "Slovinština"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "Filipínština"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "Afrikánština"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "Amharština"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "Bosňácká"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "Barmština"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "Estonština"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "Gruzínština"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "Islanďan"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "Irština"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "Kazachština"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "Khmerština"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "Lotyšština"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "Litevština"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "Maltézština"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "Mongolština"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "Nepálština"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "Perština"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "Sinhálština"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "Svahilština"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "Tamilština"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "Telugština"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "Urdu"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "Uzbečtina"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "Arménština"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "Živý náhled"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "Všechny styly widgetu — živý náhled"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "Každý styl s živými kurzy, které se aktualizují přímo zde ve vašem prohlížeči. Každý náhled používá jinou akcentovou barvu, abyste viděli, jak vypadá — vlastní barvu zvolíte výše v sekci Vzhled."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "Tato barva textu může být na tomto pozadí špatně čitelná."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "Akcent je podobný pozadí, proto se pro výsledky použije barva textu."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "Modrá"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "Zelená"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "Fialová"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "Červená"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "Zelená"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "Oranžová"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "Červená"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "Růžová"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "Šedá"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "Růžová"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "Nastavte si převodník měn"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "Nastavte si převodník ve třech krocích"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "Průběh nastavení"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "Styl"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "Vzhled"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "Vyberte styl"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "Toto můžete kdykoli změnit. Živý náhled ukazuje vaši volbu s reálnými kurzy."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "Přizpůsobte svému webu"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "Přizpůsobit zařízení návštěvníka"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "Akcentová barva"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "První barvy jsou z vašeho motivu."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "Převést z"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "Převést na"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "Návštěvníci si stále mohou vybrat z více než 170 měn. Další možnosti (jazyk, formát čísel, období grafu) najdete na stránce nastavení."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "Kde by se měl zobrazit?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "Vyberte jednu nebo více možností. Později je můžete vypnout na stránce nastavení."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "Malé kulaté tlačítko v rohu. Návštěvníci na něj klepnou pro otevření převodníku."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "Zobrazeno na konci textu příspěvku. Příspěvky, které již převodník obsahují, jsou přeskočeny."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "V oblasti widgetu"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "Přidá jednou do vybrané oblasti, například do postranního panelu nebo patičky."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "Oblast widgetu"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "Nepřidávat do oblasti widgetu"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "Na konkrétní stránce"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "V editoru přidejte blok „Převodník měn“ nebo vložte tento krátký kód:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "Přeskočit nastavení"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "Zpět"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "Další"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "Dokončit nastavení"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "Živý náhled"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "Náhled widgetu"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Líbí se vám widget pro převod měn?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "Vaše zpětná vazba nám pomáhá zlepšovat! Zabere to jen chvíli."
+
+#~ msgid "Rate Now"
+#~ msgstr "Ohodnoťte nyní"
+
+#~ msgid "Maybe Later"
+#~ msgstr "Možná později"
+
+#~ msgid "Dismiss"
+#~ msgstr "Zavřít"
+
+#~ msgid "Compact"
+#~ msgstr "Kompaktní"
+
+#~ msgid "Mini"
+#~ msgstr "Mini"
+
+#~ msgid "Tall"
+#~ msgstr "Vysoký"
+
+#~ msgid "Inline"
+#~ msgstr "Inline"
+
+#~ msgid "Mini Chart"
+#~ msgstr "Mini graf"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "Mini + graf"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "Multi-převodník"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "Multi rozšiřitelný"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "Multi pevný"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "Směnné kurzy"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "Směnné kurzy + klasický"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "Směnné kurzy - Kompaktní"
+
+#~ msgid "Rates Compact"
+#~ msgstr "Kompaktní kurzy"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "Prohlížeč kurzů"
+
+#~ msgid "Display Charts"
+#~ msgstr "Zobrazit grafy"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "Zobrazit grafy - Kompaktní"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "Kompaktní prohlížeč kurzů"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "Vysoký postranní panel + Klasický"
+
+#~ msgid "Small"
+#~ msgstr "Malý"
+
+#~ msgid "Medium"
+#~ msgstr "Střední"
+
+#~ msgid "Large"
+#~ msgstr "Velký"
+
+#~ msgid "Default"
+#~ msgstr "Výchozí"
+
+#~ msgid "All Currencies"
+#~ msgstr "Všechny měny"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "Max 10 měn pro Multi-Converter"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "Top 3 (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "Automatické (systémové)"
+
+#~ msgid "Show Branding"
+#~ msgstr "Zobrazit branding"
+
+#~ msgid "Show branding"
+#~ msgstr "Zobrazit branding"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (US)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "US (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (EU)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "EU (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (francouzsky)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "Francouzsky (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (indicky)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "Indická (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "Nastavení widgetu pro převod měn"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "Rychlé startovní předvolby"
+
+#~ msgid "Simple"
+#~ msgstr "Jednoduché"
+
+#~ msgid "Minimal"
+#~ msgstr "Minimální"
+
+#~ msgid "Sidebar"
+#~ msgstr "Postranní panel"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "Více měn"
+
+#~ msgid "Chart"
+#~ msgstr "Graf"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "Zamknout výběr měny"
+
+#~ msgid "Show currency flags"
+#~ msgstr "Zobrazit vlajky měn"
+
+#~ msgid "Show currency labels"
+#~ msgstr "Zobrazit názvy měn"
+
+#~ msgid "Enable branding link"
+#~ msgstr "Povolit odkaz na značku"
+
+#~ msgid "Amount"
+#~ msgstr "Částka"
+
+#~ msgid "From"
+#~ msgstr "Z"
+
+#~ msgid "To"
+#~ msgstr "Do"
+
+#~ msgid "Result"
+#~ msgstr "Výsledek"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "Prohodit měny"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Poháněno Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ Přidat měnu"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count z :max měn"
+
+#~ msgid "Last updated:"
+#~ msgstr "Poslední aktualizace:"
+
+#~ msgid "7D"
+#~ msgstr "7D"
+
+#~ msgid "14D"
+#~ msgstr "14D"
+
+#~ msgid "30D"
+#~ msgstr "30D"
+
+#~ msgid "90D"
+#~ msgstr "90D"
+
+#~ msgid "POPULAR"
+#~ msgstr "POPULÁRNÍ"
+
+#~ msgid "Search currency..."
+#~ msgstr "Hledat měnu..."
+
+#~ msgid "Remove"
+#~ msgstr "Odebrat"
+
+#~ msgid "English"
+#~ msgstr "Angličtina"
+
+#~ msgid "Spanish"
+#~ msgstr "Španělština"
+
+#~ msgid "French"
+#~ msgstr "Francouzština"
+
+#~ msgid "German"
+#~ msgstr "Němčina"
+
+#~ msgid "Italian"
+#~ msgstr "Italština"
+
+#~ msgid "Portuguese"
+#~ msgstr "Portugalština"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "Portugalština (Brazílie)"
+
+#~ msgid "Russian"
+#~ msgstr "Ruština"
+
+#~ msgid "Japanese"
+#~ msgstr "Japonština"
+
+#~ msgid "Chinese"
+#~ msgstr "Čínština"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "Čínština (zjednodušená)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "Čínština (tradiční)"
+
+#~ msgid "Arabic"
+#~ msgstr "Arabština"
+
+#~ msgid "Hindi"
+#~ msgstr "Hindština"
+
+#~ msgid "Bengali"
+#~ msgstr "Bengálština"
+
+#~ msgid "Korean"
+#~ msgstr "Korejština"
+
+#~ msgid "Dutch"
+#~ msgstr "Nizozemština"
+
+#~ msgid "Polish"
+#~ msgstr "Polština"
+
+#~ msgid "Turkish"
+#~ msgstr "Turečtina"
+
+#~ msgid "Vietnamese"
+#~ msgstr "Vietnamština"
+
+#~ msgid "Thai"
+#~ msgstr "Thajština"
+
+#~ msgid "Indonesian"
+#~ msgstr "Indonéština"
+
+#~ msgid "Malay"
+#~ msgstr "Malajština"
+
+#~ msgid "Ukrainian"
+#~ msgstr "Ukrajinština"
+
+#~ msgid "Czech"
+#~ msgstr "Čeština"
+
+#~ msgid "Greek"
+#~ msgstr "Řečtina"
+
+#~ msgid "Hebrew"
+#~ msgstr "Hebrejština"
+
+#~ msgid "Hungarian"
+#~ msgstr "Maďarština"
+
+#~ msgid "Romanian"
+#~ msgstr "Rumunština"
+
+#~ msgid "Swedish"
+#~ msgstr "Švédština"
+
+#~ msgid "Danish"
+#~ msgstr "Dánština"
+
+#~ msgid "Norwegian"
+#~ msgstr "Norština"
+
+#~ msgid "Slovak"
+#~ msgstr "Slovenština"
+
+#~ msgid "Bulgarian"
+#~ msgstr "Bulharština"
+
+#~ msgid "Croatian"
+#~ msgstr "Chorvatština"
+
+#~ msgid "Serbian"
+#~ msgstr "Srbština"
+
+#~ msgid "Slovenian"
+#~ msgstr "Slovinština"
+
+#~ msgid "Filipino"
+#~ msgstr "Filipínština"
+
+#~ msgid "Afrikaans"
+#~ msgstr "Afrikánština"
+
+#~ msgid "Amharic"
+#~ msgstr "Amharština"
+
+#~ msgid "Bosnian"
+#~ msgstr "Bosňácká"
+
+#~ msgid "Burmese"
+#~ msgstr "Barmština"
+
+#~ msgid "Estonian"
+#~ msgstr "Estonština"
+
+#~ msgid "Georgian"
+#~ msgstr "Gruzínština"
+
+#~ msgid "Icelandic"
+#~ msgstr "Islanďan"
+
+#~ msgid "Irish"
+#~ msgstr "Irština"
+
+#~ msgid "Kazakh"
+#~ msgstr "Kazachština"
+
+#~ msgid "Khmer"
+#~ msgstr "Khmerština"
+
+#~ msgid "Latvian"
+#~ msgstr "Lotyšština"
+
+#~ msgid "Lithuanian"
+#~ msgstr "Litevština"
+
+#~ msgid "Maltese"
+#~ msgstr "Maltézština"
+
+#~ msgid "Mongolian"
+#~ msgstr "Mongolština"
+
+#~ msgid "Nepali"
+#~ msgstr "Nepálština"
+
+#~ msgid "Persian"
+#~ msgstr "Perština"
+
+#~ msgid "Sinhala"
+#~ msgstr "Sinhálština"
+
+#~ msgid "Swahili"
+#~ msgstr "Svahilština"
+
+#~ msgid "Tamil"
+#~ msgstr "Tamilština"
+
+#~ msgid "Telugu"
+#~ msgstr "Telugština"
+
+#~ msgid "Urdu"
+#~ msgstr "Urdu"
+
+#~ msgid "Uzbek"
+#~ msgstr "Uzbečtina"
+
+#~ msgid "Armenian"
+#~ msgstr "Arménština"

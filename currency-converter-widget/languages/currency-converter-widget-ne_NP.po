@@ -1,1192 +1,1514 @@
-# Nepali translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:43+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Nepali\n"
-"Language: ne_NP\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "७ दिन"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "१४ दिन"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "३० दिन"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "९० दिन"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "मुद्रा रूपान्तरण"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "प्रत्यक्ष विनिमय दरका साथ मुद्रा रूपान्तरण विजेट प्रदर्शन गर्नुहोस्।"
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "मुद्रा"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "रूपान्तरणकर्ता"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "विनिमय"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "दरहरू"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "पैसा"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "मुद्राहरू"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "मुद्रा चयन लक गर्नुहोस्"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "प्रयोगकर्ताहरूलाई मुद्राहरू परिवर्तन गर्न रोक्नुहोस्"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "पूर्वनिर्धारित"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "कस्टम मुद्रा (कमाले छुट्ट्याइएको)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "उदाहरण: EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "उदाहरण: USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "डिफल्ट अवधि"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "पृष्ठभूमि चयन गर्दा त्यससँग मिल्ने उच्चारण रंग पनि चयन हुन्छ। तपाईं तलबाट उच्चारण रंग परिवर्तन गर्न सक्नुहुन्छ।"
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "यो खाली गर्नुहोस् भने गाढा वा सेतो पाठ स्वचालित रूपमा चयन हुनेछ।"
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "भाषा"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "झण्डा देखाउनुहोस्"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "लेबलहरू देखाउनुहोस्"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "मुद्रा ड्रपडाउनको माथि \"बाट\" र \"तर्फ\" लेबलहरू देखाउनुहोस्"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "स्वाप बटन देखाउनुहोस्"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "क्लिक गर्न मिल्ने ब्रान्डिङ"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "\"Powered by Currency.Wiki\" क्लिक गर्न मिल्ने बनाउनुहोस्"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "मुद्रा चिह्न देखाउनुहोस्"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "ISO कोडको सट्टा मुद्रा चिह्न देखाउनुहोस्"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "तपाईंको WordPress साइटमा सुन्दर, अनुकूलनयोग्य मुद्रा रूपान्तरण विजेट थप्नुहोस्। वास्तविक समयको विनिमय दर, १६ विजेट शैली, १७०+ मुद्राहरू। Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "मुद्रा रूपान्तरण विजेट"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "सेटिङहरू"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "तपाईंको WordPress साइटमा सुन्दर, अनुकूलनयोग्य मुद्रा रूपान्तरण विजेट थप्नुहोस्। वास्तविक समयको विनिमय दर, 11 विजेट शैली, 170+ मुद्राहरू। Currency.Wiki द्वारा सञ्चालित"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "मुद्रा किट"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
-msgstr "मुद्रा रूपान्तरण"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "सहायता र समर्थन"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "प्रत्यक्ष विनिमय दरका साथ मुद्रा रूपान्तरण विजेट प्रदर्शन गर्नुहोस्।"
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "Currency Kit सँग सहयोग प्राप्त गर्नुहोस्"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "मुद्रा"
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "प्रलेखन"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "रूपान्तरणकर्ता"
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "Currency Kit प्रयोग गरेर आफ्नो WordPress साइटमा सुन्दर मुद्रा रूपान्तरण विजेटहरू थप्न कसरी प्रयोग गर्ने जान्नुहोस्।"
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "विनिमय"
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "पोष्ट र पृष्ठहरूमा विजेटहरू थप्न <strong>[currencywiki_converter]</strong> शोर्टकोड प्रयोग गर्नुहोस्"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "दरहरू"
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "ड्यासबोर्डबाट विजेटको शैली, थिम, र रंग अनुकूलित गर्नुहोस्"
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "पैसा"
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "दृश्य सम्पादनको लागि Gutenberg सम्पादकमा Currency Kit ब्लक प्रयोग गर्नुहोस्"
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "बाह्य वेबसाइटहरूमा प्रयोग गर्नको लागि एम्बेड कोड प्रतिलिपि गर्नुहोस्"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "बारम्बार सोधिने प्रश्नहरू"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "म मेरो पृष्ठमा मुद्रा रूपान्तरणकर्ता कसरी थप्न सक्छु?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "शोर्टकोड [currencywiki_converter] प्रयोग गर्नुहोस् वा Gutenberg सम्पादकमा Currency Kit ब्लक थप्नुहोस्।"
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "के म विजेटको रंग अनुकूलित गर्न सक्छु?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "हो! Currency Kit → ड्यासबोर्डमा जानुहोस् र रंग प्यालेटबाट आफ्नो मनपर्ने उच्चारण रंग चयन गर्नुहोस्।"
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "विनिमय दरहरू कति पटक अपडेट गरिन्छ?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "विनिमय दरहरू Currency.Wiki API बाट वास्तविक समयमा अपडेट गरिन्छ।"
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "थप सहयोगको आवश्यकता छ?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "हाम्रो समर्थन टोलीलाई सम्पर्क गर्नुहोस् वा थप जानकारीको लागि हाम्रो डोक्युमेन्टेशनमा जानुहोस्।"
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "समर्थन प्राप्त गर्नुहोस्"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "सेटिङहरू"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "तपाईंको साइडबारमा मुद्रा रूपान्तरणकर्ता प्रदर्शन गर्नुहोस्। (पुरानो V2 विजेट - यसको सट्टा Gutenberg ब्लक प्रयोग गर्न विचार गर्नुहोस्)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "मुद्रा रूपान्तरणकर्ता विजेट (पुरानो)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "पुरानो विजेट"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "यो पुरानो V2 विजेट हो। थप सुविधाहरू र राम्रो अनुकूलनको लागि, Gutenberg सम्पादकमा नयाँ मुद्रा रूपान्तरणकर्ता ब्लक प्रयोग गर्नुहोस्।"
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "शीर्षक:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "मुद्रा बाट:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "मुद्रा तर्फ:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "उन्नत सेटिङहरू"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
+msgstr "मुद्रा रूपान्तरणकर्ता"
+
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "मुद्रा रूपान्तरणकर्ता बन्द गर्नुहोस्"
+
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "मुद्रा रूपान्तरणकर्ता खोल्नुहोस्"
+
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "प्रतिलिपि गरियो"
+
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "प्रतिलिपि गर्नुहोस्"
+
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "तपाईंलाई यो गर्न अनुमति छैन।"
+
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "तपाईंको मुद्रा रूपान्तरणकर्ता अझै तपाईंको साइटमा छैन।"
+
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "एक क्लिकमा थप्नुहोस्: प्रत्येक पृष्ठमा फ्लोटिङ बटन, तपाईंको ब्लग पोष्टहरू तल, वा साइडबारमा।"
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "यो कहाँ देखाउने चयन गर्नुहोस्"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "म आफैं थप्छु"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "तपाईंलाई त्यो गर्न अनुमति छैन।"
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "Currency Converter Widget प्रयोग गर्नुभएकोमा धन्यवाद।"
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "यदि यो तपाईंको साइटमा उपयोगी भएको छ भने, WordPress.org मा छोटो समीक्षा गर्नुहोस् जसले अन्य साइट मालिकहरूलाई फेला पार्न मद्दत गर्छ। यसमा करिब एक मिनेट लाग्छ।"
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "समीक्षा दिनुहोस्"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "पछि गर्नेछु"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "मैले पहिल्यै गरिसकेको छु"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "सहयोग फोरममा सोध्नुहोस्"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "केही काम गरिरहेको छैन?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "तपाईंको मुद्रा रूपान्तरणकर्ता सक्रिय छ।"
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "यो तपाईंले चयन गर्नुभएको विजेट क्षेत्रमा थपिएको छ; Appearance → Widgets मा गएर सार्नुहोस् वा हटाउनुहोस्।"
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "तपाईंका सेटिङहरू सुरक्षित गरियो।"
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "Currency Converter ब्लक कुनै पनि पृष्ठमा थप्नुहोस्, वा तल देखाइएको शोर्टकोड टाँस्नुहोस्।"
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "तपाईंको साइट हेर्नुहोस्"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "फ्लोटिङ बटन सुरु गर्नुहोस् वा “यो कहाँ देखिन्छ” मा पोष्टहरू तल देखाउनुहोस्, वा कुनै पनि पृष्ठमा ब्लक थप्नुहोस्।"
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "लुकाउनुहोस्"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "मलाई चाहिएको सुविधा छैन"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "यो मेरो साइटको डिजाइनसँग मेल खाँदैन"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "म यो कसरी साइटमा थप्ने थाहा पाइनँ"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "यो काम गरेन वा त्रुटि देखायो"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "म मेरो स्टोरको मूल्य रूपान्तरण गर्न चाहन्थें, रूपान्तरणकर्ता देखाउन होइन"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "म केवल केही समयका लागि निष्क्रिय गर्दैछु"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "अरू केही"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "जानु अघि, किन निष्क्रिय गर्नुभयो?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "एउटा क्लिकले हामीलाई महत्वपूर्ण कुरा सुधार्न मद्दत गर्छ। यो वैकल्पिक हो।"
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "के तपाईं थप्न चाहनुहुन्छ? (वैकल्पिक)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "कुन सुविधा, वा कस्तो देखिनु पर्छ?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "पठाउँदा तपाईंको उत्तर, प्लगइन कति समय इन्स्टल थियो, रूपान्तरणकर्ता साइटमा थियो कि थिएन, र तपाईंको प्लगइन, WordPress र साइट-भाषा संस्करणहरू Currency.Wiki सँग साझा हुन्छ। कुनै साइट ठेगाना, इमेल वा व्यक्तिगत विवरण पठाइँदैन।"
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "पठाउनुहोस् र निष्क्रिय गर्नुहोस्"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "छोड्नुहोस् र निष्क्रिय गर्नुहोस्"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "रद्द गर्नुहोस्"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "निष्क्रिय गर्दै…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "Currency Converter Widget प्रयोग गर्नुभएकोमा धन्यवाद"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "WordPress का लागि सुन्दर मुद्रा रूपान्तरण विजेटहरू"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "सेटअप गाइड"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "उन्नत निर्माणकर्ता"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "विजेट शैली"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "मुद्राहरू"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "नयाँ"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "चार्ट सेटिङहरू"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "दृश्यता"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "दृश्य विकल्पहरू"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "संख्या ढाँचा"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "शैली"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "संक्षिप्त"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "मिनि"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "चतुर्भुज"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "उचाइ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "इनलाइन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "मिनि चार्ट"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "मिनि + चार्ट"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "बहु-रूपान्तरणकर्ता"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "बहु विस्तारयोग्य"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "बहु निश्चित"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "विनिमय दरहरू"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "विनिमय दरहरू + क्लासिक"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "विनिमय दरहरू - संक्षिप्त"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "दरहरू संक्षिप्त"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "दरहरू दर्शक"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "चार्टहरू प्रदर्शन गर्नुहोस्"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "चार्टहरू प्रदर्शन गर्नुहोस् - संक्षिप्त"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "दरहरू दर्शक संक्षिप्त"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "उचाइ साइडबार + क्लासिक"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "आकार"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "सानो"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "मध्यम"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "ठूलो"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "अनुकूलित"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "पूर्वनिर्धारित"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "चौडाई (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "उचाई (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "अनुकूलित आयाम"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "चौडाई (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "उचाई (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "मुद्रा सेटिङहरू"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "बाट मुद्रा"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "तर्फ मुद्रा"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "पूर्वनिर्धारित रकम"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "मुद्रा चयन लक गर्नुहोस्"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "मुद्राहरू लक गर्नुहोस् (प्रयोगकर्ताहरू परिवर्तन गर्न सक्दैनन्)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "प्रयोगकर्ताहरूलाई मुद्राहरू परिवर्तन गर्न रोक्नुहोस्"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "मुद्राहरू प्रदर्शन गर्नुहोस्"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "पूर्वनिर्धारित"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "शीर्ष 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "शीर्ष 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "शीर्ष 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "सबै मुद्राहरू"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "सबै (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "सबै"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "अधिकतम १०"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "कस्टम मुद्रा (कमाले छुट्ट्याइएको)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "शीर्ष 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "उदाहरण: EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "शीर्ष 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "उदाहरण: USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "अनुकूलित"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "१० मुद्रासम्म चयन गर्नुहोस्।"
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "सबै"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "मल्टि-कन्वर्टरको लागि अधिकतम १० मुद्रा"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "मुद्रा ड्रपडाउन थप्नुहोस्"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "ड्रपडाउन मेनु मुद्राहरू"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "\\"+ मुद्रा थप्नुहोस्\\" ड्रपडाउनमा उपलब्ध मुद्राहरू"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "शीर्ष ३ (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "सबैभन्दा लोकप्रिय मुद्राहरू"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "सबैभन्दा लोकप्रिय मुद्राहरू: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "मुद्राहरू खोज्नुहोस्..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d मुद्रा उपलब्ध"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "१० मुद्रासम्म चयन गर्नुहोस्।"
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "मुद्रा ड्रपडाउन थप्नुहोस्"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "\"+ मुद्रा थप्नुहोस्\" ड्रपडाउनमा उपलब्ध मुद्राहरू"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "शीर्ष 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "सबै (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "शीर्ष १० मुद्रा: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "शीर्ष २० मुद्रा जसमा BRL, KRW, SGD, HKD, NZD, आदि समावेश छन्।"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "सर्व १७०+ मुद्रा खोजी कार्यक्षमता सहित"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "मुद्राहरूको कस्टम चयन"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "डिफल्ट अवधि"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "ड्रपडाउन मेनु मुद्राहरू"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "अवधि"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "सबैभन्दा लोकप्रिय मुद्राहरू: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "७ दिन"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "दृश्यता"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "१४ दिन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "३० दिन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "९० दिन"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "थीम"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "हल्का"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "अँध्यारो"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "स्वचालित"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "स्वचालित (सिस्टम)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "स्वचालित (ब्राउजर)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "अक्सेन्ट रंग"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "भाषा"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "अनुकूल रंग"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "विजेट भाषा"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "झण्डा देखाउनुहोस्"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "तपाईंको साइटका रंगहरू चयन गर्नुहोस्। किनाराहरू, हल्का पाठ र बटन पाठ ती रंगहरूबाट निकालिन्छन् ताकि सबै पढ्न मिलोस्।"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "पृष्ठभूमि"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "तपाईंको थिमबाट रंगहरू"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "तपाईंको थिमबाट:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "पृष्ठभूमि चयन गर्दा त्यससँग मिल्ने उच्चारण रंग पनि चयन हुन्छ। तपाईं माथिबाट उच्चारण रंग परिवर्तन गर्न सक्नुहुन्छ।"
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "पाठ"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "स्वचालित"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "स्वचालितले गाढा वा सेतो पाठ चयन गर्छ, जुन तपाईंको पृष्ठभूमिमा बढी पढ्न मिल्ने हुन्छ।"
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "किनारा"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "चतुर्भुज"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "मुलायम"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "गोलो"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "अझ गोलो"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "फन्ट"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "सफा स्यान्स-सेरिफ"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "सेरिफ"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "राउन्डेड"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "मेरो साइटको फन्ट"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "तपाईंका पृष्ठहरूमा प्रयोग भएको। यो पूर्वावलोकनमा स्यान्स-सेरिफ फन्ट देखिन्छ।"
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "छायाँ"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "किनारा"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "ग्रेडियन्ट"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "दृश्य विकल्पहरू"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "देशका झण्डा देखाउनुहोस्"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "लेबलहरू देखाउनुहोस्"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "लेबलहरू देखाउनुहोस् (बाट/तर्फ)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "मुद्रा ड्रपडाउनको माथि \"बाट\" र \"तर्फ\" लेबलहरू देखाउनुहोस्"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "स्वाप बटन देखाउनुहोस्"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "स्वाप बटन देखाउनुहोस्"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "ब्रान्डिङ देखाउनुहोस्"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "ब्रान्डिङ देखाउनुहोस्"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "क्लिक गर्न मिल्ने ब्रान्डिङ"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "\"Powered by Currency.Wiki\" क्लिक गर्न मिल्ने बनाउनुहोस्"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "\"Powered by Currency.Wiki\" लिङ्क देखाउनुहोस्"
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Powered by Currency.Wiki\" सधैं देखाइनेछ। यो विकल्प निष्क्रिय गर्दा क्लिक गर्न मिल्ने लिङ्क मात्र हट्छ।"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "मुद्रा चिह्न देखाउनुहोस्"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "ISO कोडको सट्टा मुद्रा चिह्न देखाउनुहोस्"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "मुद्रा प्रदर्शन ढाँचा"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO कोड"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "चिह्न"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "विजेटमा मुद्राहरू कसरी देखाइनेछ चयन गर्नुहोस्। ISO कोडहरू (USD, EUR) सार्वभौमिक छन्, जबकि चिह्नहरू ($, €) प्रयोगकर्ताहरूलाई बढी परिचित हुन सक्छन्।"
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "\"Powered by Currency.Wiki\" लिङ्क देखाउनुहोस्"
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Powered by Currency.Wiki\" सधैं देखाइनेछ। यो विकल्प निष्क्रिय गर्दा क्लिक गर्न मिल्ने लिङ्क मात्र हट्छ।"
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "संख्या ढाँचा"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "स्वचालित (ब्राउजर)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "दशमलव स्थानहरू"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (US)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "चार्ट सेटिङहरू"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "US (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "अवधि"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (EU)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "EU (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (फ्रेंच)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "फ्रेंच (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (भारतीय)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "भारतीय (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "मुद्रा रूपान्तरण विजेट सेटिङहरू"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "WordPress का लागि सुन्दर मुद्रा रूपान्तरण विजेटहरू"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "उन्नत निर्माणकर्ता"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "प्रलेखन"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "मुद्रा सेटिङहरू"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "छिटो सुरु पूर्वनिर्धारित"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "सरल"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "न्यूनतम"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "साइडबार"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "बहु-मुद्रा"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "चार्ट"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "मुद्रा चयनलाई लक गर्नुहोस्"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "मुद्रा झण्डा देखाउनुहोस्"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "मुद्रा लेबल देखाउनुहोस्"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "ब्राण्डिङ लिङ्क सक्षम गर्नुहोस्"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "सेटिङहरू सुरक्षित गर्नुहोस्"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "प्रत्यक्ष पूर्वावलोकन"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "जहाँ देखिन्छ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "हरेक पृष्ठमा फ्लोटिङ बटन"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "कुनामा गोलो बटन जसले रूपान्तरणकर्ता खोल्छ। माथिका सेटिङहरू प्रयोग गर्छ।"
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "तल दायाँ"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "तल बायाँ"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "तलबाट दूरी"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "छेउबाट दूरी"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "यदि च्याट बटन वा कुकी ब्यानर ढाकिएको छ भने माथि सार्नुहोस्।"
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "तपाईंका पृष्ठहरूमा बटनको पूर्वावलोकन। रूपान्तरणकर्ता परीक्षण गर्न क्लिक गर्नुहोस्।"
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "हरेक ब्लग पोष्टपछि"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "पहिले नै रूपान्तरणकर्ता समावेश भएका पोष्टहरू छुटाइन्छन्।"
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "पोष्टहरू मात्र"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "पोष्ट र पृष्ठहरू"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "विजेट क्षेत्रमा थप्नुहोस्"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "एकपटक थपिन्छ। पछि Appearance → Widgets मा सार्न वा हटाउन सक्नुहुन्छ।"
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "विजेट क्षेत्र छान्नुहोस्"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "स्थान सुरक्षित गर्नुहोस्"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "एउटा पृष्ठका लागि, तलको शोर्टकोड वा ब्लक प्रयोग गर्नुहोस्।"
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "शोर्टकोड"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "प्रतिलिपि गर्नुहोस्"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "प्रतिलिपि गरियो!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "यो शोर्टकोड प्रतिलिपि गर्नुहोस् र कुनै पनि पोष्ट, पृष्ठ, वा विजेट क्षेत्रमा टाँस्नुहोस्:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "थीम अनुकूलता:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "केही WordPress थिमहरूले विजेट स्क्रिप्टसँग टकराव गर्न सक्छन्। यदि तपाईंलाई प्रदर्शन समस्याहरू छन् भने, iframe मोड प्रयोग गर्न प्रयास गर्नुहोस्:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Iframe सीमितताहरू:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "ड्रपडाउन मेनुहरू विजेट क्षेत्रमा समावेश छन्"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "लामो मुद्रा सूचीहरूले विजेट भित्र स्क्रोलिङको आवश्यकता पर्न सक्छ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "लक गरिएको मुद्रा प्रदर्शनहरू वा दर्शक-शैलीका विजेटहरूको लागि सबैभन्दा उपयुक्त"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "लक गरिएको मुद्राहरू वा दर्शक-शैलीका विजेटहरूको लागि सबैभन्दा उपयुक्त"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "शोर्टकोड उदाहरणहरू"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "मूलभूत:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "छोटो उपनाम:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "अनुकूलित मुद्रा:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "गाढा थिम:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "मिनी शैली:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "चार्टसहित:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Embed कोड (बाह्य साइटहरू)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "गैर-WordPress वेबसाइटहरूमा (HTML, Shopify, Wix, आदि) समावेश गर्नको लागि, तलको कोड प्रयोग गर्नुहोस्:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "स्क्रिप्ट (सिफारिस गरिएको)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Fallback)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "स्क्रिप्ट समावेश गर्नुहोस् (सिफारिस गरिएको)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "सुरrounding सामग्रीको अगाडि देखिने ड्रपडाउन मेनुहरूसहितको पूर्ण-विशेषतायुक्त विजेट। अन्तरक्रियात्मक मुद्रा चयनको लागि उत्तम।"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe समावेश गर्नुहोस् (Fallback विकल्प)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "यदि स्क्रिप्ट समावेशले तपाईंको वेबसाइटसँग द्वन्द्व उत्पन्न गर्दछ भने यो प्रयोग गर्नुहोस्। आइसोलेटेड स्यान्डबक्समा काम गर्दछ।"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "सीमितताहरू:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "लामो मुद्रा सूचीहरूले विजेट भित्र स्क्रोल गर्न आवश्यक छ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "लक गरिएको मुद्राहरू वा दर्शक-शैलीका विजेटहरूको लागि सबैभन्दा उपयुक्त"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "गुटेनबर्ग ब्लक"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "तपाईं गुटेनबर्ग ब्लक सम्पादक प्रयोग गरेर पनि विजेट थप्न सक्नुहुन्छ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "कुनै पनि पोष्ट वा पृष्ठमा ब्लक सम्पादक खोल्नुहोस्"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "नयाँ ब्लक थप्नको लागि + बटनमा क्लिक गर्नुहोस्"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
 msgstr "“Currency Converter” खोजी गर्नुहोस्"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "ब्लक सेटिङ साइडबारमा विजेट कन्फिगर गर्नुहोस्"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "सहायता चाहिन्छ?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "हाम्रो डोक्युमेन्टेशनमा जानुहोस् वा सहयोगको लागि सम्पर्क गर्नुहोस्।"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "डोक्युमेन्टेशन हेर्नुहोस्"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "Currency Converter विजेटको आनन्द लिइरहनु भएको छ?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "तपाईंको फीडब्याकले हामीलाई सुधार गर्न मद्दत गर्छ! यसमा केवल एक क्षण लाग्छ।"
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "अहिले मूल्यांकन गर्नुहोस्"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "शायद पछि"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "अस्वीकृत गर्नुहोस्"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "सहायता र समर्थन"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "Currency Kit सँग सहयोग प्राप्त गर्नुहोस्"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "Currency Kit प्रयोग गरेर आफ्नो WordPress साइटमा सुन्दर मुद्रा रूपान्तरण विजेटहरू थप्न कसरी प्रयोग गर्ने जान्नुहोस्।"
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "पोष्ट र पृष्ठहरूमा विजेटहरू थप्न <strong>[currencywiki_converter]</strong> शोर्टकोड प्रयोग गर्नुहोस्"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "ड्यासबोर्डबाट विजेटको शैली, थिम, र रंग अनुकूलित गर्नुहोस्"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "दृश्य सम्पादनको लागि Gutenberg सम्पादकमा Currency Kit ब्लक प्रयोग गर्नुहोस्"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "बाह्य वेबसाइटहरूमा प्रयोग गर्नको लागि एम्बेड कोड प्रतिलिपि गर्नुहोस्"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "बारम्बार सोधिने प्रश्नहरू"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "म मेरो पृष्ठमा मुद्रा रूपान्तरणकर्ता कसरी थप्न सक्छु?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "शोर्टकोड [currencywiki_converter] प्रयोग गर्नुहोस् वा Gutenberg सम्पादकमा Currency Kit ब्लक थप्नुहोस्।"
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "के म विजेटको रंग अनुकूलित गर्न सक्छु?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "हो! Currency Kit → ड्यासबोर्डमा जानुहोस् र रंग प्यालेटबाट आफ्नो मनपर्ने उच्चारण रंग चयन गर्नुहोस्।"
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "विनिमय दरहरू कति पटक अपडेट गरिन्छ?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "विनिमय दरहरू Currency.Wiki API बाट वास्तविक समयमा अपडेट गरिन्छ।"
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "थप सहयोगको आवश्यकता छ?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "हाम्रो समर्थन टोलीलाई सम्पर्क गर्नुहोस् वा थप जानकारीको लागि हाम्रो डोक्युमेन्टेशनमा जानुहोस्।"
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "समर्थन प्राप्त गर्नुहोस्"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "तपाईंको साइडबारमा मुद्रा रूपान्तरणकर्ता प्रदर्शन गर्नुहोस्। (पुरानो V2 विजेट - यसको सट्टा Gutenberg ब्लक प्रयोग गर्न विचार गर्नुहोस्)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "मुद्रा रूपान्तरणकर्ता विजेट (पुरानो)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "पुरानो विजेट"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "यो पुरानो V2 विजेट हो। थप सुविधाहरू र राम्रो अनुकूलनको लागि, Gutenberg सम्पादकमा नयाँ मुद्रा रूपान्तरणकर्ता ब्लक प्रयोग गर्नुहोस्।"
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "शीर्षक:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "मुद्रा बाट:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "मुद्रा तर्फ:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "उन्नत सेटिङहरू"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "राश"
-
-#: Widget Frontend
-msgid "From"
-msgstr "बाट"
-
-#: Widget Frontend
-msgid "To"
-msgstr "तर्फ"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "नतिजा"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "मुद्राहरू साट्नुहोस्"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "Currency.Wiki द्वारा संचालित"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ मुद्रा थप्नुहोस्"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count मध्ये :max मुद्राहरू"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "अन्तिम अपडेट गरिएको:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7D"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14D"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30D"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90D"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "प्रसिद्ध"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "मुद्रा खोज्नुहोस्..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "हटाउनुहोस्"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "अंग्रेजी"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "स्पेनिश"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "फ्रेंच"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "जर्मन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "इतालवी"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "पुर्तगाली"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "पुर्तगाली (ब्राजील)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "रूसी"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "जापानी"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "चिनियाँ"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "चिनियाँ (सरलीकृत)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "चिनियाँ (परंपरागत)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "अरबी"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "हिन्दी"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "बंगाली"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "कोरियाली"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "डच"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "पोलिश"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "तुर्की"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "भियतनामी"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "थाई"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "इन्डोनेशियन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "मलय"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "यूक्रेनी"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "चेक"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "ग्रीक"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "हिब्रू"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "हंगेरी"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "रोमानियन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "स्वीडिश"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "डेनिश"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "फिनिश"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "नर्वेजियन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "स्लोवाक"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "बुल्गेरियन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "क्रोएशियन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "सर्बियन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "स्लोभेनियन"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "फिलिपिनो"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "अफ्रीकान्स"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "अम्हारिक"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "बोस्नियाई"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "बर्मीज"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "एस्टोनियन"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "जॉर्जियन"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "आइसलैंडिक"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "आयरिश"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "कजाख"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "खमेर"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "लात्भियन"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "लिथुआनियन"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "माल्टिज"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "मङ्गोलियन"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "नेपाली"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "फारसी"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "सिंहला"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "स्वाहिली"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "तमिल"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "तेलुगु"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "उर्दू"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "उज्बेक"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "आर्मेनियन"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "प्रत्यक्ष पूर्वावलोकन"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "सबै विजेट शैलीहरू — प्रत्यक्ष पूर्वावलोकन"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "हरेक शैली प्रत्यक्ष दरहरूसँग, तपाईंको ब्राउजरमै अपडेट हुन्छ। प्रत्येक पूर्वावलोकनमा फरक उच्चारण रंग प्रयोग गरिएको छ — माथिको Appearance मा आफ्नो रोजाइको रंग छान्न सक्नुहुन्छ।"
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "यो पृष्ठभूमिमा यो पाठ रंग पढ्न गाह्रो हुन सक्छ।"
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "उच्चारण रंग पृष्ठभूमिसँग मिल्दोजुल्दो छ, त्यसैले परिणामहरूमा पाठ रंग प्रयोग गरिएको छ।"
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "नीलो"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "हरियो"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "बैजनी"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "रातो"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "हरियो"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "नारंगी"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "रातो"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "गुलाबी"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "स्लेट"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "गुलाबी"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "आफ्नो मुद्रा रूपान्तरणकर्ता सेटअप गर्नुहोस्"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "तीन चरणमा रूपान्तरणकर्ता सेटअप गर्नुहोस्"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "सेटअप प्रगति"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "शैली"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "रूप"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "शैली छान्नुहोस्"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "यो जुनसुकै बेला परिवर्तन गर्न सक्नुहुन्छ। प्रत्यक्ष पूर्वावलोकनमा तपाईंको रोजाइ वास्तविक दरहरूसँग देखिन्छ।"
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "आफ्नो साइटसँग मिलाउनुहोस्"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "आगन्तुकको डिभाइस अनुसार मिलाउनुहोस्"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "उच्चारण रंग"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "पहिला रंगहरू तपाईंको थिमबाट लिइएका हुन्।"
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "बाट रूपान्तरण गर्नुहोस्"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "मा रूपान्तरण गर्नुहोस्"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "आगन्तुकहरूले अझै १७०+ मुद्राबाट छान्न सक्छन्। थप विकल्पहरू (भाषा, नम्बर ढाँचा, चार्ट अवधि) सेटिङ पृष्ठमा छन्।"
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "कहाँ देखाउने?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "एउटा वा बढी छान्नुहोस्। पछि सेटिङ पृष्ठमा यी बन्द गर्न सक्नुहुन्छ।"
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "कुनामा सानो गोलो बटन। आगन्तुकले रूपान्तरणकर्ता खोल्न ट्याप गर्छन्।"
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "पोष्टको अन्त्यमा देखिन्छ। पहिले नै रूपान्तरणकर्ता समावेश भएका पोष्टहरू छुटाइन्छन्।"
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "विजेट क्षेत्रमा"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "तपाईंले छानेको क्षेत्रमा एकपटक थपिन्छ, जस्तै साइडबार वा फुटर।"
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "विजेट क्षेत्र"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "विजेट क्षेत्रमा नथप्नुहोस्"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "विशिष्ट पृष्ठमा"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "सम्पादकमा “Currency Converter” ब्लक थप्नुहोस्, वा यो शोर्टकोड टाँस्नुहोस्:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "सेटअप छोड्नुहोस्"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "पछाडि"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "अर्को"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "सेटअप समाप्त गर्नुहोस्"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "प्रत्यक्ष पूर्वावलोकन"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "विजेट पूर्वावलोकन"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "Currency Converter विजेटको आनन्द लिइरहनु भएको छ?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "तपाईंको फीडब्याकले हामीलाई सुधार गर्न मद्दत गर्छ! यसमा केवल एक क्षण लाग्छ।"
+
+#~ msgid "Rate Now"
+#~ msgstr "अहिले मूल्यांकन गर्नुहोस्"
+
+#~ msgid "Maybe Later"
+#~ msgstr "शायद पछि"
+
+#~ msgid "Dismiss"
+#~ msgstr "अस्वीकृत गर्नुहोस्"
+
+#~ msgid "Compact"
+#~ msgstr "संक्षिप्त"
+
+#~ msgid "Mini"
+#~ msgstr "मिनि"
+
+#~ msgid "Tall"
+#~ msgstr "उचाइ"
+
+#~ msgid "Inline"
+#~ msgstr "इनलाइन"
+
+#~ msgid "Mini Chart"
+#~ msgstr "मिनि चार्ट"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "मिनि + चार्ट"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "बहु-रूपान्तरणकर्ता"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "बहु विस्तारयोग्य"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "बहु निश्चित"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "विनिमय दरहरू"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "विनिमय दरहरू + क्लासिक"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "विनिमय दरहरू - संक्षिप्त"
+
+#~ msgid "Rates Compact"
+#~ msgstr "दरहरू संक्षिप्त"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "दरहरू दर्शक"
+
+#~ msgid "Display Charts"
+#~ msgstr "चार्टहरू प्रदर्शन गर्नुहोस्"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "चार्टहरू प्रदर्शन गर्नुहोस् - संक्षिप्त"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "दरहरू दर्शक संक्षिप्त"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "उचाइ साइडबार + क्लासिक"
+
+#~ msgid "Small"
+#~ msgstr "सानो"
+
+#~ msgid "Medium"
+#~ msgstr "मध्यम"
+
+#~ msgid "Large"
+#~ msgstr "ठूलो"
+
+#~ msgid "Default"
+#~ msgstr "पूर्वनिर्धारित"
+
+#~ msgid "All Currencies"
+#~ msgstr "सबै मुद्राहरू"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "मल्टि-कन्वर्टरको लागि अधिकतम १० मुद्रा"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "शीर्ष ३ (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "स्वचालित (सिस्टम)"
+
+#~ msgid "Show Branding"
+#~ msgstr "ब्रान्डिङ देखाउनुहोस्"
+
+#~ msgid "Show branding"
+#~ msgstr "ब्रान्डिङ देखाउनुहोस्"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (US)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "US (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (EU)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "EU (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (फ्रेंच)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "फ्रेंच (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (भारतीय)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "भारतीय (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "मुद्रा रूपान्तरण विजेट सेटिङहरू"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "छिटो सुरु पूर्वनिर्धारित"
+
+#~ msgid "Simple"
+#~ msgstr "सरल"
+
+#~ msgid "Minimal"
+#~ msgstr "न्यूनतम"
+
+#~ msgid "Sidebar"
+#~ msgstr "साइडबार"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "बहु-मुद्रा"
+
+#~ msgid "Chart"
+#~ msgstr "चार्ट"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "मुद्रा चयनलाई लक गर्नुहोस्"
+
+#~ msgid "Show currency flags"
+#~ msgstr "मुद्रा झण्डा देखाउनुहोस्"
+
+#~ msgid "Show currency labels"
+#~ msgstr "मुद्रा लेबल देखाउनुहोस्"
+
+#~ msgid "Enable branding link"
+#~ msgstr "ब्राण्डिङ लिङ्क सक्षम गर्नुहोस्"
+
+#~ msgid "Amount"
+#~ msgstr "राश"
+
+#~ msgid "From"
+#~ msgstr "बाट"
+
+#~ msgid "To"
+#~ msgstr "तर्फ"
+
+#~ msgid "Result"
+#~ msgstr "नतिजा"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "मुद्राहरू साट्नुहोस्"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "Currency.Wiki द्वारा संचालित"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ मुद्रा थप्नुहोस्"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count मध्ये :max मुद्राहरू"
+
+#~ msgid "Last updated:"
+#~ msgstr "अन्तिम अपडेट गरिएको:"
+
+#~ msgid "7D"
+#~ msgstr "7D"
+
+#~ msgid "14D"
+#~ msgstr "14D"
+
+#~ msgid "30D"
+#~ msgstr "30D"
+
+#~ msgid "90D"
+#~ msgstr "90D"
+
+#~ msgid "POPULAR"
+#~ msgstr "प्रसिद्ध"
+
+#~ msgid "Search currency..."
+#~ msgstr "मुद्रा खोज्नुहोस्..."
+
+#~ msgid "Remove"
+#~ msgstr "हटाउनुहोस्"
+
+#~ msgid "English"
+#~ msgstr "अंग्रेजी"
+
+#~ msgid "Spanish"
+#~ msgstr "स्पेनिश"
+
+#~ msgid "French"
+#~ msgstr "फ्रेंच"
+
+#~ msgid "German"
+#~ msgstr "जर्मन"
+
+#~ msgid "Italian"
+#~ msgstr "इतालवी"
+
+#~ msgid "Portuguese"
+#~ msgstr "पुर्तगाली"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "पुर्तगाली (ब्राजील)"
+
+#~ msgid "Russian"
+#~ msgstr "रूसी"
+
+#~ msgid "Japanese"
+#~ msgstr "जापानी"
+
+#~ msgid "Chinese"
+#~ msgstr "चिनियाँ"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "चिनियाँ (सरलीकृत)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "चिनियाँ (परंपरागत)"
+
+#~ msgid "Arabic"
+#~ msgstr "अरबी"
+
+#~ msgid "Hindi"
+#~ msgstr "हिन्दी"
+
+#~ msgid "Bengali"
+#~ msgstr "बंगाली"
+
+#~ msgid "Korean"
+#~ msgstr "कोरियाली"
+
+#~ msgid "Dutch"
+#~ msgstr "डच"
+
+#~ msgid "Polish"
+#~ msgstr "पोलिश"
+
+#~ msgid "Turkish"
+#~ msgstr "तुर्की"
+
+#~ msgid "Vietnamese"
+#~ msgstr "भियतनामी"
+
+#~ msgid "Thai"
+#~ msgstr "थाई"
+
+#~ msgid "Indonesian"
+#~ msgstr "इन्डोनेशियन"
+
+#~ msgid "Malay"
+#~ msgstr "मलय"
+
+#~ msgid "Ukrainian"
+#~ msgstr "यूक्रेनी"
+
+#~ msgid "Czech"
+#~ msgstr "चेक"
+
+#~ msgid "Greek"
+#~ msgstr "ग्रीक"
+
+#~ msgid "Hebrew"
+#~ msgstr "हिब्रू"
+
+#~ msgid "Hungarian"
+#~ msgstr "हंगेरी"
+
+#~ msgid "Romanian"
+#~ msgstr "रोमानियन"
+
+#~ msgid "Swedish"
+#~ msgstr "स्वीडिश"
+
+#~ msgid "Danish"
+#~ msgstr "डेनिश"
+
+#~ msgid "Norwegian"
+#~ msgstr "नर्वेजियन"
+
+#~ msgid "Slovak"
+#~ msgstr "स्लोवाक"
+
+#~ msgid "Bulgarian"
+#~ msgstr "बुल्गेरियन"
+
+#~ msgid "Croatian"
+#~ msgstr "क्रोएशियन"
+
+#~ msgid "Serbian"
+#~ msgstr "सर्बियन"
+
+#~ msgid "Slovenian"
+#~ msgstr "स्लोभेनियन"
+
+#~ msgid "Filipino"
+#~ msgstr "फिलिपिनो"
+
+#~ msgid "Afrikaans"
+#~ msgstr "अफ्रीकान्स"
+
+#~ msgid "Amharic"
+#~ msgstr "अम्हारिक"
+
+#~ msgid "Bosnian"
+#~ msgstr "बोस्नियाई"
+
+#~ msgid "Burmese"
+#~ msgstr "बर्मीज"
+
+#~ msgid "Estonian"
+#~ msgstr "एस्टोनियन"
+
+#~ msgid "Georgian"
+#~ msgstr "जॉर्जियन"
+
+#~ msgid "Icelandic"
+#~ msgstr "आइसलैंडिक"
+
+#~ msgid "Irish"
+#~ msgstr "आयरिश"
+
+#~ msgid "Kazakh"
+#~ msgstr "कजाख"
+
+#~ msgid "Khmer"
+#~ msgstr "खमेर"
+
+#~ msgid "Latvian"
+#~ msgstr "लात्भियन"
+
+#~ msgid "Lithuanian"
+#~ msgstr "लिथुआनियन"
+
+#~ msgid "Maltese"
+#~ msgstr "माल्टिज"
+
+#~ msgid "Mongolian"
+#~ msgstr "मङ्गोलियन"
+
+#~ msgid "Nepali"
+#~ msgstr "नेपाली"
+
+#~ msgid "Persian"
+#~ msgstr "फारसी"
+
+#~ msgid "Sinhala"
+#~ msgstr "सिंहला"
+
+#~ msgid "Swahili"
+#~ msgstr "स्वाहिली"
+
+#~ msgid "Tamil"
+#~ msgstr "तमिल"
+
+#~ msgid "Telugu"
+#~ msgstr "तेलुगु"
+
+#~ msgid "Urdu"
+#~ msgstr "उर्दू"
+
+#~ msgid "Uzbek"
+#~ msgstr "उज्बेक"
+
+#~ msgid "Armenian"
+#~ msgstr "आर्मेनियन"

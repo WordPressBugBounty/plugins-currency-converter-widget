@@ -1,1192 +1,1514 @@
-# Georgian translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-09 00:40+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Georgian\n"
-"Language: ka_GE\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 დღე"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 დღე"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 დღე"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 დღე"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "ვალუტის კონვერტორი"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "აჩვენეთ ვალუტის კონვერტორის ვიჯეტი ცოცხალი გაცვლითი კურსებით."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "ვალუტა"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "კონვერტორი"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "გაცვლა"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "კურსები"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "ფული"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "ვალუტები"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "ვალუტის არჩევის ჩაკეტვა"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "მომხმარებლების ვალუტების შეცვლის თავიდან აცილება"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "წინასწარ განსაზღვრული"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "კომბინირებული ვალუტები (კომით გაწვდილი)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "მაგ., EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "მაგ., USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "ნაგულისხმევი პერიოდი"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "ფონის არჩევისას ავტომატურად შეირჩევა შესაბამისი აქცენტი. აქცენტის შეცვლა შეგიძლიათ ქვემოთ."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "გასუფთავების შემთხვევაში ტექსტის ფერი (მუქი ან თეთრი) ავტომატურად შეირჩევა."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "ენა"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "მდებარეობების ჩვენება"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "ლაბელების ჩვენება"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "მდებარეობების დროშების ზემოთ \"განმარტება\" და \"მიმართვა\" ლაბელების ჩვენება"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "შეცვლის ღილაკის ჩვენება"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "კლიკაბელური ბრენდი"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "გააკეთეთ \"Powered by Currency.Wiki\" კლიკაბელური"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "ვალუტის სიმბოლოს ჩვენება"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "ვალუტის სიმბოლოს ჩვენება ISO კოდის ნაცვლად"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "დაამატეთ ლამაზი, მორგებადი ვალუტის კონვერტორის ვიჯეტი თქვენს WordPress საიტზე. რეალურ დროში გაცვლითი კურსები, 16 ვიჯეტის სტილი, 170+ ვალუტა. Powered by Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "ვალუტის კონვერტორის ვიჯეტი"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "პარამეტრები"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "მოაწვდეთ ლამაზი, მორგებული ვალუტის კონვერტორის ვიჯეტი თქვენს WordPress საიტზე. რეალურ დროში გაცვლითი კურსები, 11 ვიჯეტის სტილი, 170+ ვალუტა. გაწვდილი Currency.Wiki-ით"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "ვალუტის ნაკრები"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "დახმარება და მხარდაჭერა"
+
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "მიიღეთ დახმარება Currency Kit-თან"
+
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "დოკუმენტაცია"
+
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "გაიგეთ როგორ უნდა გამოიყენოთ Currency Kit, რომ დაამატოთ ლამაზი ვალუტის კონვერტორის ვიჯეტები თქვენს WordPress საიტზე."
+
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "გამოიყენეთ <strong>[currencywiki_converter]</strong> shortcode ვიჯეტების დამატებისთვის პოსტებსა და გვერდებზე"
+
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "დახმარება ვიჯეტის სტილის, თემის და ფერების მორგებაში Dashboard-დან"
+
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "გამოიყენეთ Currency Kit ბლოკი Gutenberg რედაქტორში ვიზუალური რედაქტირებისთვის"
+
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "კოპირება ჩასაწერი კოდის გამოყენებისთვის გარე ვებსაიტებზე"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "ხშირად დასმული კითხვები"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "როგორ უნდა დავამატო ვალუტის კონვერტორი ჩემს გვერდზე?"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "გამოიყენეთ shortcode [currencywiki_converter] ან დაამატეთ Currency Kit ბლოკი Gutenberg რედაქტორში."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "შეგიძლია ვიჯეტის ფერები მორგო?"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "დიახ! გადადით Currency Kit → Dashboard და აირჩიეთ თქვენი სასურველი აქცენტური ფერი ფერის პალეტიდან."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "რამდენად ხშირად განახლდება გაცვლითი კურსები?"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "გაცვლითი კურსები განახლდება რეალურ დროში Currency.Wiki API-დან."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "ჭირდებათ მეტი დახმარება?"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "კონტაქტი ჩვენს მხარდაჭერის გუნდთან ან ეწვიეთ ჩვენს დოკუმენტაციას მეტი ინფორმაციისთვის."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "მიიღეთ მხარდაჭერა"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "პარამეტრები"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "აჩვენეთ ვალუტის კონვერტორი თქვენს გვერდის გვერდზე. (Legacy V2 ვიჯეტი - განიხილეთ Gutenberg ბლოკის გამოყენება)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "ვალუტის კონვერტორის ვიჯეტი (Legacy)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "Legacy ვიჯეტი"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "ეს არის Legacy V2 ვიჯეტი. მეტი ფუნქციების და უკეთესი მორგებისათვის, გამოიყენეთ ახალი ვალუტის კონვერტორის ბლოკი Gutenberg რედაქტორში."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "სათაური:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "ვალუტიდან:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "ვალუტამდე:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "გადაწყვეტილებები"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
 msgstr "ვალუტის კონვერტორი"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "აჩვენეთ ვალუტის კონვერტორის ვიჯეტი ცოცხალი გაცვლითი კურსებით."
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "დახურეთ ვალუტის კონვერტორი"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "ვალუტა"
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "გახსენით ვალუტის კონვერტორი"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "კონვერტორი"
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "დაკოპირებულია"
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "გაცვლა"
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "კოპირება"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "კურსები"
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "თქვენ არ გაქვთ ამის გაკეთების უფლება."
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "ფული"
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "თქვენი ვალუტის კონვერტორი ჯერ არ არის თქვენს საიტზე."
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "დაამატეთ ერთი დაწკაპებით: მცურავი ღილაკი ყველა გვერდზე, ბლოგპოსტების ქვემოთ ან გვერდითა ზოლში."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "აირჩიეთ, სად გამოჩნდება"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "დამატებას თავად შევასრულებ"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "თქვენ არ გაქვთ ამის უფლება."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "გმადლობთ Currency Converter Widget-ის გამოყენებისთვის."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "თუ სასარგებლო აღმოჩნდა თქვენს საიტზე, მოკლე მიმოხილვა WordPress.org-ზე დაეხმარება სხვა საიტის მფლობელებს მის პოვნაში. ამას დაახლოებით ერთი წუთი სჭირდება."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "დატოვეთ მიმოხილვა"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "შეიძლება მოგვიანებით"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "უკვე დავტოვე"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "დასვით კითხვა მხარდაჭერის ფორუმზე"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "რაღაც არ მუშაობს?"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "თქვენი ვალუტის კონვერტორი აქტიურია."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "ის დაემატა თქვენ მიერ არჩეულ ვიჯეტის არეში; გადაადგილება ან წაშლა შეგიძლიათ გარეგნობა → ვიჯეტები მენიუდან."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "თქვენი პარამეტრები შენახულია."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "დაამატეთ ვალუტის კონვერტორის ბლოკი ნებისმიერ გვერდზე ან ჩასვით ქვემოთ მოცემული შორტკოდი."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "ნახეთ თქვენი საიტი"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "ჩართეთ მცურავი ღილაკი ან აჩვენეთ პოსტების ქვემოთ „სად გამოჩნდება“-ში, ან დაამატეთ ბლოკი ნებისმიერ გვერდზე."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "დამალვა"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "აკლია ფუნქცია, რომელიც მჭირდება"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "არ ემთხვევა ჩემი საიტის დიზაინს"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "ვერ გავიგე როგორ დამემატებინა საიტზე"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "არ იმუშავა ან შეცდომა აჩვენა"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "მინდოდა მაღაზიის ფასების კონვერტაცია, არა კონვერტორის ჩვენება"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "დროებით ვთიშავ"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "სხვა მიზეზი"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "სანამ წახვალთ, გთხოვთ, გვაცნობოთ რატომ გათიშეთ ვიჯეტი?"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "ერთი დაწკაპება დაგვეხმარება პრობლემის გამოსწორებაში. არჩევითი ველია."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "გსურთ რამე დაამატოთ? (არასავალდებულო)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "რომელი ფუნქცია ან როგორი დიზაინი გსურთ?"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "გაგზავნისას გადაეცემა თქვენი პასუხი, პლაგინის დაყენების ხანგრძლივობა, იყო თუ არა კონვერტორი საიტზე, ასევე თქვენი პლაგინის, WordPress-ის და საიტის ენის ვერსიები Currency.Wiki-ს. საიტის მისამართი, ელფოსტა ან პირადი მონაცემები არ იგზავნება."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "გაგზავნა და დეაქტივაცია"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "გამოტოვება და დეაქტივაცია"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "გაუქმება"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "დეაქტივაცია..."
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "გმადლობთ Currency Converter Widget-ის გამოყენებისთვის"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "Beautiful currency converter widgets for WordPress"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "დაყენების გზამკვლევი"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "განვითარებული მშენებელი"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "ვიჯეტის სტილი"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "ვალუტები"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "ახალი"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "გრაფიკის პარამეტრები"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "გამოჩენა"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "გამოჩენის პარამეტრები"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "ნომრის ფორმატი"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "სტილი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "კომპაქტური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "მინი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "კვადრატული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "მაღალი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "შიგნით"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "მინი გრაფიკი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "მინი + გრაფიკი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "მრავალ-კონვერტორი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "მრავალ გაფართოებადი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "მრავალ ფიქსირებული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "გაცვლითი კურსები"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "გაცვლითი კურსები + კლასიკური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "ვალუტების გაცვლა - კომპაქტური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "კომპაქტური კურსები"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "კურსების მნახველი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "გრაფიკების ჩვენება"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "გრაფიკების ჩვენება - კომპაქტური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "კურსების მნახველი კომპაქტური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "ბრძოლა გვერდი + კლასიკური"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "ზომა"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "პატარა"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "საშუალო"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "დიდი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "მორგებული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "ნაგულისხმები"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "სიგანე (px)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "სიმაღლე (px)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "მორგებული ზომები"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "სიგანე (px)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "სიმაღლე (px)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "ვალუტის პარამეტრები"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "ვალუტა"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "ვალუტა"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "ნაგულისხმები რაოდენობა"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "ვალუტის არჩევის ჩაკეტვა"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "ვალუტების ჩაკეტვა (მომხმარებლები ვერ შეცვლიან)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "მომხმარებლების ვალუტების შეცვლის თავიდან აცილება"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "ვალუტების ჩვენება"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "წინასწარ განსაზღვრული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "საუკეთესო 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "საუკეთესო 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "საუკეთესო 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "ყველა ვალუტა"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "ყველა (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "ყველა"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "მაქს 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "კომბინირებული ვალუტები (კომით გაწვდილი)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "საუკეთესო 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "მაგ., EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "საუკეთესო 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "მაგ., USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "მორგებული"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "აირჩიეთ მაქსიმუმ 10 ვალუტა."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "ყველა"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "მაქს 10 ვალუტა Multi-Converter-ისთვის"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "ვალუტის ჩამონათვალის დამატება"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "ჩამონათვალის მენიუს ვალუტები"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "ვალუტები ხელმისაწვდომია \"+ ვალუტის დამატება\" ჩამონათვალში"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "ტოპ 3 (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "ყველაზე პოპულარული ვალუტები"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "ყველაზე პოპულარული ვალუტები: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "ვალუტების ძიება..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d ვალუტა ხელმისაწვდომია"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "აირჩიეთ მაქსიმუმ 10 ვალუტა."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "ვალუტის ჩამონათვალის დამატება"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "ვალუტები ხელმისაწვდომია \"+ ვალუტის დამატება\" ჩამონათვალში"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "საუკეთესო 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "ყველა (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "ტოპ 10 ვალუტა: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "ტოპ 20 ვალუტა, მათ შორის BRL, KRW, SGD, HKD, NZD და სხვა."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "ყველა 170+ ვალუტა ძიების ფუნქციონალით"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "ვალუტების მორგებული არჩევანი"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "ნაგულისხმევი პერიოდი"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "ჩამონათვალის მენიუს ვალუტები"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "პერიოდი"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "ყველაზე პოპულარული ვალუტები: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 დღე"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "გამოჩენა"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 დღე"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 დღე"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 დღე"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "თემა"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "მინიმალური"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "ბნელი"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "ავტომატური"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "ავტომატური (სისტემა)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "ავტომატური (ბრაუზერი)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "აქცენტი ფერი"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "ენა"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "მომხმარებლის ფერი"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "ვიჯეტის ენა"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "მდებარეობების ჩვენება"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "აირჩიეთ თქვენი საიტის ფერები. საზღვრები, რბილი ტექსტი და ღილაკის ტექსტი ავტომატურად შეირჩევა, რომ ყველაფერი წაკითხვადი იყოს."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "ფონი"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "ფერები თქვენი თემიდან"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "თქვენი თემიდან:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "ფონის არჩევისას ავტომატურად შეირჩევა შესაბამისი აქცენტი. აქცენტის შეცვლა შეგიძლიათ ზემოთ."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "ტექსტი"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "ავტომატური"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "ავტომატური რეჟიმი არჩევს მუქ ან თეთრ ტექსტს, რაც უკეთესად ჩანს თქვენს ფონზე."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "კუთხეები"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "კვადრატული"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "რბილი"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "მრგვალი"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "ძალიან მრგვალი"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "ფონტი"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "სუფთა sans-serif"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "Serif"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "მრგვალი"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "ჩემი საიტის ფონტი"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "გამოიყენება თქვენს გვერდებზე. ეს გადახედვა აჩვენებს sans-serif ფონტს."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "ჩრდილი"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "საზღვარი"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "გრადიენტი"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "გამოჩენის პარამეტრები"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "მდებარეობების დროშების ჩვენება"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "ლაბელების ჩვენება"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "ლაბელების ჩვენება (განმარტება/მიმართვა)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "მდებარეობების დროშების ზემოთ \\"განმარტება\\" და \\"მიმართვა\\" ლაბელების ჩვენება"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "შეცვლის ღილაკის ჩვენება"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "შეცვლის ღილაკის ჩვენება"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "ბრენდის ჩვენება"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "ბრენდის ჩვენება"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "კლიკაბელური ბრენდი"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "გააკეთეთ \\"Powered by Currency.Wiki\\" კლიკაბელური"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "შეაჩერეთ \\"Powered by Currency.Wiki\\" ბმული"
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "\"Powered by Currency.Wiki\" ყოველთვის გამოჩნდება. ამ პარამეტრის გამორთვა მხოლოდ დაწკაპებად ბმულს შლის."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "ვალუტის სიმბოლოს ჩვენება"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "ვალუტის სიმბოლოს ჩვენება ISO კოდის ნაცვლად"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "ვალუტის ჩვენების ფორმატი"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "ISO კოდი"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "სიმბოლო"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "აირჩიეთ, როგორ უნდა იყოს ვალუტები ნაჩვენები ვიჯეტში. ISO კოდები (USD, EUR) უნივერსალურია, ხოლო სიმბოლოები ($, €) მომხმარებლებისთვის უფრო ნაცნობი შეიძლება იყოს."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "შეაჩერეთ \"Powered by Currency.Wiki\" ბმული"
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "\"Powered by Currency.Wiki\" ყოველთვის გამოჩნდება. ამ პარამეტრის გამორთვა მხოლოდ დაწკაპებად ბმულს შლის."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "ნომრის ფორმატი"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "ავტომატური (ბრაუზერი)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "დეციმალური ადგილები"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (აშშ)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "გრაფიკის პარამეტრები"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "აშშ (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "პერიოდი"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (ევროპა)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "ევროპა (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (ფრანგული)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "ფრანგული (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (ინდური)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "ინდური (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "ვალუტის გარდამყვანი ვიჯეტის პარამეტრები"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "Beautiful currency converter widgets for WordPress"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "განვითარებული მშენებელი"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "დოკუმენტაცია"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "ვალუტის პარამეტრები"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "სწრაფი დაწყების წინასწარ განსაზღვრული პარამეტრები"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "მარტივი"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "მინიმალური"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "გვერდითი"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "მრავალვალუტიანი"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "გრაფიკი"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "ვალუტის არჩევანის დაბლოკვა"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "ვალუტის დროშების ჩვენება"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "ვალუტის ეტიკეტების ჩვენება"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "ბრენდინგის ბმულის გაწვდვა"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "პარამეტრების შენახვა"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "ცოცხალი წინასწარი ნახვა"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "სად გამოჩნდება"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "მცურავი ღილაკი ყველა გვერდზე"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "მრგვალი ღილაკი კუთხეში, რომელიც ხსნის კონვერტორს. იყენებს ზემოთ მითითებულ პარამეტრებს."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "ქვედა მარჯვენა"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "ქვედა მარცხენა"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "დაშორება ქვედა ნაწილიდან"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "დაშორება გვერდიდან"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "აწიეთ, თუ ფარავს ჩატის ღილაკს ან ქუქი-ბანერს."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "თქვენს გვერდებზე ღილაკის გადახედვა. დააწკაპეთ, რომ სცადოთ კონვერტორი."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "ყოველ ბლოგპოსტს ქვემოთ"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "პოსტები, სადაც კონვერტორი უკვე დამატებულია, გამოტოვებულია."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "მხოლოდ პოსტები"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "პოსტები და გვერდები"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "დაამატეთ ვიჯეტის არეში"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "ამატებს ერთხელ. შემდეგ შეგიძლიათ გადაადგილოთ ან წაშალოთ Appearance → Widgets-დან."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "აირჩიეთ ვიჯეტის არე"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "შენახვა"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "ერთ გვერდზე დასამატებლად გამოიყენეთ ქვემოთ მოცემული shortcode ან ბლოკი."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "შორტკოდი"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "კოპირება"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "კოპირებული!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "კოპირეთ ეს შორტკოდი და ჩასვით იგი ნებისმიერ პოსტში, გვერდზე ან ვიჯეტის არეში:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "თემის თავსებადობა:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "ზოგიერთი WordPress თემები შეიძლება შეუთავსებელი იყოს ვიჯეტის სკრიპტთან. თუ გაქვთ ჩვენების პრობლემები, სცადეთ iframe რეჟიმი:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "Iframe-ის შეზღუდვები:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "ჩამოსაშლელი მენიუები ვიჯეტის არეშია"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "გრძელი ვალუტის სიები შეიძლება მოითხოვდეს გადახვევას ვიჯეტის შიგნით"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "საუკეთესოა დაბლოკილი ვალუტის ჩვენებისთვის ან მაყურებლის სტილის ვიჯეტებისთვის"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "საუკეთესოა დაბლოკილი ვალუტების ან მაყურებლის სტილის ვიჯეტებისთვის"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "შორტკოდის მაგალითები"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "ბაზური:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "მოკლე ალტერნატივა:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "კომერციული ვალუტები:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "ბნელი თემის:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "მინი სტილი:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "გრაფიკით:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "Embed კოდი (გარე საიტები)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "არასამუშაო ვებსაიტებზე (HTML, Shopify, Wix და სხვა) ჩასმისთვის გამოიყენეთ ქვემოთ მოცემული კოდი:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "სკრიპტი (რეკომენდებულია)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Fallback)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "სკრიპტის ჩასმა (რეკომენდებულია)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "სრული ფუნქციონალური ვიჯეტი ჩამოსაშლელი მენიუებით, რომლებიც გარშემო არსებული შინაარსის წინ ჩნდება. საუკეთესო ინტერაქტიული ვალუტის არჩევისთვის."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe ჩასმა (Fallback ვარიანტი)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "გამოიყენეთ ეს, თუ სკრიპტის ჩასმა კონფლიქტებს იწვევს თქვენს ვებსაიტზე. მუშაობს იზოლირებულ სანდბოქსში."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "შეზღუდვები:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "გრძელი ვალუტის სია საჭიროებს ვიჯეტის შიგნით გადახვევას"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "საუკეთესოა დაბლოკილი ვალუტების ან მაყურებლის სტილის ვიჯეტებისთვის"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "გუტენბერგის ბლოკი"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "თქვენ ასევე შეგიძლიათ დაამატოთ ვიჯეტი გუტენბერგის ბლოკის რედაქტორის გამოყენებით:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "გახსენით ბლოკის რედაქტორი ნებისმიერ პოსტში ან გვერდზე"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "დააწკაპუნეთ + ღილაკზე ახალი ბლოკის დასამატებლად"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
-msgstr "ძებნა \\"ვალუტის კონვერტორი\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
+msgstr "ძებნა \"ვალუტის კონვერტორი\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "კონფიგურაცია ვიჯეტის ბლოკის პარამეტრების გვერდზე"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "ჭირდებათ დახმარება?"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "მოინახულეთ ჩვენი დოკუმენტაცია ან დაუკავშირდით მხარდაჭერას დახმარებისთვის."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "გადახედეთ დოკუმენტაციას"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "გიყვართ ვალუტის კონვერტორის ვიჯეტი?"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "თქვენი გამოხმაურება დაგვეხმარება გაუმჯობესებაში! ეს მხოლოდ რამდენიმე წამი სჭირდება."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "შეფასება ახლა"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "შესაძლოა მოგვიანებით"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "გაუქმება"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "დახმარება და მხარდაჭერა"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "მიიღეთ დახმარება Currency Kit-თან"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "გაიგეთ როგორ უნდა გამოიყენოთ Currency Kit, რომ დაამატოთ ლამაზი ვალუტის კონვერტორის ვიჯეტები თქვენს WordPress საიტზე."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "გამოიყენეთ <strong>[currencywiki_converter]</strong> shortcode ვიჯეტების დამატებისთვის პოსტებსა და გვერდებზე"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "დახმარება ვიჯეტის სტილის, თემის და ფერების მორგებაში Dashboard-დან"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "გამოიყენეთ Currency Kit ბლოკი Gutenberg რედაქტორში ვიზუალური რედაქტირებისთვის"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "კოპირება ჩასაწერი კოდის გამოყენებისთვის გარე ვებსაიტებზე"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "ხშირად დასმული კითხვები"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "როგორ უნდა დავამატო ვალუტის კონვერტორი ჩემს გვერდზე?"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "გამოიყენეთ shortcode [currencywiki_converter] ან დაამატეთ Currency Kit ბლოკი Gutenberg რედაქტორში."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "შეგიძლია ვიჯეტის ფერები მორგო?"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "დიახ! გადადით Currency Kit → Dashboard და აირჩიეთ თქვენი სასურველი აქცენტური ფერი ფერის პალეტიდან."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "რამდენად ხშირად განახლდება გაცვლითი კურსები?"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "გაცვლითი კურსები განახლდება რეალურ დროში Currency.Wiki API-დან."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "ჭირდებათ მეტი დახმარება?"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "კონტაქტი ჩვენს მხარდაჭერის გუნდთან ან ეწვიეთ ჩვენს დოკუმენტაციას მეტი ინფორმაციისთვის."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "მიიღეთ მხარდაჭერა"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "აჩვენეთ ვალუტის კონვერტორი თქვენს გვერდის გვერდზე. (Legacy V2 ვიჯეტი - განიხილეთ Gutenberg ბლოკის გამოყენება)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "ვალუტის კონვერტორის ვიჯეტი (Legacy)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "Legacy ვიჯეტი"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "ეს არის Legacy V2 ვიჯეტი. მეტი ფუნქციების და უკეთესი მორგებისათვის, გამოიყენეთ ახალი ვალუტის კონვერტორის ბლოკი Gutenberg რედაქტორში."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "სათაური:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "ვალუტიდან:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "ვალუტამდე:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "გადაწყვეტილებები"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "თანხა"
-
-#: Widget Frontend
-msgid "From"
-msgstr "დან"
-
-#: Widget Frontend
-msgid "To"
-msgstr "მდე"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "შედეგი"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "ვალუტების გაცვლა"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "ძალადობს Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ დაამატეთ ვალუტა"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count :max ვალუტიდან"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "ბოლო განახლება:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7 დღე"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14 დღე"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30 დღე"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90 დღე"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "პოპულარული"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "ვალუტის ძებნა..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "წაშლა"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "ინგლისური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "ესპანური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "ფრანგული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "გერმანული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "იტალიური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "პორტუგალიური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "პორტუგალიური (ბრაზილია)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "რუსული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "იაპონური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "ჩინური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "ჩინური (მარტივი)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "ჩინური (ტრადიციული)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "არაბული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "ჰინდი"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "ბენგალური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "კორეული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "ნიდერლანდური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "პოლონური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "თურქული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "ვიეტნამური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "თაიური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "ინდონეზიური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "მალაიური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "უკრაინული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "ჩეხური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "ბერძნული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "ებრაული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "უნგრული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "რომანული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "შვედური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "დანიური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "ფინური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "ნორვეგიული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "სლოვაკური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "ბულგარიული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "ხორვატული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "სერბული"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "სლოვენური"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "ფილიპინური"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "აფრიკანური"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "ამჰარული"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "ბოსნიური"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "ბირმული"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "ესტონური"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "ქართული"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "ისლანდიური"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "ირლანდიური"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "ყაზახური"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "ხმერული"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "ლატვიური"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "ლიტვური"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "მალტური"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "მონღოლური"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "ნეპალური"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "პერსული"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "სინჰალური"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "სუაჰილი"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "ტამილური"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "ტელუგუ"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "ურduu"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "უზბეკური"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "არმენიული"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "ცოცხალი წინასწარი ნახვა"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "ყველა ვიჯეტის სტილი — ცოცხალი გადახედვა"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "ყველა სტილი ცოცხალი კურსებით, რომლებიც ახლდება პირდაპირ თქვენს ბრაუზერში. თითოეულ გადახედვაში გამოყენებულია სხვადასხვა აქცენტური ფერი, რათა ნახოთ, როგორ გამოიყურება ნებისმიერი ფერი — აირჩიეთ თქვენი საკუთარი ზემოთ Appearance-ში."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "ეს ტექსტის ფერი შეიძლება რთულად წასაკითხი იყოს ამ ფონზე."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "აქცენტი ახლოსაა ფონთან, ამიტომ შედეგები იყენებს ტექსტის ფერს."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "ლურჯი"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "მწვანე"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "ლილა"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "წითელი"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "მწვანე"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "ნარინჯისფერი"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "წითელი"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "ვარდისფერი"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "ქვისფერი"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "ვარდისფერი"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "დააყენეთ თქვენი ვალუტის კონვერტორი"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "დააყენეთ თქვენი კონვერტორი სამ ნაბიჯში"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "დაყენების პროგრესი"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "სტილი"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "გარეგნობა"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "აირჩიეთ სტილი"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "ეს შეგიძლიათ ნებისმიერ დროს შეცვალოთ. ცოცხალი გადახედვა აჩვენებს თქვენს არჩევანს რეალური კურსებით."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "შეათავსეთ თქვენს საიტთან"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "დაემორჩილოს ვიზიტორის მოწყობილობას"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "აქცენტური ფერი"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "პირველი ფერები მოდის თქვენი თემიდან."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "გადაიყვანეთ ვალუტა"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "მიმიღე ვალუტა"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "ვიზიტორებს მაინც შეუძლიათ აირჩიონ 170+ ვალუტიდან ნებისმიერი. მეტი პარამეტრი (ენა, რიცხვის ფორმატი, გრაფიკის პერიოდი) ხელმისაწვდომია პარამეტრების გვერდზე."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "სად უნდა გამოჩნდეს?"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "აირჩიეთ ერთი ან მეტი. შეგიძლიათ მოგვიანებით გამორთოთ ეს პარამეტრების გვერდზე."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "პატარა მრგვალი ღილაკი კუთხეში. ვიზიტორი დააწკაპებს მას კონვერტორის გასახსნელად."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "ნაჩვენებია პოსტის ტექსტის ბოლოს. პოსტები, სადაც კონვერტორი უკვე დამატებულია, გამოტოვებულია."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "ვიჯეტის არეში"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "ამატებს ერთხელ თქვენს არჩეულ არეში, მაგალითად გვერდის გვერდზე ან ფუტერში."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "ვიჯეტის არე"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "არ დაამატოთ ვიჯეტის არეში"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "კონკრეტულ გვერდზე"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "რედაქტორში დაამატეთ “Currency Converter” ბლოკი ან ჩასვით ეს shortcode:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "გამოტოვეთ დაყენება"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "უკან"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "შემდეგი"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "დასრულება"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "ცოცხალი გადახედვა"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "ვიჯეტის გადახედვა"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "გიყვართ ვალუტის კონვერტორის ვიჯეტი?"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "თქვენი გამოხმაურება დაგვეხმარება გაუმჯობესებაში! ეს მხოლოდ რამდენიმე წამი სჭირდება."
+
+#~ msgid "Rate Now"
+#~ msgstr "შეფასება ახლა"
+
+#~ msgid "Maybe Later"
+#~ msgstr "შესაძლოა მოგვიანებით"
+
+#~ msgid "Dismiss"
+#~ msgstr "გაუქმება"
+
+#~ msgid "Compact"
+#~ msgstr "კომპაქტური"
+
+#~ msgid "Mini"
+#~ msgstr "მინი"
+
+#~ msgid "Tall"
+#~ msgstr "მაღალი"
+
+#~ msgid "Inline"
+#~ msgstr "შიგნით"
+
+#~ msgid "Mini Chart"
+#~ msgstr "მინი გრაფიკი"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "მინი + გრაფიკი"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "მრავალ-კონვერტორი"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "მრავალ გაფართოებადი"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "მრავალ ფიქსირებული"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "გაცვლითი კურსები"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "გაცვლითი კურსები + კლასიკური"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "ვალუტების გაცვლა - კომპაქტური"
+
+#~ msgid "Rates Compact"
+#~ msgstr "კომპაქტური კურსები"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "კურსების მნახველი"
+
+#~ msgid "Display Charts"
+#~ msgstr "გრაფიკების ჩვენება"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "გრაფიკების ჩვენება - კომპაქტური"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "კურსების მნახველი კომპაქტური"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "ბრძოლა გვერდი + კლასიკური"
+
+#~ msgid "Small"
+#~ msgstr "პატარა"
+
+#~ msgid "Medium"
+#~ msgstr "საშუალო"
+
+#~ msgid "Large"
+#~ msgstr "დიდი"
+
+#~ msgid "Default"
+#~ msgstr "ნაგულისხმები"
+
+#~ msgid "All Currencies"
+#~ msgstr "ყველა ვალუტა"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "მაქს 10 ვალუტა Multi-Converter-ისთვის"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "ტოპ 3 (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "ავტომატური (სისტემა)"
+
+#~ msgid "Show Branding"
+#~ msgstr "ბრენდის ჩვენება"
+
+#~ msgid "Show branding"
+#~ msgstr "ბრენდის ჩვენება"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (აშშ)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "აშშ (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (ევროპა)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "ევროპა (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (ფრანგული)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "ფრანგული (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (ინდური)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "ინდური (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "ვალუტის გარდამყვანი ვიჯეტის პარამეტრები"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "სწრაფი დაწყების წინასწარ განსაზღვრული პარამეტრები"
+
+#~ msgid "Simple"
+#~ msgstr "მარტივი"
+
+#~ msgid "Minimal"
+#~ msgstr "მინიმალური"
+
+#~ msgid "Sidebar"
+#~ msgstr "გვერდითი"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "მრავალვალუტიანი"
+
+#~ msgid "Chart"
+#~ msgstr "გრაფიკი"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "ვალუტის არჩევანის დაბლოკვა"
+
+#~ msgid "Show currency flags"
+#~ msgstr "ვალუტის დროშების ჩვენება"
+
+#~ msgid "Show currency labels"
+#~ msgstr "ვალუტის ეტიკეტების ჩვენება"
+
+#~ msgid "Enable branding link"
+#~ msgstr "ბრენდინგის ბმულის გაწვდვა"
+
+#~ msgid "Amount"
+#~ msgstr "თანხა"
+
+#~ msgid "From"
+#~ msgstr "დან"
+
+#~ msgid "To"
+#~ msgstr "მდე"
+
+#~ msgid "Result"
+#~ msgstr "შედეგი"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "ვალუტების გაცვლა"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "ძალადობს Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ დაამატეთ ვალუტა"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count :max ვალუტიდან"
+
+#~ msgid "Last updated:"
+#~ msgstr "ბოლო განახლება:"
+
+#~ msgid "7D"
+#~ msgstr "7 დღე"
+
+#~ msgid "14D"
+#~ msgstr "14 დღე"
+
+#~ msgid "30D"
+#~ msgstr "30 დღე"
+
+#~ msgid "90D"
+#~ msgstr "90 დღე"
+
+#~ msgid "POPULAR"
+#~ msgstr "პოპულარული"
+
+#~ msgid "Search currency..."
+#~ msgstr "ვალუტის ძებნა..."
+
+#~ msgid "Remove"
+#~ msgstr "წაშლა"
+
+#~ msgid "English"
+#~ msgstr "ინგლისური"
+
+#~ msgid "Spanish"
+#~ msgstr "ესპანური"
+
+#~ msgid "French"
+#~ msgstr "ფრანგული"
+
+#~ msgid "German"
+#~ msgstr "გერმანული"
+
+#~ msgid "Italian"
+#~ msgstr "იტალიური"
+
+#~ msgid "Portuguese"
+#~ msgstr "პორტუგალიური"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "პორტუგალიური (ბრაზილია)"
+
+#~ msgid "Russian"
+#~ msgstr "რუსული"
+
+#~ msgid "Japanese"
+#~ msgstr "იაპონური"
+
+#~ msgid "Chinese"
+#~ msgstr "ჩინური"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "ჩინური (მარტივი)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "ჩინური (ტრადიციული)"
+
+#~ msgid "Arabic"
+#~ msgstr "არაბული"
+
+#~ msgid "Hindi"
+#~ msgstr "ჰინდი"
+
+#~ msgid "Bengali"
+#~ msgstr "ბენგალური"
+
+#~ msgid "Korean"
+#~ msgstr "კორეული"
+
+#~ msgid "Dutch"
+#~ msgstr "ნიდერლანდური"
+
+#~ msgid "Polish"
+#~ msgstr "პოლონური"
+
+#~ msgid "Turkish"
+#~ msgstr "თურქული"
+
+#~ msgid "Vietnamese"
+#~ msgstr "ვიეტნამური"
+
+#~ msgid "Thai"
+#~ msgstr "თაიური"
+
+#~ msgid "Indonesian"
+#~ msgstr "ინდონეზიური"
+
+#~ msgid "Malay"
+#~ msgstr "მალაიური"
+
+#~ msgid "Ukrainian"
+#~ msgstr "უკრაინული"
+
+#~ msgid "Czech"
+#~ msgstr "ჩეხური"
+
+#~ msgid "Greek"
+#~ msgstr "ბერძნული"
+
+#~ msgid "Hebrew"
+#~ msgstr "ებრაული"
+
+#~ msgid "Hungarian"
+#~ msgstr "უნგრული"
+
+#~ msgid "Romanian"
+#~ msgstr "რომანული"
+
+#~ msgid "Swedish"
+#~ msgstr "შვედური"
+
+#~ msgid "Danish"
+#~ msgstr "დანიური"
+
+#~ msgid "Norwegian"
+#~ msgstr "ნორვეგიული"
+
+#~ msgid "Slovak"
+#~ msgstr "სლოვაკური"
+
+#~ msgid "Bulgarian"
+#~ msgstr "ბულგარიული"
+
+#~ msgid "Croatian"
+#~ msgstr "ხორვატული"
+
+#~ msgid "Serbian"
+#~ msgstr "სერბული"
+
+#~ msgid "Slovenian"
+#~ msgstr "სლოვენური"
+
+#~ msgid "Filipino"
+#~ msgstr "ფილიპინური"
+
+#~ msgid "Afrikaans"
+#~ msgstr "აფრიკანური"
+
+#~ msgid "Amharic"
+#~ msgstr "ამჰარული"
+
+#~ msgid "Bosnian"
+#~ msgstr "ბოსნიური"
+
+#~ msgid "Burmese"
+#~ msgstr "ბირმული"
+
+#~ msgid "Estonian"
+#~ msgstr "ესტონური"
+
+#~ msgid "Georgian"
+#~ msgstr "ქართული"
+
+#~ msgid "Icelandic"
+#~ msgstr "ისლანდიური"
+
+#~ msgid "Irish"
+#~ msgstr "ირლანდიური"
+
+#~ msgid "Kazakh"
+#~ msgstr "ყაზახური"
+
+#~ msgid "Khmer"
+#~ msgstr "ხმერული"
+
+#~ msgid "Latvian"
+#~ msgstr "ლატვიური"
+
+#~ msgid "Lithuanian"
+#~ msgstr "ლიტვური"
+
+#~ msgid "Maltese"
+#~ msgstr "მალტური"
+
+#~ msgid "Mongolian"
+#~ msgstr "მონღოლური"
+
+#~ msgid "Nepali"
+#~ msgstr "ნეპალური"
+
+#~ msgid "Persian"
+#~ msgstr "პერსული"
+
+#~ msgid "Sinhala"
+#~ msgstr "სინჰალური"
+
+#~ msgid "Swahili"
+#~ msgstr "სუაჰილი"
+
+#~ msgid "Tamil"
+#~ msgstr "ტამილური"
+
+#~ msgid "Telugu"
+#~ msgstr "ტელუგუ"
+
+#~ msgid "Urdu"
+#~ msgstr "ურduu"
+
+#~ msgid "Uzbek"
+#~ msgstr "უზბეკური"
+
+#~ msgid "Armenian"
+#~ msgstr "არმენიული"

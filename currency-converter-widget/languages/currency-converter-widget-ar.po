@@ -1,1192 +1,1514 @@
-# Arabic translation for Currency Converter Widget
-# Copyright (C) 2024 Currency Wiki
-# This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Currency Converter Widget 4.0.0\n"
-"Report-Msgid-Bugs-To: https://currency.wiki/contact\n"
-"POT-Creation-Date: 2024-12-07 00:00:00+00:00\n"
-"PO-Revision-Date: 2025-12-08 23:52+0000\n"
-"Last-Translator: OpenAI GPT-4\n"
-"Language-Team: Arabic\n"
-"Language: ar\n"
-"MIME-Version: 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
+"POT-Creation-Date: 2026-11-30 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#. Plugin Name
+#: assets/js/block-editor.js:435
+msgid "7 Days"
+msgstr "7 أيام"
+
+#: assets/js/block-editor.js:436
+msgid "14 Days"
+msgstr "14 يومًا"
+
+#: assets/js/block-editor.js:437
+msgid "30 Days"
+msgstr "30 يومًا"
+
+#: assets/js/block-editor.js:438
+msgid "90 Days"
+msgstr "90 يومًا"
+
+#: assets/js/block-editor.js:565
+msgid "Currency Converter"
+msgstr "محول العملات"
+
+#: assets/js/block-editor.js:566
+msgid "Display a currency converter widget with live exchange rates."
+msgstr "عرض ويدجت محول العملات مع أسعار صرف حية."
+
+#: assets/js/block-editor.js:570
+msgid "currency"
+msgstr "عملة"
+
+#: assets/js/block-editor.js:571
+msgid "converter"
+msgstr "محول"
+
+#: assets/js/block-editor.js:572
+msgid "exchange"
+msgstr "صرف"
+
+#: assets/js/block-editor.js:573
+msgid "rates"
+msgstr "أسعار"
+
+#: assets/js/block-editor.js:574
+msgid "money"
+msgstr "مال"
+
+#: assets/js/block-editor.js:766
+msgid "Currencies"
+msgstr "العملات"
+
+#: assets/js/block-editor.js:792
+msgid "Lock Currency Selection"
+msgstr "قفل اختيار العملة"
+
+#: assets/js/block-editor.js:793
+msgid "Prevent users from changing currencies"
+msgstr "منع المستخدمين من تغيير العملات"
+
+#: assets/js/block-editor.js:804 assets/js/block-editor.js:847
+msgid "Preset"
+msgstr "إعداد مسبق"
+
+#: assets/js/block-editor.js:822 assets/js/block-editor.js:862
+msgid "Custom Currencies (comma-separated)"
+msgstr "عملات مخصصة (مفصولة بفواصل)"
+
+#: assets/js/block-editor.js:823
+msgid "e.g., EUR,GBP,JPY,CAD"
+msgstr "مثل: EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:863
+msgid "e.g., USD,EUR,GBP,JPY,CAD"
+msgstr "مثل: USD,EUR,GBP,JPY,CAD"
+
+#: assets/js/block-editor.js:876
+msgid "Default Period"
+msgstr "الفترة الافتراضية"
+
+#: assets/js/block-editor.js:889
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "عند اختيار خلفية، يتم اختيار لون إبراز متناسق معها تلقائيًا. يمكنك تغيير لون الإبراز أدناه."
+
+#: assets/js/block-editor.js:911
+msgid "Clear it to pick dark or white text automatically."
+msgstr "قم بمسحه لاختيار نص داكن أو أبيض تلقائيًا."
+
+#: assets/js/block-editor.js:984
+msgid "Language"
+msgstr "اللغة"
+
+#: assets/js/block-editor.js:996
+msgid "Show Flags"
+msgstr "عرض الأعلام"
+
+#: assets/js/block-editor.js:1004
+msgid "Show Labels"
+msgstr "عرض التسميات"
+
+#: assets/js/block-editor.js:1005
+msgid "Show \"From\" and \"To\" labels above currency dropdowns"
+msgstr "عرض تسميات \"من\" و\"إلى\" فوق قوائم العملات"
+
+#: assets/js/block-editor.js:1013
+msgid "Show Swap Button"
+msgstr "عرض زر التبديل"
+
+#: assets/js/block-editor.js:1021
+msgid "Clickable Branding"
+msgstr "علامة تجارية قابلة للنقر"
+
+#: assets/js/block-editor.js:1022
+msgid "Make \"Powered by Currency.Wiki\" clickable"
+msgstr "اجعل \"مدعوم بواسطة Currency.Wiki\" قابلاً للنقر"
+
+#: assets/js/block-editor.js:1030
+msgid "Show Currency Symbol"
+msgstr "عرض رمز العملة"
+
+#: assets/js/block-editor.js:1031
+msgid "Display currency symbol instead of ISO code"
+msgstr "عرض رمز العملة بدلاً من رمز ISO"
+
+#. Description of the plugin
+#: currency-converter-widget.php
+msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki"
+msgstr "أضف ويدجت محول عملات جميل وقابل للتخصيص إلى موقع ووردبريس الخاص بك. أسعار صرف حية، 16 نمط ويدجت، أكثر من 170 عملة. مدعوم من Currency.Wiki"
+
+#. Plugin Name of the plugin
 #: currency-converter-widget.php
 msgid "Currency Converter Widget"
 msgstr "ويدجت محول العملات"
 
-#: currency-converter-widget.php
-msgid "Settings"
-msgstr "الإعدادات"
-
-#. Plugin Description
-#: currency-converter-widget.php
-msgid "Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 11 widget styles, 170+ currencies. Powered by Currency.Wiki"
-msgstr "أضف ويدجت محول عملات جميل وقابل للتخصيص إلى موقع ووردبريس الخاص بك. أسعار صرف حية، 11 نمط ويدجت، أكثر من 170 عملة. مدعوم من Currency.Wiki"
-
-#: currency-converter-widget.php
+#: currency-converter-widget.php:679 currency-converter-widget.php:680
 msgid "Currency Kit"
 msgstr "مجموعة العملات"
 
-#: assets/js/block-editor.js
-msgid "Currency Converter"
+#: currency-converter-widget.php:707
+msgid "Help & Support"
+msgstr "المساعدة والدعم"
+
+#: currency-converter-widget.php:708
+msgid "Get help with Currency Kit"
+msgstr "احصل على المساعدة مع Currency Kit"
+
+#: currency-converter-widget.php:716 templates/admin-page.php:229
+msgid "Documentation"
+msgstr "التوثيق"
+
+#: currency-converter-widget.php:719
+msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
+msgstr "تعلم كيفية استخدام Currency Kit لإضافة أدوات تحويل العملات الجميلة إلى موقع WordPress الخاص بك."
+
+#: currency-converter-widget.php:721
+msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
+msgstr "استخدم الشيفرة القصيرة <strong>[currencywiki_converter]</strong> لإضافة الأدوات إلى المشاركات والصفحات"
+
+#: currency-converter-widget.php:722
+msgid "Customize the widget style, theme, and colors from the Dashboard"
+msgstr "خصص نمط الأداة، والثيم، والألوان من لوحة التحكم"
+
+#: currency-converter-widget.php:723
+msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
+msgstr "استخدم كتلة Currency Kit في محرر Gutenberg للتحرير المرئي"
+
+#: currency-converter-widget.php:724
+msgid "Copy the embed code to use on external websites"
+msgstr "انسخ كود التضمين لاستخدامه على المواقع الخارجية"
+
+#: currency-converter-widget.php:731
+msgid "Frequently Asked Questions"
+msgstr "الأسئلة الشائعة"
+
+#: currency-converter-widget.php:735
+msgid "How do I add a currency converter to my page?"
+msgstr "كيف أضيف محول عملات إلى صفحتي؟"
+
+#: currency-converter-widget.php:736
+msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
+msgstr "استخدم الشيفرة القصيرة [currencywiki_converter] أو أضف كتلة Currency Kit في محرر Gutenberg."
+
+#: currency-converter-widget.php:739
+msgid "Can I customize the widget colors?"
+msgstr "هل يمكنني تخصيص ألوان الأداة؟"
+
+#: currency-converter-widget.php:740
+msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
+msgstr "نعم! انتقل إلى Currency Kit → لوحة التحكم واختر لونك المفضل من لوحة الألوان."
+
+#: currency-converter-widget.php:743
+msgid "How often are exchange rates updated?"
+msgstr "كم مرة يتم تحديث أسعار الصرف؟"
+
+#: currency-converter-widget.php:744
+msgid "Exchange rates are updated in real-time from Currency.Wiki API."
+msgstr "يتم تحديث أسعار الصرف في الوقت الحقيقي من واجهة برمجة تطبيقات Currency.Wiki."
+
+#: currency-converter-widget.php:754
+msgid "Need More Help?"
+msgstr "هل تحتاج إلى مزيد من المساعدة؟"
+
+#: currency-converter-widget.php:755
+msgid "Contact our support team or visit our documentation for more information."
+msgstr "اتصل بفريق الدعم لدينا أو قم بزيارة الوثائق الخاصة بنا لمزيد من المعلومات."
+
+#: currency-converter-widget.php:756
+msgid "Get Support"
+msgstr "احصل على الدعم"
+
+#: currency-converter-widget.php:837
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: currency-converter-widget.php:1308
+msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
+msgstr "عرض محول العملات في الشريط الجانبي الخاص بك. (أداة قديمة V2 - يُفضل استخدام كتلة Gutenberg بدلاً من ذلك)"
+
+#: currency-converter-widget.php:1312
+msgid "Currency Converter Widget (Legacy)"
+msgstr "أداة محول العملات (قديمة)"
+
+#: currency-converter-widget.php:1391
+msgid "Legacy Widget"
+msgstr "الأداة القديمة"
+
+#: currency-converter-widget.php:1392
+msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
+msgstr "هذه أداة قديمة V2. للحصول على المزيد من الميزات وتخصيص أفضل، استخدم كتلة محول العملات الجديدة في محرر Gutenberg."
+
+#: currency-converter-widget.php:1396
+msgid "Title:"
+msgstr "العنوان:"
+
+#: currency-converter-widget.php:1406
+msgid "From Currency:"
+msgstr "من العملة:"
+
+#: currency-converter-widget.php:1417
+msgid "To Currency:"
+msgstr "إلى العملة:"
+
+#: currency-converter-widget.php:1428
+msgid "Advanced Settings"
+msgstr "الإعدادات المتقدمة"
+
+#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+msgid "Currency converter"
 msgstr "محول العملات"
 
-#: assets/js/block-editor.js
-msgid "Display a currency converter widget with live exchange rates."
-msgstr "عرض ويدجت محول العملات مع أسعار صرف حية."
+#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
+#: templates/admin-page.php:909
+msgid "Close currency converter"
+msgstr "إغلاق محول العملات"
 
-#. Block keywords for search
-#: assets/js/block-editor.js
-msgid "currency"
-msgstr "عملة"
+#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+msgid "Open currency converter"
+msgstr "فتح محول العملات"
 
-#: assets/js/block-editor.js
-msgid "converter"
-msgstr "محول"
+#: includes/class-cwc-onboarding.php:274
+msgid "Copied"
+msgstr "تم النسخ"
 
-#: assets/js/block-editor.js
-msgid "exchange"
-msgstr "صرف"
+#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
+#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+msgid "Copy"
+msgstr "نسخ"
 
-#: assets/js/block-editor.js
-msgid "rates"
-msgstr "أسعار"
+#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
+#: includes/class-cwc-onboarding.php:558
+msgid "You do not have permission to do this."
+msgstr "ليست لديك صلاحية للقيام بذلك."
 
-#: assets/js/block-editor.js
-msgid "money"
-msgstr "مال"
+#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+msgid "Your currency converter isn’t on your site yet."
+msgstr "محول العملات الخاص بك غير ظاهر على موقعك بعد."
 
-#. Panel Titles
-#: assets/js/block-editor.js templates/admin-page.php
+#: includes/class-cwc-onboarding.php:585
+msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
+msgstr "أضفه بنقرة واحدة: زر عائم في كل صفحة، أسفل منشورات مدونتك، أو في الشريط الجانبي."
+
+#: includes/class-cwc-onboarding.php:587
+msgid "Choose where it appears"
+msgstr "اختر مكان ظهوره"
+
+#: includes/class-cwc-onboarding.php:588
+msgid "I’ll add it myself"
+msgstr "سأقوم بإضافته بنفسي"
+
+#: includes/class-cwc-onboarding.php:666
+msgid "You are not allowed to do that."
+msgstr "غير مسموح لك بالقيام بذلك."
+
+#: includes/class-cwc-onboarding.php:686
+msgid "Thanks for using Currency Converter Widget."
+msgstr "شكرًا لاستخدامك Currency Converter Widget."
+
+#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
+msgstr "إذا كان مفيدًا في موقعك، مراجعة قصيرة على WordPress.org تساعد أصحاب المواقع الآخرين في العثور عليه. يستغرق الأمر دقيقة تقريبًا."
+
+#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+msgid "Leave a review"
+msgstr "اترك مراجعة"
+
+#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: templates/admin-page.php:192
+msgid "Maybe later"
+msgstr "ربما لاحقًا"
+
+#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+msgid "I already did"
+msgstr "لقد قمت بذلك بالفعل"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Ask on the support forum"
+msgstr "اسأل في منتدى الدعم"
+
+#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+msgid "Something not working?"
+msgstr "هل هناك شيء لا يعمل؟"
+
+#: includes/class-cwc-onboarding.php:712
+msgid "Your currency converter is live."
+msgstr "محول العملات الخاص بك يعمل الآن."
+
+#: includes/class-cwc-onboarding.php:714
+msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
+msgstr "تمت إضافته إلى منطقة الأدوات التي اخترتها؛ يمكنك نقله أو إزالته من المظهر ← الأدوات."
+
+#: includes/class-cwc-onboarding.php:717
+msgid "Your settings are saved."
+msgstr "تم حفظ إعداداتك."
+
+#: includes/class-cwc-onboarding.php:718
+msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
+msgstr "أضف كتلة محول العملات إلى أي صفحة، أو الصق الشيفرة القصيرة الموضحة أدناه."
+
+#: includes/class-cwc-onboarding.php:722
+msgid "View your site"
+msgstr "عرض موقعك"
+
+#: includes/class-cwc-onboarding.php:737
+msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
+msgstr "فعّل زرًا عائمًا أو اعرضه أسفل منشوراتك من خيار \"مكان الظهور\" أدناه، أو أضف الكتلة إلى أي صفحة."
+
+#: includes/class-cwc-onboarding.php:739
+msgid "Hide"
+msgstr "إخفاء"
+
+#: includes/class-cwc-onboarding.php:750
+msgid "It’s missing a feature I need"
+msgstr "يفتقد ميزة أحتاجها"
+
+#: includes/class-cwc-onboarding.php:751
+msgid "It doesn’t match my site’s design"
+msgstr "لا يتناسب مع تصميم موقعي"
+
+#: includes/class-cwc-onboarding.php:752
+msgid "I couldn’t work out how to add it to my site"
+msgstr "لم أتمكن من معرفة كيفية إضافته إلى موقعي"
+
+#: includes/class-cwc-onboarding.php:753
+msgid "It didn’t work or showed an error"
+msgstr "لم يعمل أو ظهر به خطأ"
+
+#: includes/class-cwc-onboarding.php:754
+msgid "I wanted to convert my store’s prices, not show a converter"
+msgstr "أردت تحويل أسعار متجري، وليس عرض محول"
+
+#: includes/class-cwc-onboarding.php:755
+msgid "I’m only deactivating it for a while"
+msgstr "سأقوم بإيقافه مؤقتًا فقط"
+
+#: includes/class-cwc-onboarding.php:756
+msgid "Something else"
+msgstr "سبب آخر"
+
+#: includes/class-cwc-onboarding.php:772
+msgid "Before you go, what made you deactivate it?"
+msgstr "قبل المغادرة، ما الذي دفعك لتعطيله؟"
+
+#: includes/class-cwc-onboarding.php:773
+msgid "One click helps us fix what matters. This is optional."
+msgstr "نقرة واحدة تساعدنا في إصلاح ما يهم. هذا اختياري."
+
+#: includes/class-cwc-onboarding.php:774
+msgid "Anything you’d like to add? (optional)"
+msgstr "هل ترغب في إضافة شيء؟ (اختياري)"
+
+#: includes/class-cwc-onboarding.php:775
+msgid "Which feature, or what should it look like?"
+msgstr "أي ميزة تقصد، أو كيف يجب أن يبدو؟"
+
+#: includes/class-cwc-onboarding.php:776
+msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
+msgstr "عند الإرسال، تتم مشاركة إجابتك، ومدة تثبيت الإضافة، وما إذا كان المحول ظاهرًا في موقعك، وإصدارات الإضافة وWordPress ولغة الموقع مع Currency.Wiki. لا يتم مشاركة عنوان الموقع أو البريد الإلكتروني أو أي بيانات شخصية."
+
+#: includes/class-cwc-onboarding.php:777
+msgid "Send and deactivate"
+msgstr "إرسال وتعطيل"
+
+#: includes/class-cwc-onboarding.php:778
+msgid "Skip and deactivate"
+msgstr "تخطي وتعطيل"
+
+#: includes/class-cwc-onboarding.php:779
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: includes/class-cwc-onboarding.php:780
+msgid "Deactivating…"
+msgstr "جارٍ التعطيل…"
+
+#: templates/admin-page.php:188
+msgid "Thanks for using Currency Converter Widget"
+msgstr "شكرًا لاستخدامك Currency Converter Widget"
+
+#: templates/admin-page.php:215
+msgid "Beautiful currency converter widgets for WordPress"
+msgstr "أدوات تحويل العملات الجميلة لووردبريس"
+
+#: templates/admin-page.php:221
+msgid "Setup guide"
+msgstr "دليل الإعداد"
+
+#: templates/admin-page.php:225
+msgid "Advanced Builder"
+msgstr "الباني المتقدم"
+
+#: templates/admin-page.php:246
 msgid "Widget Style"
 msgstr "نمط الويدجت"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies"
-msgstr "العملات"
+#: templates/admin-page.php:254
+msgid "New"
+msgstr "جديد"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chart Settings"
-msgstr "إعدادات الرسم البياني"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Appearance"
-msgstr "المظهر"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Options"
-msgstr "خيارات العرض"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Number Format"
-msgstr "تنسيق الرقم"
-
-#. Style Labels
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Style"
-msgstr "نمط"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Compact"
-msgstr "مضغوط"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini"
-msgstr "صغير"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Square"
-msgstr "مربع"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall"
-msgstr "طويل"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Inline"
-msgstr "متداخل"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini Chart"
-msgstr "رسم بياني صغير"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Mini + Chart"
-msgstr "صغير + رسم بياني"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi-Converter"
-msgstr "محول متعدد"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Expandable"
-msgstr "قابل للتوسيع المتعدد"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Multi Fixed"
-msgstr "ثابت متعدد"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates"
-msgstr "أسعار الصرف"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates + Classic"
-msgstr "أسعار الصرف + كلاسيكي"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Exchange Rates - Compact"
-msgstr "أسعار الصرف - مضغوط"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Compact"
-msgstr "أسعار مضغوطة"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer"
-msgstr "عارض الأسعار"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts"
-msgstr "عرض الرسوم البيانية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Display Charts - Compact"
-msgstr "عرض الرسوم البيانية - مضغوط"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Rates Viewer Compact"
-msgstr "عارض الأسعار المضغوط"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Tall Sidebar + Classic"
-msgstr "شريط جانبي طويل + كلاسيكي"
-
-#. Size Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:266
 msgid "Size"
 msgstr "الحجم"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Small"
-msgstr "صغير"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Medium"
-msgstr "متوسط"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Large"
-msgstr "كبير"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom"
-msgstr "مخصص"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default"
-msgstr "افتراضي"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Width (px)"
-msgstr "العرض (بكسل)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Height (px)"
-msgstr "الارتفاع (بكسل)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:286
 msgid "Custom Dimensions"
 msgstr "أبعاد مخصصة"
 
-#. Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:289
+msgid "Width (px)"
+msgstr "العرض (بكسل)"
+
+#: templates/admin-page.php:295
+msgid "Height (px)"
+msgstr "الارتفاع (بكسل)"
+
+#: templates/admin-page.php:309
+msgid "Currency Settings"
+msgstr "إعدادات العملة"
+
+#: templates/admin-page.php:314
 msgid "From Currency"
 msgstr "من العملة"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:324
 msgid "To Currency"
 msgstr "إلى العملة"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:336
 msgid "Default Amount"
 msgstr "المبلغ الافتراضي"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Lock Currency Selection"
-msgstr "قفل اختيار العملة"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:342
 msgid "Lock currencies (users cannot change)"
 msgstr "قفل العملات (لا يمكن للمستخدمين التغيير)"
 
-#: assets/js/block-editor.js
-msgid "Prevent users from changing currencies"
-msgstr "منع المستخدمين من تغيير العملات"
-
-#. Display Currency Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:351
 msgid "Display Currencies"
 msgstr "عرض العملات"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Preset"
-msgstr "إعداد مسبق"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 3"
-msgstr "أفضل 3"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 10"
-msgstr "أفضل 10"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Top 20"
-msgstr "أفضل 20"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All Currencies"
-msgstr "جميع العملات"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "All (170+)"
-msgstr "جميع (170+)"
-
-#: templates/admin-page.php
-msgid "All"
-msgstr "الجميع"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:353
 msgid "Max 10"
 msgstr "حد أقصى 10"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Custom Currencies (comma-separated)"
-msgstr "عملات مخصصة (مفصولة بفواصل)"
+#: templates/admin-page.php:362
+msgid "Top 3"
+msgstr "أفضل 3"
 
-#: assets/js/block-editor.js
-msgid "e.g., EUR,GBP,JPY,CAD"
-msgstr "مثل: EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:365 templates/admin-page.php:452
+#: templates/admin-page.php:527
+msgid "Top 10"
+msgstr "أفضل 10"
 
-#: assets/js/block-editor.js
-msgid "e.g., USD,EUR,GBP,JPY,CAD"
-msgstr "مثل: USD,EUR,GBP,JPY,CAD"
+#: templates/admin-page.php:368 templates/admin-page.php:461
+#: templates/admin-page.php:533
+msgid "Custom"
+msgstr "مخصص"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Select up to 10 currencies."
-msgstr "اختر حتى 10 عملات."
+#: templates/admin-page.php:371
+msgid "All"
+msgstr "الجميع"
 
-#: assets/js/block-editor.js
-msgid "Max 10 currencies for Multi-Converter"
-msgstr "حد أقصى 10 عملات لمحول متعدد"
-
-#. Dropdown Menu Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Add Currency Dropdown"
-msgstr "إضافة قائمة منسدلة للعملة"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dropdown Menu Currencies"
-msgstr "عملات قائمة منسدلة"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Currencies available in \\"+ Add Currency\\" dropdown"
-msgstr "العملات المتاحة في قائمة \"+ إضافة عملة\" المنسدلة"
-
-#: templates/admin-page.php
-msgid "Top 3 (EUR, GBP, JPY)"
-msgstr "أفضل 3 (EUR, GBP, JPY)"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:382
 msgid "Most popular currencies"
 msgstr "أكثر العملات شعبية"
 
-#: templates/admin-page.php
-msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-msgstr "أكثر العملات شعبية: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:402 templates/admin-page.php:489
+#: templates/admin-page.php:553
 msgid "Search currencies..."
 msgstr "ابحث عن العملات..."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:422 templates/admin-page.php:510
+#: templates/admin-page.php:576
 #, php-format
 msgid "%d currencies available"
 msgstr "%d عملة متاحة"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:430
+msgid "Select up to 10 currencies."
+msgstr "اختر حتى 10 عملات."
+
+#: templates/admin-page.php:439
+msgid "Add Currency Dropdown"
+msgstr "إضافة قائمة منسدلة للعملة"
+
+#: templates/admin-page.php:442
+msgid "Currencies available in \"+ Add Currency\" dropdown"
+msgstr "العملات المتاحة في قائمة \"+ إضافة عملة\" المنسدلة"
+
+#: templates/admin-page.php:455 templates/admin-page.php:530
+msgid "Top 20"
+msgstr "أفضل 20"
+
+#: templates/admin-page.php:458 templates/admin-page.php:536
+msgid "All (170+)"
+msgstr "جميع (170+)"
+
+#: templates/admin-page.php:474
 msgid "Top 10 currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 msgstr "أفضل 10 عملات: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:476
 msgid "Top 20 currencies including BRL, KRW, SGD, HKD, NZD, etc."
 msgstr "أفضل 20 عملة بما في ذلك BRL, KRW, SGD, HKD, NZD، إلخ."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:478
 msgid "All 170+ currencies with search functionality"
 msgstr "جميع العملات الـ 170+ مع وظيفة البحث"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:480
 msgid "Custom selection of currencies"
 msgstr "اختيار مخصص من العملات"
 
-#. Chart Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Default Period"
-msgstr "الفترة الافتراضية"
+#: templates/admin-page.php:518
+msgid "Dropdown Menu Currencies"
+msgstr "عملات قائمة منسدلة"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Period"
-msgstr "الفترة"
+#: templates/admin-page.php:547
+msgid "Most popular currencies: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
+msgstr "أكثر العملات شعبية: USD, EUR, GBP, JPY, CAD, AUD, CHF, CNY, INR, MXN"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "7 Days"
-msgstr "7 أيام"
+#: templates/admin-page.php:585
+msgid "Appearance"
+msgstr "المظهر"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "14 Days"
-msgstr "14 يومًا"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "30 Days"
-msgstr "30 يومًا"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "90 Days"
-msgstr "90 يومًا"
-
-#. Theme Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:590
 msgid "Theme"
 msgstr "المظهر"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:595 templates/setup-wizard.php:91
 msgid "Light"
 msgstr "فاتح"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:600 templates/setup-wizard.php:92
 msgid "Dark"
 msgstr "داكن"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:605
 msgid "Auto"
 msgstr "تلقائي"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (System)"
-msgstr "تلقائي (النظام)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Auto (Browser)"
-msgstr "تلقائي (المتصفح)"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:613
 msgid "Accent Color"
 msgstr "لون التمييز"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Language"
-msgstr "اللغة"
+#: templates/admin-page.php:627 templates/admin-page.php:630
+#: templates/admin-page.php:631 templates/admin-page.php:637
+#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+msgid "Custom color"
+msgstr "لون مخصص"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:640
 msgid "Widget Language"
 msgstr "لغة الودجت"
 
-#. Display Toggle Settings
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Flags"
-msgstr "عرض الأعلام"
+#: templates/admin-page.php:658
+msgid "Pick your site’s colors. Borders, softer text and button text are worked out from them so everything stays readable."
+msgstr "اختر ألوان موقعك. يتم تحديد الحدود، ونصوص الأزرار، والنصوص الثانوية تلقائيًا لتبقى القراءة واضحة."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:661 templates/admin-page.php:663
+#: templates/setup-wizard.php:88
+msgid "Background"
+msgstr "الخلفية"
+
+#: templates/admin-page.php:668
+msgid "Colors from your theme"
+msgstr "ألوان من القالب الخاص بك"
+
+#: templates/admin-page.php:669
+msgid "From your theme:"
+msgstr "من القالب:"
+
+#: templates/admin-page.php:675
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent above."
+msgstr "عند اختيار خلفية، يتم اختيار لون إبراز متناسق معها تلقائيًا. يمكنك تغيير لون الإبراز أعلاه."
+
+#: templates/admin-page.php:679 templates/admin-page.php:682
+msgid "Text"
+msgstr "النص"
+
+#: templates/admin-page.php:681
+msgid "Automatic"
+msgstr "تلقائي"
+
+#: templates/admin-page.php:686
+msgid "Automatic picks dark or white text, whichever reads better on your background."
+msgstr "الاختيار التلقائي يحدد نصًا داكنًا أو أبيض، أيهما أكثر وضوحًا على الخلفية."
+
+#: templates/admin-page.php:693
+msgid "Corners"
+msgstr "الزوايا"
+
+#: templates/admin-page.php:697
+msgid "Square"
+msgstr "مربع"
+
+#: templates/admin-page.php:698
+msgid "Soft"
+msgstr "ناعمة"
+
+#: templates/admin-page.php:699
+msgid "Round"
+msgstr "دائرية"
+
+#: templates/admin-page.php:700
+msgid "Extra round"
+msgstr "دائرية جدًا"
+
+#: templates/admin-page.php:709
+msgid "Font"
+msgstr "الخط"
+
+#: templates/admin-page.php:711
+msgid "Clean sans-serif"
+msgstr "خط بدون سنون (Sans-serif) واضح"
+
+#: templates/admin-page.php:712
+msgid "Serif"
+msgstr "خط Serif"
+
+#: templates/admin-page.php:713
+msgid "Rounded"
+msgstr "خط دائري"
+
+#: templates/admin-page.php:714
+msgid "My site’s font"
+msgstr "خط موقعي"
+
+#: templates/admin-page.php:716
+msgid "Used on your pages. This preview shows the sans-serif font."
+msgstr "يُستخدم في صفحاتك. هذا المعاينة تعرض خط sans-serif."
+
+#: templates/admin-page.php:723
+msgid "Shadow"
+msgstr "ظل"
+
+#: templates/admin-page.php:727
+msgid "Border"
+msgstr "حد"
+
+#: templates/admin-page.php:731
+msgid "Gradient"
+msgstr "تدرج"
+
+#: templates/admin-page.php:741
+msgid "Display Options"
+msgstr "خيارات العرض"
+
+#: templates/admin-page.php:747
 msgid "Show country flags"
 msgstr "عرض أعلام الدول"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Labels"
-msgstr "عرض التسميات"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:751
 msgid "Show labels (From/To)"
 msgstr "عرض التسميات (من/إلى)"
 
-#: assets/js/block-editor.js
-msgid "Show \\"From\\" and \\"To\\" labels above currency dropdowns"
-msgstr "عرض تسميات \\"من\\" و\\"إلى\\" فوق قوائم العملات"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Swap Button"
-msgstr "عرض زر التبديل"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:755
 msgid "Show swap button"
 msgstr "عرض زر التبديل"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Branding"
-msgstr "عرض العلامة التجارية"
-
-#: templates/admin-page.php
-msgid "Show branding"
-msgstr "عرض العلامة التجارية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Clickable Branding"
-msgstr "علامة تجارية قابلة للنقر"
-
-#: assets/js/block-editor.js
-msgid "Make \\"Powered by Currency.Wiki\\" clickable"
-msgstr "اجعل \\"مدعوم بواسطة Currency.Wiki\\" قابلاً للنقر"
-
-#: templates/admin-page.php
-msgid "Show \\"Powered by Currency.Wiki\\" link"
-msgstr "عرض رابط \\"مدعوم بواسطة Currency.Wiki\\""
-
-#: templates/admin-page.php
-msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
-msgstr "سيتم دائمًا عرض \"Powered by Currency.Wiki\". يؤدي تعطيل هذا الخيار إلى إزالة الرابط القابل للنقر فقط."
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Show Currency Symbol"
-msgstr "عرض رمز العملة"
-
-#: assets/js/block-editor.js
-msgid "Display currency symbol instead of ISO code"
-msgstr "عرض رمز العملة بدلاً من رمز ISO"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:762
 msgid "Currency Display Format"
 msgstr "تنسيق عرض العملة"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:768
 msgid "ISO Code"
 msgstr "رمز ISO"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:773
 msgid "Symbol"
 msgstr "رمز"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:777
 msgid "Choose how currencies are displayed in the widget. ISO codes (USD, EUR) are universal, while symbols ($, €) may be more familiar to users."
 msgstr "اختر كيف يتم عرض العملات في الودجت. رموز ISO (USD، EUR) عالمية، بينما الرموز ($، €) قد تكون أكثر ألفة للمستخدمين."
 
-#. Number Format Settings
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:784
+msgid "Show \"Powered by Currency.Wiki\" link"
+msgstr "عرض رابط \"مدعوم بواسطة Currency.Wiki\""
+
+#: templates/admin-page.php:797
+msgid "\"Powered by Currency.Wiki\" will always be displayed. Disabling this option removes only the clickable link."
+msgstr "سيتم دائمًا عرض \"Powered by Currency.Wiki\". يؤدي تعطيل هذا الخيار إلى إزالة الرابط القابل للنقر فقط."
+
+#: templates/admin-page.php:804
+msgid "Number Format"
+msgstr "تنسيق الرقم"
+
+#: templates/admin-page.php:806
+msgid "Auto (Browser)"
+msgstr "تلقائي (المتصفح)"
+
+#: templates/admin-page.php:814
 msgid "Decimal Places"
 msgstr "أماكن عشرية"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,234.56 (US)"
-msgstr "1,234.56 (أمريكي)"
+#: templates/admin-page.php:824
+msgid "Chart Settings"
+msgstr "إعدادات الرسم البياني"
 
-#: templates/admin-page.php
-msgid "US (1,234.56)"
-msgstr "أمريكي (1,234.56)"
+#: templates/admin-page.php:829
+msgid "Period"
+msgstr "الفترة"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1.234,56 (EU)"
-msgstr "1.234,56 (أوروبي)"
-
-#: templates/admin-page.php
-msgid "EU (1.234,56)"
-msgstr "أوروبي (1.234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1 234,56 (French)"
-msgstr "1 234,56 (فرنسي)"
-
-#: templates/admin-page.php
-msgid "French (1 234,56)"
-msgstr "فرنسي (1 234,56)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "1,23,456.78 (Indian)"
-msgstr "1,23,456.78 (هندي)"
-
-#: templates/admin-page.php
-msgid "Indian (1,23,456.78)"
-msgstr "الهندي (1,23,456.78)"
-
-#: templates/admin-page.php
-msgid "Currency Converter Widget Settings"
-msgstr "إعدادات أداة تحويل العملات"
-
-#: templates/admin-page.php
-msgid "Beautiful currency converter widgets for WordPress"
-msgstr "أدوات تحويل العملات الجميلة لووردبريس"
-
-#: templates/admin-page.php
-msgid "Advanced Builder"
-msgstr "الباني المتقدم"
-
-#: templates/admin-page.php
-msgid "Documentation"
-msgstr "التوثيق"
-
-#: templates/admin-page.php
-msgid "Currency Settings"
-msgstr "إعدادات العملة"
-
-#: templates/admin-page.php
-msgid "Quick Start Presets"
-msgstr "الإعدادات السريعة"
-
-#: templates/admin-page.php
-msgid "Simple"
-msgstr "بسيط"
-
-#: templates/admin-page.php
-msgid "Minimal"
-msgstr "حد أدنى"
-
-#: templates/admin-page.php
-msgid "Sidebar"
-msgstr "شريط جانبي"
-
-#: templates/admin-page.php
-msgid "Multi-Currency"
-msgstr "عملات متعددة"
-
-#: templates/admin-page.php
-msgid "Chart"
-msgstr "رسم بياني"
-
-#: templates/admin-page.php
-msgid "Lock currency selection"
-msgstr "قفل اختيار العملة"
-
-#: templates/admin-page.php
-msgid "Show currency flags"
-msgstr "عرض أعلام العملات"
-
-#: templates/admin-page.php
-msgid "Show currency labels"
-msgstr "عرض تسميات العملات"
-
-#: templates/admin-page.php
-msgid "Enable branding link"
-msgstr "تمكين رابط العلامة التجارية"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:855
 msgid "Save Settings"
 msgstr "حفظ الإعدادات"
 
-#: templates/admin-page.php
-msgid "Live Preview"
-msgstr "معاينة حية"
+#: templates/admin-page.php:866 templates/setup-wizard.php:57
+msgid "Where it appears"
+msgstr "مكان الظهور"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:877 templates/setup-wizard.php:146
+msgid "Floating button on every page"
+msgstr "زر عائم في كل صفحة"
+
+#: templates/admin-page.php:878
+msgid "A round button in the corner that opens the converter. Uses the settings above."
+msgstr "زر دائري في الزاوية يفتح المحول. يستخدم الإعدادات أعلاه."
+
+#: templates/admin-page.php:882 templates/setup-wizard.php:151
+msgid "Bottom right"
+msgstr "أسفل اليمين"
+
+#: templates/admin-page.php:883 templates/setup-wizard.php:152
+msgid "Bottom left"
+msgstr "أسفل اليسار"
+
+#: templates/admin-page.php:887
+msgid "Distance from bottom"
+msgstr "المسافة من الأسفل"
+
+#: templates/admin-page.php:891
+msgid "Distance from side"
+msgstr "المسافة من الجانب"
+
+#: templates/admin-page.php:894
+msgid "Move it up if it covers a chat button or cookie banner."
+msgstr "حركه للأعلى إذا كان يغطي زر محادثة أو لافتة ملفات تعريف الارتباط."
+
+#: templates/admin-page.php:917
+msgid "Preview of the button on your pages. Click it to try the converter."
+msgstr "معاينة الزر في صفحاتك. انقر عليه لتجربة المحول."
+
+#: templates/admin-page.php:925 templates/setup-wizard.php:160
+msgid "Below every blog post"
+msgstr "أسفل كل منشور مدونة"
+
+#: templates/admin-page.php:926
+msgid "Posts that already include the converter are skipped."
+msgstr "يتم تخطي المنشورات التي تحتوي بالفعل على المحول."
+
+#: templates/admin-page.php:930 templates/setup-wizard.php:165
+msgid "Posts only"
+msgstr "المنشورات فقط"
+
+#: templates/admin-page.php:931 templates/setup-wizard.php:166
+msgid "Posts and pages"
+msgstr "المنشورات والصفحات"
+
+#: templates/admin-page.php:939
+msgid "Add to a widget area"
+msgstr "أضف إلى منطقة ويدجت"
+
+#: templates/admin-page.php:940
+msgid "Adds it once. Move or remove it later under Appearance → Widgets."
+msgstr "يضيفه مرة واحدة. يمكنك نقله أو إزالته لاحقًا من خلال المظهر ← الأدوات."
+
+#: templates/admin-page.php:945
+msgid "Choose a widget area"
+msgstr "اختر منطقة ويدجت"
+
+#: templates/admin-page.php:955
+msgid "Save placement"
+msgstr "حفظ الموقع"
+
+#: templates/admin-page.php:956
+msgid "For a single page, use the shortcode or block below."
+msgstr "لصفحة واحدة، استخدم الشيفرة القصيرة أو الكتلة أدناه."
+
+#: templates/admin-page.php:965
 msgid "Shortcode"
 msgstr "رمز قصير"
 
-#: templates/admin-page.php
-msgid "Copy"
-msgstr "نسخ"
-
-#: templates/admin-page.php
-msgid "Copied!"
-msgstr "تم النسخ!"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:968
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "انسخ هذا الرمز القصير والصقه في أي منشور أو صفحة أو منطقة أداة:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:983
 msgid "Theme Compatibility:"
 msgstr "توافق السمة:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:984
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "بعض سمات ووردبريس قد تتعارض مع سكربت الأداة. إذا واجهت مشاكل في العرض، حاول استخدام وضع iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:999
 msgid "Iframe Limitations:"
 msgstr "قيود iframe:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1002 templates/admin-page.php:1085
 msgid "Dropdown menus are contained within the widget area"
 msgstr "تحتوي قوائم السحب على المحتوى داخل منطقة الأداة"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1003
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "قد تتطلب قوائم العملات الطويلة التمرير داخل الأداة"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1004
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "الأفضل للاستخدام في عرض العملات المقفلة أو أدوات نمط المشاهد"
 
-#: templates/admin-page.php
-msgid "Best suited for locked currencies or viewer-style widgets"
-msgstr "الأفضل للاستخدام في العملات المقفلة أو أدوات نمط المشاهد"
-
-#: templates/admin-page.php
+#: templates/admin-page.php:1009
 msgid "Shortcode Examples"
 msgstr "أمثلة على الرموز القصيرة"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1011
 msgid "Basic:"
 msgstr "أساسي:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1015
 msgid "Short alias:"
 msgstr "اسم مختصر:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1019
 msgid "Custom currencies:"
 msgstr "عملات مخصصة:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1023
 msgid "Dark theme:"
 msgstr "ثيم داكن:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1027
 msgid "Mini style:"
 msgstr "أسلوب مصغر:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1031
 msgid "With chart:"
 msgstr "مع الرسم البياني:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1041
 msgid "Embed Code (External Sites)"
 msgstr "كود التضمين (المواقع الخارجية)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1044
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "للتضمين على مواقع غير ووردبريس (HTML، Shopify، Wix، إلخ)، استخدم الكود أدناه:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1051
 msgid "Script (Recommended)"
 msgstr "سكريبت (موصى به)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1055
 msgid "Iframe (Fallback)"
 msgstr "إطار (خيار احتياطي)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1066
 msgid "Script Embed (Recommended)"
 msgstr "تضمين السكريبت (موصى به)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1068
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "ويدجت كامل الميزات مع قوائم منسدلة تظهر أمام المحتوى المحيط. الأفضل للاختيار التفاعلي للعملات."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1079
 msgid "Iframe Embed (Fallback Option)"
 msgstr "تضمين إطار (خيار احتياطي)"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1081
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "استخدم هذا إذا كان تضمين السكريبت يسبب تعارضات مع موقعك. يعمل في صندوق الرمل المعزول."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1083
 msgid "Limitations:"
 msgstr "القيود:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1086
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "قوائم العملات الطويلة تتطلب التمرير داخل الويدجت"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1087
+msgid "Best suited for locked currencies or viewer-style widgets"
+msgstr "الأفضل للاستخدام في العملات المقفلة أو أدوات نمط المشاهد"
+
+#: templates/admin-page.php:1106
 msgid "Gutenberg Block"
 msgstr "كتلة غوتنبرغ"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1109
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "يمكنك أيضًا إضافة الويدجت باستخدام محرر الكتل غوتنبرغ:"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1111
 msgid "Open the block editor in any post or page"
 msgstr "افتح محرر الكتل في أي منشور أو صفحة"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1112
 msgid "Click the + button to add a new block"
 msgstr "اضغط على زر + لإضافة كتلة جديدة"
 
-#: templates/admin-page.php
-msgid "Search for \\"Currency Converter\\""
+#: templates/admin-page.php:1113
+msgid "Search for \"Currency Converter\""
 msgstr "ابحث عن \"محول العملات\""
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1114
 msgid "Configure the widget in the block settings sidebar"
 msgstr "قم بتكوين الويدجت في شريط إعدادات الكتلة"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1125
 msgid "Need Help?"
 msgstr "تحتاج إلى مساعدة؟"
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1126
 msgid "Visit our documentation or contact support for assistance."
 msgstr "قم بزيارة وثائقنا أو اتصل بالدعم للحصول على المساعدة."
 
-#: templates/admin-page.php
+#: templates/admin-page.php:1128
 msgid "View Documentation"
 msgstr "عرض الوثائق"
 
-#. Review Notice
-#: templates/admin-page.php
-msgid "Enjoying Currency Converter Widget?"
-msgstr "هل تستمتع بويدجت محول العملات؟"
-
-#: templates/admin-page.php
-msgid "Your feedback helps us improve! It only takes a moment."
-msgstr "ملاحظاتك تساعدنا على التحسين! يستغرق الأمر لحظة فقط."
-
-#: templates/admin-page.php
-msgid "Rate Now"
-msgstr "قيم الآن"
-
-#: templates/admin-page.php
-msgid "Maybe Later"
-msgstr "ربما لاحقًا"
-
-#: templates/admin-page.php
-msgid "Dismiss"
-msgstr "تجاهل"
-
-#: currency-converter-widget.php
-msgid "Help & Support"
-msgstr "المساعدة والدعم"
-
-#: currency-converter-widget.php
-msgid "Get help with Currency Kit"
-msgstr "احصل على المساعدة مع Currency Kit"
-
-#: currency-converter-widget.php
-msgid "Learn how to use Currency Kit to add beautiful currency converter widgets to your WordPress site."
-msgstr "تعلم كيفية استخدام Currency Kit لإضافة أدوات تحويل العملات الجميلة إلى موقع WordPress الخاص بك."
-
-#: currency-converter-widget.php
-msgid "Use the <strong>[currencywiki_converter]</strong> shortcode to add widgets to posts and pages"
-msgstr "استخدم الشيفرة القصيرة <strong>[currencywiki_converter]</strong> لإضافة الأدوات إلى المشاركات والصفحات"
-
-#: currency-converter-widget.php
-msgid "Customize the widget style, theme, and colors from the Dashboard"
-msgstr "خصص نمط الأداة، والثيم، والألوان من لوحة التحكم"
-
-#: currency-converter-widget.php
-msgid "Use the Currency Kit block in the Gutenberg editor for visual editing"
-msgstr "استخدم كتلة Currency Kit في محرر Gutenberg للتحرير المرئي"
-
-#: currency-converter-widget.php
-msgid "Copy the embed code to use on external websites"
-msgstr "انسخ كود التضمين لاستخدامه على المواقع الخارجية"
-
-#: currency-converter-widget.php
-msgid "Frequently Asked Questions"
-msgstr "الأسئلة الشائعة"
-
-#: currency-converter-widget.php
-msgid "How do I add a currency converter to my page?"
-msgstr "كيف أضيف محول عملات إلى صفحتي؟"
-
-#: currency-converter-widget.php
-msgid "Use the shortcode [currencywiki_converter] or add the Currency Kit block in the Gutenberg editor."
-msgstr "استخدم الشيفرة القصيرة [currencywiki_converter] أو أضف كتلة Currency Kit في محرر Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Can I customize the widget colors?"
-msgstr "هل يمكنني تخصيص ألوان الأداة؟"
-
-#: currency-converter-widget.php
-msgid "Yes! Go to Currency Kit → Dashboard and select your preferred accent color from the color palette."
-msgstr "نعم! انتقل إلى Currency Kit → لوحة التحكم واختر لونك المفضل من لوحة الألوان."
-
-#: currency-converter-widget.php
-msgid "How often are exchange rates updated?"
-msgstr "كم مرة يتم تحديث أسعار الصرف؟"
-
-#: currency-converter-widget.php
-msgid "Exchange rates are updated in real-time from Currency.Wiki API."
-msgstr "يتم تحديث أسعار الصرف في الوقت الحقيقي من واجهة برمجة تطبيقات Currency.Wiki."
-
-#: currency-converter-widget.php
-msgid "Need More Help?"
-msgstr "هل تحتاج إلى مزيد من المساعدة؟"
-
-#: currency-converter-widget.php
-msgid "Contact our support team or visit our documentation for more information."
-msgstr "اتصل بفريق الدعم لدينا أو قم بزيارة الوثائق الخاصة بنا لمزيد من المعلومات."
-
-#: currency-converter-widget.php
-msgid "Get Support"
-msgstr "احصل على الدعم"
-
-#: currency-converter-widget.php
-msgid "Display currency converter on your sidebar. (Legacy V2 widget - consider using the Gutenberg block instead)"
-msgstr "عرض محول العملات في الشريط الجانبي الخاص بك. (أداة قديمة V2 - يُفضل استخدام كتلة Gutenberg بدلاً من ذلك)"
-
-#: currency-converter-widget.php
-msgid "Currency Converter Widget (Legacy)"
-msgstr "أداة محول العملات (قديمة)"
-
-#: currency-converter-widget.php
-msgid "Legacy Widget"
-msgstr "الأداة القديمة"
-
-#: currency-converter-widget.php
-msgid "This is a legacy V2 widget. For more features and better customization, use the new Currency Converter block in the Gutenberg editor."
-msgstr "هذه أداة قديمة V2. للحصول على المزيد من الميزات وتخصيص أفضل، استخدم كتلة محول العملات الجديدة في محرر Gutenberg."
-
-#: currency-converter-widget.php
-msgid "Title:"
-msgstr "العنوان:"
-
-#: currency-converter-widget.php
-msgid "From Currency:"
-msgstr "من العملة:"
-
-#: currency-converter-widget.php
-msgid "To Currency:"
-msgstr "إلى العملة:"
-
-#: currency-converter-widget.php
-msgid "Advanced Settings"
-msgstr "الإعدادات المتقدمة"
-
-#: Widget Frontend
-msgid "Amount"
-msgstr "المبلغ"
-
-#: Widget Frontend
-msgid "From"
-msgstr "من"
-
-#: Widget Frontend
-msgid "To"
-msgstr "إلى"
-
-#: Widget Frontend
-msgid "Result"
-msgstr "النتيجة"
-
-#: Widget Frontend
-msgid "Swap Currencies"
-msgstr "تبديل العملات"
-
-#: Widget Frontend
-msgid "Powered by Currency.Wiki"
-msgstr "مدعوم من Currency.Wiki"
-
-#: Widget Frontend
-msgid "+ Add Currency"
-msgstr "+ إضافة عملة"
-
-#: Widget Frontend
-#. Placeholder: :count of :max currencies (e.g., "3 of 20 currencies")
-msgid ":count of :max currencies"
-msgstr ":count من :max عملات"
-
-#: Widget Frontend
-msgid "Last updated:"
-msgstr "آخر تحديث:"
-
-#: Widget Frontend
-msgid "7D"
-msgstr "7 أيام"
-
-#: Widget Frontend
-msgid "14D"
-msgstr "14 يوم"
-
-#: Widget Frontend
-msgid "30D"
-msgstr "30 يوم"
-
-#: Widget Frontend
-msgid "90D"
-msgstr "90 يوم"
-
-#: Widget Frontend
-msgid "POPULAR"
-msgstr "شائع"
-
-#: Widget Frontend
-msgid "Search currency..."
-msgstr "ابحث عن عملة..."
-
-#: Widget Frontend
-msgid "Remove"
-msgstr "إزالة"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "English"
-msgstr "الإنجليزية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Spanish"
-msgstr "الإسبانية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "French"
-msgstr "الفرنسية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "German"
-msgstr "الألمانية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Italian"
-msgstr "الإيطالية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese"
-msgstr "البرتغالية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Portuguese (Brazil)"
-msgstr "البرتغالية (البرازيل)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Russian"
-msgstr "الروسية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Japanese"
-msgstr "اليابانية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese"
-msgstr "الصينية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Simplified)"
-msgstr "الصينية (المبسطة)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Chinese (Traditional)"
-msgstr "الصينية (التقليدية)"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Arabic"
-msgstr "العربية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hindi"
-msgstr "الهندية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bengali"
-msgstr "البنغالية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Korean"
-msgstr "الكورية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Dutch"
-msgstr "الهولندية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Polish"
-msgstr "البولندية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Turkish"
-msgstr "التركية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Vietnamese"
-msgstr "الفيتنامية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Thai"
-msgstr "التايلاندية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Indonesian"
-msgstr "الإندونيسية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Malay"
-msgstr "الملايوية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Ukrainian"
-msgstr "الأوكرانية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Czech"
-msgstr "التشيكية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Greek"
-msgstr "اليونانية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hebrew"
-msgstr "العبرية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Hungarian"
-msgstr "المجرية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Romanian"
-msgstr "الرومانية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Swedish"
-msgstr "السويدية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Danish"
-msgstr "الدنماركية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Finnish"
-msgstr "الفنلندية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Norwegian"
-msgstr "النرويجية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovak"
-msgstr "السلوفاكية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Bulgarian"
-msgstr "البلغارية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Croatian"
-msgstr "الكرواتية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Serbian"
-msgstr "الصربية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Slovenian"
-msgstr "السلوفينية"
-
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Filipino"
-msgstr "الفلبينية"
-
-#: assets/js/block-editor.js
-msgid "Afrikaans"
-msgstr "الأفريكانية"
-
-#: assets/js/block-editor.js
-msgid "Amharic"
-msgstr "الأمهرية"
-
-#: assets/js/block-editor.js
-msgid "Bosnian"
-msgstr "البوسنية"
-
-#: assets/js/block-editor.js
-msgid "Burmese"
-msgstr "البورمية"
-
-#: assets/js/block-editor.js
-msgid "Estonian"
-msgstr "الإستونية"
-
-#: assets/js/block-editor.js
-msgid "Georgian"
-msgstr "الجورجية"
-
-#: assets/js/block-editor.js
-msgid "Icelandic"
-msgstr "الأيسلندية"
-
-#: assets/js/block-editor.js
-msgid "Irish"
-msgstr "الأيرلندية"
-
-#: assets/js/block-editor.js
-msgid "Kazakh"
-msgstr "الكازاخية"
-
-#: assets/js/block-editor.js
-msgid "Khmer"
-msgstr "الخميرية"
-
-#: assets/js/block-editor.js
-msgid "Latvian"
-msgstr "لاتفي"
-
-#: assets/js/block-editor.js
-msgid "Lithuanian"
-msgstr "ليتواني"
-
-#: assets/js/block-editor.js
-msgid "Maltese"
-msgstr "مالطي"
-
-#: assets/js/block-editor.js
-msgid "Mongolian"
-msgstr "منغولي"
-
-#: assets/js/block-editor.js
-msgid "Nepali"
-msgstr "نيبالي"
-
-#: assets/js/block-editor.js
-msgid "Persian"
-msgstr "فارسي"
-
-#: assets/js/block-editor.js
-msgid "Sinhala"
-msgstr "سنهالي"
-
-#: assets/js/block-editor.js
-msgid "Swahili"
-msgstr "سواحلي"
-
-#: assets/js/block-editor.js
-msgid "Tamil"
-msgstr "تاميل"
-
-#: assets/js/block-editor.js
-msgid "Telugu"
-msgstr "تيلوجو"
-
-#: assets/js/block-editor.js
-msgid "Urdu"
-msgstr "أردو"
-
-#: assets/js/block-editor.js
-msgid "Uzbek"
-msgstr "أوزبكي"
-
-#: assets/js/block-editor.js
-msgid "Armenian"
-msgstr "أرمني"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/admin-page.php:1141
+msgid "Live Preview"
+msgstr "معاينة حية"
+
+#: templates/admin-page.php:1192
+msgid "All Widget Styles — Live Preview"
+msgstr "جميع أنماط الويدجت — معاينة مباشرة"
+
+#: templates/admin-page.php:1196
+msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
+msgstr "كل نمط مع أسعار حية، يتم التحديث هنا في متصفحك. كل معاينة تستخدم لون تمييز مختلف حتى ترى كيف يبدو أي لون — اختر لونك من المظهر أعلاه."
+
+#: templates/admin-page.php:1259
+msgid "This text color may be hard to read on this background."
+msgstr "قد يكون لون النص هذا صعب القراءة على هذا الخلفية."
+
+#: templates/admin-page.php:1260
+msgid "The accent is close to the background, so results use the text color instead."
+msgstr "لون التمييز قريب من الخلفية، لذا يتم استخدام لون النص للنتائج."
+
+#: templates/setup-wizard.php:23
 msgid "Blue"
 msgstr "أزرق"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Green"
-msgstr "أخضر"
-
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:24
 msgid "Purple"
 msgstr "أرجواني"
 
-#: assets/js/block-editor.js templates/admin-page.php
-msgid "Red"
-msgstr "أحمر"
+#: templates/setup-wizard.php:25
+msgid "Green"
+msgstr "أخضر"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:26
 msgid "Orange"
 msgstr "برتقالي"
 
-#: assets/js/block-editor.js templates/admin-page.php
+#: templates/setup-wizard.php:27
+msgid "Red"
+msgstr "أحمر"
+
+#: templates/setup-wizard.php:28
+msgid "Pink"
+msgstr "وردي"
+
+#: templates/setup-wizard.php:29
 msgid "Slate"
 msgstr "رمادي"
 
-#: templates/admin-page.php
-msgid "Pink"
-msgstr "وردي"
+#: templates/setup-wizard.php:47
+msgid "Set up your currency converter"
+msgstr "إعداد محول العملات الخاص بك"
+
+#: templates/setup-wizard.php:52
+msgid "Set up your converter in three steps"
+msgstr "قم بإعداد المحول الخاص بك في ثلاث خطوات"
+
+#: templates/setup-wizard.php:54
+msgid "Setup progress"
+msgstr "تقدم الإعداد"
+
+#: templates/setup-wizard.php:55
+msgid "Style"
+msgstr "نمط"
+
+#: templates/setup-wizard.php:56
+msgid "Look"
+msgstr "المظهر"
+
+#: templates/setup-wizard.php:70
+msgid "Pick a style"
+msgstr "اختر نمطًا"
+
+#: templates/setup-wizard.php:71
+msgid "You can change this at any time. The live preview shows your choice with real rates."
+msgstr "يمكنك تغيير هذا في أي وقت. المعاينة الحية تعرض اختيارك مع أسعار حقيقية."
+
+#: templates/setup-wizard.php:85
+msgid "Match it to your site"
+msgstr "طابقه مع موقعك"
+
+#: templates/setup-wizard.php:90
+msgid "Follow visitor’s device"
+msgstr "اتبع جهاز الزائر"
+
+#: templates/setup-wizard.php:97
+msgid "Accent color"
+msgstr "لون التمييز"
+
+#: templates/setup-wizard.php:99
+msgid "The first colors come from your theme."
+msgstr "الألوان الأولى مأخوذة من القالب الخاص بك."
+
+#: templates/setup-wizard.php:117
+msgid "Convert from"
+msgstr "التحويل من"
+
+#: templates/setup-wizard.php:125
+msgid "Convert to"
+msgstr "التحويل إلى"
+
+#: templates/setup-wizard.php:133
+msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
+msgstr "لا يزال بإمكان الزوار اختيار أي من أكثر من 170 عملة. المزيد من الخيارات (اللغة، تنسيق الأرقام، فترة الرسم البياني) في صفحة الإعدادات."
+
+#: templates/setup-wizard.php:138
+msgid "Where should it appear?"
+msgstr "أين يجب أن يظهر؟"
+
+#: templates/setup-wizard.php:139
+msgid "Pick one or more. You can turn these off later on the settings page."
+msgstr "اختر واحدًا أو أكثر. يمكنك إيقاف هذه الخيارات لاحقًا من صفحة الإعدادات."
+
+#: templates/setup-wizard.php:147
+msgid "A small round button in the corner. Visitors tap it to open the converter."
+msgstr "زر دائري صغير في الزاوية. ينقر عليه الزوار لفتح المحول."
+
+#: templates/setup-wizard.php:161
+msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
+msgstr "يظهر في نهاية نص المنشور. يتم تخطي المنشورات التي تحتوي بالفعل على المحول."
+
+#: templates/setup-wizard.php:174
+msgid "In a widget area"
+msgstr "في منطقة ويدجت"
+
+#: templates/setup-wizard.php:175
+msgid "Adds it once to the area you choose, such as your sidebar or footer."
+msgstr "يضيفه مرة واحدة إلى المنطقة التي تختارها، مثل الشريط الجانبي أو التذييل."
+
+#: templates/setup-wizard.php:179
+msgid "Widget area"
+msgstr "منطقة ويدجت"
+
+#: templates/setup-wizard.php:180
+msgid "Don’t add to a widget area"
+msgstr "لا تضف إلى منطقة ويدجت"
+
+#: templates/setup-wizard.php:190
+msgid "On a specific page"
+msgstr "في صفحة محددة"
+
+#: templates/setup-wizard.php:191
+msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
+msgstr "في المحرر، أضف كتلة “محول العملات”، أو الصق هذا الرمز القصير:"
+
+#: templates/setup-wizard.php:201
+msgid "Skip setup"
+msgstr "تخطي الإعداد"
+
+#: templates/setup-wizard.php:203
+msgid "Back"
+msgstr "رجوع"
+
+#: templates/setup-wizard.php:204
+msgid "Next"
+msgstr "التالي"
+
+#: templates/setup-wizard.php:205
+msgid "Finish setup"
+msgstr "إنهاء الإعداد"
+
+#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+msgid "Live preview"
+msgstr "معاينة مباشرة"
+
+#: templates/setup-wizard.php:213
+msgid "Widget preview"
+msgstr "معاينة الويدجت"
+
+#~ msgid "Enjoying Currency Converter Widget?"
+#~ msgstr "هل تستمتع بويدجت محول العملات؟"
+
+#~ msgid "Your feedback helps us improve! It only takes a moment."
+#~ msgstr "ملاحظاتك تساعدنا على التحسين! يستغرق الأمر لحظة فقط."
+
+#~ msgid "Rate Now"
+#~ msgstr "قيم الآن"
+
+#~ msgid "Maybe Later"
+#~ msgstr "ربما لاحقًا"
+
+#~ msgid "Dismiss"
+#~ msgstr "تجاهل"
+
+#~ msgid "Compact"
+#~ msgstr "مضغوط"
+
+#~ msgid "Mini"
+#~ msgstr "صغير"
+
+#~ msgid "Tall"
+#~ msgstr "طويل"
+
+#~ msgid "Inline"
+#~ msgstr "متداخل"
+
+#~ msgid "Mini Chart"
+#~ msgstr "رسم بياني صغير"
+
+#~ msgid "Mini + Chart"
+#~ msgstr "صغير + رسم بياني"
+
+#~ msgid "Multi-Converter"
+#~ msgstr "محول متعدد"
+
+#~ msgid "Multi Expandable"
+#~ msgstr "قابل للتوسيع المتعدد"
+
+#~ msgid "Multi Fixed"
+#~ msgstr "ثابت متعدد"
+
+#~ msgid "Exchange Rates"
+#~ msgstr "أسعار الصرف"
+
+#~ msgid "Exchange Rates + Classic"
+#~ msgstr "أسعار الصرف + كلاسيكي"
+
+#~ msgid "Exchange Rates - Compact"
+#~ msgstr "أسعار الصرف - مضغوط"
+
+#~ msgid "Rates Compact"
+#~ msgstr "أسعار مضغوطة"
+
+#~ msgid "Rates Viewer"
+#~ msgstr "عارض الأسعار"
+
+#~ msgid "Display Charts"
+#~ msgstr "عرض الرسوم البيانية"
+
+#~ msgid "Display Charts - Compact"
+#~ msgstr "عرض الرسوم البيانية - مضغوط"
+
+#~ msgid "Rates Viewer Compact"
+#~ msgstr "عارض الأسعار المضغوط"
+
+#~ msgid "Tall Sidebar + Classic"
+#~ msgstr "شريط جانبي طويل + كلاسيكي"
+
+#~ msgid "Small"
+#~ msgstr "صغير"
+
+#~ msgid "Medium"
+#~ msgstr "متوسط"
+
+#~ msgid "Large"
+#~ msgstr "كبير"
+
+#~ msgid "Default"
+#~ msgstr "افتراضي"
+
+#~ msgid "All Currencies"
+#~ msgstr "جميع العملات"
+
+#~ msgid "Max 10 currencies for Multi-Converter"
+#~ msgstr "حد أقصى 10 عملات لمحول متعدد"
+
+#~ msgid "Top 3 (EUR, GBP, JPY)"
+#~ msgstr "أفضل 3 (EUR, GBP, JPY)"
+
+#~ msgid "Auto (System)"
+#~ msgstr "تلقائي (النظام)"
+
+#~ msgid "Show Branding"
+#~ msgstr "عرض العلامة التجارية"
+
+#~ msgid "Show branding"
+#~ msgstr "عرض العلامة التجارية"
+
+#~ msgid "1,234.56 (US)"
+#~ msgstr "1,234.56 (أمريكي)"
+
+#~ msgid "US (1,234.56)"
+#~ msgstr "أمريكي (1,234.56)"
+
+#~ msgid "1.234,56 (EU)"
+#~ msgstr "1.234,56 (أوروبي)"
+
+#~ msgid "EU (1.234,56)"
+#~ msgstr "أوروبي (1.234,56)"
+
+#~ msgid "1 234,56 (French)"
+#~ msgstr "1 234,56 (فرنسي)"
+
+#~ msgid "French (1 234,56)"
+#~ msgstr "فرنسي (1 234,56)"
+
+#~ msgid "1,23,456.78 (Indian)"
+#~ msgstr "1,23,456.78 (هندي)"
+
+#~ msgid "Indian (1,23,456.78)"
+#~ msgstr "الهندي (1,23,456.78)"
+
+#~ msgid "Currency Converter Widget Settings"
+#~ msgstr "إعدادات أداة تحويل العملات"
+
+#~ msgid "Quick Start Presets"
+#~ msgstr "الإعدادات السريعة"
+
+#~ msgid "Simple"
+#~ msgstr "بسيط"
+
+#~ msgid "Minimal"
+#~ msgstr "حد أدنى"
+
+#~ msgid "Sidebar"
+#~ msgstr "شريط جانبي"
+
+#~ msgid "Multi-Currency"
+#~ msgstr "عملات متعددة"
+
+#~ msgid "Chart"
+#~ msgstr "رسم بياني"
+
+#~ msgid "Lock currency selection"
+#~ msgstr "قفل اختيار العملة"
+
+#~ msgid "Show currency flags"
+#~ msgstr "عرض أعلام العملات"
+
+#~ msgid "Show currency labels"
+#~ msgstr "عرض تسميات العملات"
+
+#~ msgid "Enable branding link"
+#~ msgstr "تمكين رابط العلامة التجارية"
+
+#~ msgid "Amount"
+#~ msgstr "المبلغ"
+
+#~ msgid "From"
+#~ msgstr "من"
+
+#~ msgid "To"
+#~ msgstr "إلى"
+
+#~ msgid "Result"
+#~ msgstr "النتيجة"
+
+#~ msgid "Swap Currencies"
+#~ msgstr "تبديل العملات"
+
+#~ msgid "Powered by Currency.Wiki"
+#~ msgstr "مدعوم من Currency.Wiki"
+
+#~ msgid "+ Add Currency"
+#~ msgstr "+ إضافة عملة"
+
+#~ msgid ":count of :max currencies"
+#~ msgstr ":count من :max عملات"
+
+#~ msgid "Last updated:"
+#~ msgstr "آخر تحديث:"
+
+#~ msgid "7D"
+#~ msgstr "7 أيام"
+
+#~ msgid "14D"
+#~ msgstr "14 يوم"
+
+#~ msgid "30D"
+#~ msgstr "30 يوم"
+
+#~ msgid "90D"
+#~ msgstr "90 يوم"
+
+#~ msgid "POPULAR"
+#~ msgstr "شائع"
+
+#~ msgid "Search currency..."
+#~ msgstr "ابحث عن عملة..."
+
+#~ msgid "Remove"
+#~ msgstr "إزالة"
+
+#~ msgid "English"
+#~ msgstr "الإنجليزية"
+
+#~ msgid "Spanish"
+#~ msgstr "الإسبانية"
+
+#~ msgid "French"
+#~ msgstr "الفرنسية"
+
+#~ msgid "German"
+#~ msgstr "الألمانية"
+
+#~ msgid "Italian"
+#~ msgstr "الإيطالية"
+
+#~ msgid "Portuguese"
+#~ msgstr "البرتغالية"
+
+#~ msgid "Portuguese (Brazil)"
+#~ msgstr "البرتغالية (البرازيل)"
+
+#~ msgid "Russian"
+#~ msgstr "الروسية"
+
+#~ msgid "Japanese"
+#~ msgstr "اليابانية"
+
+#~ msgid "Chinese"
+#~ msgstr "الصينية"
+
+#~ msgid "Chinese (Simplified)"
+#~ msgstr "الصينية (المبسطة)"
+
+#~ msgid "Chinese (Traditional)"
+#~ msgstr "الصينية (التقليدية)"
+
+#~ msgid "Arabic"
+#~ msgstr "العربية"
+
+#~ msgid "Hindi"
+#~ msgstr "الهندية"
+
+#~ msgid "Bengali"
+#~ msgstr "البنغالية"
+
+#~ msgid "Korean"
+#~ msgstr "الكورية"
+
+#~ msgid "Dutch"
+#~ msgstr "الهولندية"
+
+#~ msgid "Polish"
+#~ msgstr "البولندية"
+
+#~ msgid "Turkish"
+#~ msgstr "التركية"
+
+#~ msgid "Vietnamese"
+#~ msgstr "الفيتنامية"
+
+#~ msgid "Thai"
+#~ msgstr "التايلاندية"
+
+#~ msgid "Indonesian"
+#~ msgstr "الإندونيسية"
+
+#~ msgid "Malay"
+#~ msgstr "الملايوية"
+
+#~ msgid "Ukrainian"
+#~ msgstr "الأوكرانية"
+
+#~ msgid "Czech"
+#~ msgstr "التشيكية"
+
+#~ msgid "Greek"
+#~ msgstr "اليونانية"
+
+#~ msgid "Hebrew"
+#~ msgstr "العبرية"
+
+#~ msgid "Hungarian"
+#~ msgstr "المجرية"
+
+#~ msgid "Romanian"
+#~ msgstr "الرومانية"
+
+#~ msgid "Swedish"
+#~ msgstr "السويدية"
+
+#~ msgid "Danish"
+#~ msgstr "الدنماركية"
+
+#~ msgid "Norwegian"
+#~ msgstr "النرويجية"
+
+#~ msgid "Slovak"
+#~ msgstr "السلوفاكية"
+
+#~ msgid "Bulgarian"
+#~ msgstr "البلغارية"
+
+#~ msgid "Croatian"
+#~ msgstr "الكرواتية"
+
+#~ msgid "Serbian"
+#~ msgstr "الصربية"
+
+#~ msgid "Slovenian"
+#~ msgstr "السلوفينية"
+
+#~ msgid "Filipino"
+#~ msgstr "الفلبينية"
+
+#~ msgid "Afrikaans"
+#~ msgstr "الأفريكانية"
+
+#~ msgid "Amharic"
+#~ msgstr "الأمهرية"
+
+#~ msgid "Bosnian"
+#~ msgstr "البوسنية"
+
+#~ msgid "Burmese"
+#~ msgstr "البورمية"
+
+#~ msgid "Estonian"
+#~ msgstr "الإستونية"
+
+#~ msgid "Georgian"
+#~ msgstr "الجورجية"
+
+#~ msgid "Icelandic"
+#~ msgstr "الأيسلندية"
+
+#~ msgid "Irish"
+#~ msgstr "الأيرلندية"
+
+#~ msgid "Kazakh"
+#~ msgstr "الكازاخية"
+
+#~ msgid "Khmer"
+#~ msgstr "الخميرية"
+
+#~ msgid "Latvian"
+#~ msgstr "لاتفي"
+
+#~ msgid "Lithuanian"
+#~ msgstr "ليتواني"
+
+#~ msgid "Maltese"
+#~ msgstr "مالطي"
+
+#~ msgid "Mongolian"
+#~ msgstr "منغولي"
+
+#~ msgid "Nepali"
+#~ msgstr "نيبالي"
+
+#~ msgid "Persian"
+#~ msgstr "فارسي"
+
+#~ msgid "Sinhala"
+#~ msgstr "سنهالي"
+
+#~ msgid "Swahili"
+#~ msgstr "سواحلي"
+
+#~ msgid "Tamil"
+#~ msgstr "تاميل"
+
+#~ msgid "Telugu"
+#~ msgstr "تيلوجو"
+
+#~ msgid "Urdu"
+#~ msgstr "أردو"
+
+#~ msgid "Uzbek"
+#~ msgstr "أوزبكي"
+
+#~ msgid "Armenian"
+#~ msgstr "أرمني"
