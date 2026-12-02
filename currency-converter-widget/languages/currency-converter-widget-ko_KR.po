@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
-"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: assets/js/block-editor.js:435
@@ -79,10 +79,6 @@ msgstr "예: USD,EUR,GBP,JPY,CAD"
 #: assets/js/block-editor.js:876
 msgid "Default Period"
 msgstr "기본 기간"
-
-#: assets/js/block-editor.js:889
-msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
-msgstr "배경을 선택하면 어울리는 강조 색상도 함께 선택됩니다. 아래에서 강조 색상을 변경할 수 있습니다."
 
 #: assets/js/block-editor.js:911
 msgid "Clear it to pick dark or white text automatically."
@@ -246,171 +242,173 @@ msgstr "변환할 통화:"
 msgid "Advanced Settings"
 msgstr "고급 설정"
 
-#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+#: includes/class-cwc-onboarding.php:217 templates/admin-page.php:910
+#: templates/setup-wizard.php:274
 msgid "Currency converter"
 msgstr "통화 변환기"
 
-#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
-#: templates/admin-page.php:909
+#: includes/class-cwc-onboarding.php:218 includes/class-cwc-onboarding.php:221
+#: templates/admin-page.php:909 templates/setup-wizard.php:273
 msgid "Close currency converter"
 msgstr "통화 변환기 닫기"
 
-#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+#: includes/class-cwc-onboarding.php:221 templates/admin-page.php:912
+#: templates/setup-wizard.php:276
 msgid "Open currency converter"
 msgstr "통화 변환기 열기"
 
-#: includes/class-cwc-onboarding.php:274
+#: includes/class-cwc-onboarding.php:281
 msgid "Copied"
 msgstr "복사됨"
 
-#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
-#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+#: includes/class-cwc-onboarding.php:282 templates/admin-page.php:985
+#: templates/admin-page.php:1109 templates/setup-wizard.php:239
 msgid "Copy"
 msgstr "복사"
 
-#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
-#: includes/class-cwc-onboarding.php:558
+#: includes/class-cwc-onboarding.php:356 includes/class-cwc-onboarding.php:431
+#: includes/class-cwc-onboarding.php:574
 msgid "You do not have permission to do this."
 msgstr "이 작업을 수행할 권한이 없습니다."
 
-#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+#: includes/class-cwc-onboarding.php:600 includes/class-cwc-onboarding.php:752
 msgid "Your currency converter isn’t on your site yet."
 msgstr "통화 변환기가 아직 사이트에 표시되지 않았습니다."
 
-#: includes/class-cwc-onboarding.php:585
+#: includes/class-cwc-onboarding.php:601
 msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
 msgstr "한 번의 클릭으로 추가하세요: 모든 페이지에 플로팅 버튼, 블로그 게시글 하단, 또는 사이드바에 표시할 수 있습니다."
 
-#: includes/class-cwc-onboarding.php:587
+#: includes/class-cwc-onboarding.php:603
 msgid "Choose where it appears"
 msgstr "표시 위치 선택"
 
-#: includes/class-cwc-onboarding.php:588
+#: includes/class-cwc-onboarding.php:604
 msgid "I’ll add it myself"
 msgstr "직접 추가하겠습니다"
 
-#: includes/class-cwc-onboarding.php:666
+#: includes/class-cwc-onboarding.php:682
 msgid "You are not allowed to do that."
 msgstr "이 작업을 할 수 있는 권한이 없습니다."
 
-#: includes/class-cwc-onboarding.php:686
+#: includes/class-cwc-onboarding.php:702
 msgid "Thanks for using Currency Converter Widget."
 msgstr "Currency Converter Widget을 사용해 주셔서 감사합니다."
 
-#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+#: includes/class-cwc-onboarding.php:703 templates/admin-page.php:189
 msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
 msgstr "사이트에서 유용하게 사용하셨다면 WordPress.org에 짧은 리뷰를 남겨주세요. 다른 사이트 운영자에게 도움이 됩니다. 1분 정도 소요됩니다."
 
-#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+#: includes/class-cwc-onboarding.php:705 templates/admin-page.php:191
 msgid "Leave a review"
 msgstr "리뷰 남기기"
 
-#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: includes/class-cwc-onboarding.php:706 templates/admin-page.php:186
 #: templates/admin-page.php:192
 msgid "Maybe later"
 msgstr "나중에 할게요"
 
-#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+#: includes/class-cwc-onboarding.php:707 templates/admin-page.php:195
 msgid "I already did"
 msgstr "이미 작성했습니다"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Ask on the support forum"
 msgstr "지원 포럼에 문의하기"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Something not working?"
 msgstr "문제가 발생하셨나요?"
 
-#: includes/class-cwc-onboarding.php:712
+#: includes/class-cwc-onboarding.php:728
 msgid "Your currency converter is live."
 msgstr "통화 변환기가 활성화되었습니다."
 
-#: includes/class-cwc-onboarding.php:714
+#: includes/class-cwc-onboarding.php:730
 msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
 msgstr "선택한 위젯 영역에 추가되었습니다. 이동 또는 제거는 외모 → 위젯에서 할 수 있습니다."
 
-#: includes/class-cwc-onboarding.php:717
+#: includes/class-cwc-onboarding.php:733
 msgid "Your settings are saved."
 msgstr "설정이 저장되었습니다."
 
-#: includes/class-cwc-onboarding.php:718
+#: includes/class-cwc-onboarding.php:734
 msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
 msgstr "Currency Converter 블록을 원하는 페이지에 추가하거나 아래 표시된 쇼트코드를 붙여넣으세요."
 
-#: includes/class-cwc-onboarding.php:722
+#: includes/class-cwc-onboarding.php:738
 msgid "View your site"
 msgstr "사이트 보기"
 
-#: includes/class-cwc-onboarding.php:737
+#: includes/class-cwc-onboarding.php:753
 msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
 msgstr "아래 ‘표시 위치’에서 플로팅 버튼을 켜거나 게시글 하단에 표시하거나, 원하는 페이지에 블록을 추가하세요."
 
-#: includes/class-cwc-onboarding.php:739
+#: includes/class-cwc-onboarding.php:755
 msgid "Hide"
 msgstr "숨기기"
 
-#: includes/class-cwc-onboarding.php:750
+#: includes/class-cwc-onboarding.php:766
 msgid "It’s missing a feature I need"
 msgstr "필요한 기능이 없습니다"
 
-#: includes/class-cwc-onboarding.php:751
+#: includes/class-cwc-onboarding.php:767
 msgid "It doesn’t match my site’s design"
 msgstr "사이트 디자인과 맞지 않습니다"
 
-#: includes/class-cwc-onboarding.php:752
+#: includes/class-cwc-onboarding.php:768
 msgid "I couldn’t work out how to add it to my site"
 msgstr "사이트에 추가하는 방법을 모르겠습니다"
 
-#: includes/class-cwc-onboarding.php:753
+#: includes/class-cwc-onboarding.php:769
 msgid "It didn’t work or showed an error"
 msgstr "작동하지 않거나 오류가 표시되었습니다"
 
-#: includes/class-cwc-onboarding.php:754
+#: includes/class-cwc-onboarding.php:770
 msgid "I wanted to convert my store’s prices, not show a converter"
 msgstr "상점 가격 변환을 원했지만 변환기만 표시됩니다"
 
-#: includes/class-cwc-onboarding.php:755
+#: includes/class-cwc-onboarding.php:771
 msgid "I’m only deactivating it for a while"
 msgstr "잠시만 비활성화합니다"
 
-#: includes/class-cwc-onboarding.php:756
+#: includes/class-cwc-onboarding.php:772
 msgid "Something else"
 msgstr "기타"
 
-#: includes/class-cwc-onboarding.php:772
+#: includes/class-cwc-onboarding.php:788
 msgid "Before you go, what made you deactivate it?"
 msgstr "떠나시기 전에, 비활성화하신 이유를 알려주세요."
 
-#: includes/class-cwc-onboarding.php:773
+#: includes/class-cwc-onboarding.php:789
 msgid "One click helps us fix what matters. This is optional."
 msgstr "한 번의 클릭으로 중요한 문제를 개선할 수 있습니다. 선택 사항입니다."
 
-#: includes/class-cwc-onboarding.php:774
+#: includes/class-cwc-onboarding.php:790
 msgid "Anything you’d like to add? (optional)"
 msgstr "추가로 남기실 내용이 있으신가요? (선택 사항)"
 
-#: includes/class-cwc-onboarding.php:775
+#: includes/class-cwc-onboarding.php:791
 msgid "Which feature, or what should it look like?"
 msgstr "어떤 기능이 필요하거나 어떤 모습이어야 할까요?"
 
-#: includes/class-cwc-onboarding.php:776
+#: includes/class-cwc-onboarding.php:792
 msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
 msgstr "전송 시 답변, 플러그인 설치 기간, 변환기 활성화 여부, 플러그인·WordPress·사이트 언어 버전이 Currency.Wiki로 전송됩니다. 사이트 주소, 이메일, 개인정보는 포함되지 않습니다."
 
-#: includes/class-cwc-onboarding.php:777
+#: includes/class-cwc-onboarding.php:793
 msgid "Send and deactivate"
 msgstr "전송 후 비활성화"
 
-#: includes/class-cwc-onboarding.php:778
+#: includes/class-cwc-onboarding.php:794
 msgid "Skip and deactivate"
 msgstr "건너뛰고 비활성화"
 
-#: includes/class-cwc-onboarding.php:779
+#: includes/class-cwc-onboarding.php:795
 msgid "Cancel"
 msgstr "취소"
 
-#: includes/class-cwc-onboarding.php:780
+#: includes/class-cwc-onboarding.php:796
 msgid "Deactivating…"
 msgstr "비활성화 중…"
 
@@ -434,7 +432,7 @@ msgstr "고급 빌더"
 msgid "Widget Style"
 msgstr "위젯 스타일"
 
-#: templates/admin-page.php:254
+#: templates/admin-page.php:254 templates/setup-wizard.php:93
 msgid "New"
 msgstr "새로 추가"
 
@@ -567,11 +565,13 @@ msgstr "모양"
 msgid "Theme"
 msgstr "테마"
 
-#: templates/admin-page.php:595 templates/setup-wizard.php:91
+#: templates/admin-page.php:595 templates/setup-wizard.php:39
+#: templates/setup-wizard.php:128
 msgid "Light"
 msgstr "라이트"
 
-#: templates/admin-page.php:600 templates/setup-wizard.php:92
+#: templates/admin-page.php:600 templates/setup-wizard.php:43
+#: templates/setup-wizard.php:129
 msgid "Dark"
 msgstr "다크"
 
@@ -585,7 +585,8 @@ msgstr "강조 색상"
 
 #: templates/admin-page.php:627 templates/admin-page.php:630
 #: templates/admin-page.php:631 templates/admin-page.php:637
-#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+#: templates/setup-wizard.php:116 templates/setup-wizard.php:118
+#: templates/setup-wizard.php:145 templates/setup-wizard.php:147
 msgid "Custom color"
 msgstr "사용자 지정 색상"
 
@@ -598,11 +599,11 @@ msgid "Pick your site’s colors. Borders, softer text and button text are worke
 msgstr "사이트의 색상을 선택하세요. 테두리, 부드러운 텍스트, 버튼 텍스트는 자동으로 조정되어 가독성이 유지됩니다."
 
 #: templates/admin-page.php:661 templates/admin-page.php:663
-#: templates/setup-wizard.php:88
+#: templates/setup-wizard.php:105 templates/setup-wizard.php:125
 msgid "Background"
 msgstr "배경"
 
-#: templates/admin-page.php:668
+#: templates/admin-page.php:668 templates/setup-wizard.php:107
 msgid "Colors from your theme"
 msgstr "테마 색상"
 
@@ -746,11 +747,11 @@ msgstr "기간"
 msgid "Save Settings"
 msgstr "설정 저장"
 
-#: templates/admin-page.php:866 templates/setup-wizard.php:57
+#: templates/admin-page.php:866 templates/setup-wizard.php:74
 msgid "Where it appears"
 msgstr "표시 위치"
 
-#: templates/admin-page.php:877 templates/setup-wizard.php:146
+#: templates/admin-page.php:877 templates/setup-wizard.php:183
 msgid "Floating button on every page"
 msgstr "모든 페이지에 플로팅 버튼"
 
@@ -758,11 +759,11 @@ msgstr "모든 페이지에 플로팅 버튼"
 msgid "A round button in the corner that opens the converter. Uses the settings above."
 msgstr "모서리에 위치한 둥근 버튼으로 변환기를 엽니다. 위의 설정을 사용합니다."
 
-#: templates/admin-page.php:882 templates/setup-wizard.php:151
+#: templates/admin-page.php:882 templates/setup-wizard.php:188
 msgid "Bottom right"
 msgstr "오른쪽 하단"
 
-#: templates/admin-page.php:883 templates/setup-wizard.php:152
+#: templates/admin-page.php:883 templates/setup-wizard.php:189
 msgid "Bottom left"
 msgstr "왼쪽 하단"
 
@@ -778,11 +779,11 @@ msgstr "측면에서의 거리"
 msgid "Move it up if it covers a chat button or cookie banner."
 msgstr "채팅 버튼이나 쿠키 배너를 가릴 경우 위로 이동하세요."
 
-#: templates/admin-page.php:917
+#: templates/admin-page.php:917 templates/setup-wizard.php:281
 msgid "Preview of the button on your pages. Click it to try the converter."
 msgstr "페이지에서 버튼 미리보기입니다. 클릭하여 변환기를 사용해 보세요."
 
-#: templates/admin-page.php:925 templates/setup-wizard.php:160
+#: templates/admin-page.php:925 templates/setup-wizard.php:197
 msgid "Below every blog post"
 msgstr "모든 블로그 글 하단"
 
@@ -790,11 +791,11 @@ msgstr "모든 블로그 글 하단"
 msgid "Posts that already include the converter are skipped."
 msgstr "이미 변환기가 포함된 글은 제외됩니다."
 
-#: templates/admin-page.php:930 templates/setup-wizard.php:165
+#: templates/admin-page.php:930 templates/setup-wizard.php:202
 msgid "Posts only"
 msgstr "글만"
 
-#: templates/admin-page.php:931 templates/setup-wizard.php:166
+#: templates/admin-page.php:931 templates/setup-wizard.php:203
 msgid "Posts and pages"
 msgstr "글 및 페이지"
 
@@ -810,171 +811,183 @@ msgstr "한 번만 추가됩니다. 나중에 외모 → 위젯에서 이동하�
 msgid "Choose a widget area"
 msgstr "위젯 영역 선택"
 
-#: templates/admin-page.php:955
+#: templates/admin-page.php:956 templates/setup-wizard.php:226
+msgid "In a sidebar or footer"
+msgstr "사이드바 또는 푸터에"
+
+#: templates/admin-page.php:957 templates/setup-wizard.php:227
+msgid "Your theme builds its sidebar and footer in the Site Editor. Open it, choose the footer or the template that has a sidebar, and add the “Currency Converter” block."
+msgstr "테마의 사이드바와 푸터는 사이트 편집기에서 만듭니다. 사이트 편집기를 열고, 푸터 또는 사이드바가 포함된 템플릿을 선택한 뒤 “통화 변환기” 블록을 추가하세요."
+
+#: templates/admin-page.php:961 templates/setup-wizard.php:229
+msgid "Open the Site Editor"
+msgstr "사이트 편집기 열기"
+
+#: templates/admin-page.php:967
 msgid "Save placement"
 msgstr "위치 저장"
 
-#: templates/admin-page.php:956
+#: templates/admin-page.php:968
 msgid "For a single page, use the shortcode or block below."
 msgstr "단일 페이지에는 아래의 단축코드나 블록을 사용하세요."
 
-#: templates/admin-page.php:965
+#: templates/admin-page.php:977
 msgid "Shortcode"
 msgstr "쇼트코드"
 
-#: templates/admin-page.php:968
+#: templates/admin-page.php:980
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "이 쇼트코드를 복사하여 모든 게시물, 페이지 또는 위젯 영역에 붙여넣으세요:"
 
-#: templates/admin-page.php:983
+#: templates/admin-page.php:995
 msgid "Theme Compatibility:"
 msgstr "테마 호환성:"
 
-#: templates/admin-page.php:984
+#: templates/admin-page.php:996
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "일부 워드프레스 테마는 위젯 스크립트와 충돌할 수 있습니다. 표시 문제가 발생하면 iframe 모드를 사용해 보세요:"
 
-#: templates/admin-page.php:999
+#: templates/admin-page.php:1011
 msgid "Iframe Limitations:"
 msgstr "Iframe 제한 사항:"
 
-#: templates/admin-page.php:1002 templates/admin-page.php:1085
+#: templates/admin-page.php:1014 templates/admin-page.php:1097
 msgid "Dropdown menus are contained within the widget area"
 msgstr "드롭다운 메뉴는 위젯 영역 내에 포함됩니다"
 
-#: templates/admin-page.php:1003
+#: templates/admin-page.php:1015
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "긴 통화 목록은 위젯 내에서 스크롤이 필요할 수 있습니다"
 
-#: templates/admin-page.php:1004
+#: templates/admin-page.php:1016
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "잠금된 통화 표시 또는 뷰어 스타일 위젯에 가장 적합"
 
-#: templates/admin-page.php:1009
+#: templates/admin-page.php:1021
 msgid "Shortcode Examples"
 msgstr "쇼트코드 예시"
 
-#: templates/admin-page.php:1011
+#: templates/admin-page.php:1023
 msgid "Basic:"
 msgstr "기본:"
 
-#: templates/admin-page.php:1015
+#: templates/admin-page.php:1027
 msgid "Short alias:"
 msgstr "짧은 별칭:"
 
-#: templates/admin-page.php:1019
+#: templates/admin-page.php:1031
 msgid "Custom currencies:"
 msgstr "사용자 정의 통화:"
 
-#: templates/admin-page.php:1023
+#: templates/admin-page.php:1035
 msgid "Dark theme:"
 msgstr "어두운 테마:"
 
-#: templates/admin-page.php:1027
+#: templates/admin-page.php:1039
 msgid "Mini style:"
 msgstr "미니 스타일:"
 
-#: templates/admin-page.php:1031
+#: templates/admin-page.php:1043
 msgid "With chart:"
 msgstr "차트 포함:"
 
-#: templates/admin-page.php:1041
+#: templates/admin-page.php:1053
 msgid "Embed Code (External Sites)"
 msgstr "임베드 코드 (외부 사이트)"
 
-#: templates/admin-page.php:1044
+#: templates/admin-page.php:1056
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "비워드프레스 웹사이트(HTML, Shopify, Wix 등)에 임베드하려면 아래 코드를 사용하세요:"
 
-#: templates/admin-page.php:1051
+#: templates/admin-page.php:1063
 msgid "Script (Recommended)"
 msgstr "스크립트 (권장)"
 
-#: templates/admin-page.php:1055
+#: templates/admin-page.php:1067
 msgid "Iframe (Fallback)"
 msgstr "아이프레임 (대체)"
 
-#: templates/admin-page.php:1066
+#: templates/admin-page.php:1078
 msgid "Script Embed (Recommended)"
 msgstr "스크립트 임베드 (권장)"
 
-#: templates/admin-page.php:1068
+#: templates/admin-page.php:1080
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "주변 콘텐츠 앞에 표시되는 드롭다운 메뉴가 있는 풀 기능 위젯. 상호작용 통화 선택에 가장 적합합니다."
 
-#: templates/admin-page.php:1079
+#: templates/admin-page.php:1091
 msgid "Iframe Embed (Fallback Option)"
 msgstr "아이프레임 임베드 (대체 옵션)"
 
-#: templates/admin-page.php:1081
+#: templates/admin-page.php:1093
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "스크립트 임베드가 웹사이트와 충돌을 일으키는 경우 사용하세요. 격리된 샌드박스에서 작동합니다."
 
-#: templates/admin-page.php:1083
+#: templates/admin-page.php:1095
 msgid "Limitations:"
 msgstr "제한 사항:"
 
-#: templates/admin-page.php:1086
+#: templates/admin-page.php:1098
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "긴 통화 목록은 위젯 내에서 스크롤이 필요합니다."
 
-#: templates/admin-page.php:1087
+#: templates/admin-page.php:1099
 msgid "Best suited for locked currencies or viewer-style widgets"
 msgstr "잠금된 통화 또는 뷰어 스타일 위젯에 가장 적합"
 
-#: templates/admin-page.php:1106
+#: templates/admin-page.php:1118
 msgid "Gutenberg Block"
 msgstr "구텐베르크 블록"
 
-#: templates/admin-page.php:1109
+#: templates/admin-page.php:1121
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "구텐베르크 블록 편집기를 사용하여 위젯을 추가할 수도 있습니다:"
 
-#: templates/admin-page.php:1111
+#: templates/admin-page.php:1123
 msgid "Open the block editor in any post or page"
 msgstr "모든 포스트 또는 페이지에서 블록 편집기를 엽니다."
 
-#: templates/admin-page.php:1112
+#: templates/admin-page.php:1124
 msgid "Click the + button to add a new block"
 msgstr "새 블록을 추가하려면 + 버튼을 클릭하세요."
 
-#: templates/admin-page.php:1113
+#: templates/admin-page.php:1125
 msgid "Search for \"Currency Converter\""
 msgstr "‘통화 변환기’를 검색하세요."
 
-#: templates/admin-page.php:1114
+#: templates/admin-page.php:1126
 msgid "Configure the widget in the block settings sidebar"
 msgstr "블록 설정 사이드바에서 위젯을 구성하세요."
 
-#: templates/admin-page.php:1125
+#: templates/admin-page.php:1137
 msgid "Need Help?"
 msgstr "도움이 필요하신가요?"
 
-#: templates/admin-page.php:1126
+#: templates/admin-page.php:1138
 msgid "Visit our documentation or contact support for assistance."
 msgstr "문서를 방문하거나 지원팀에 문의하여 도움을 받으세요."
 
-#: templates/admin-page.php:1128
+#: templates/admin-page.php:1140
 msgid "View Documentation"
 msgstr "문서 보기"
 
-#: templates/admin-page.php:1141
+#: templates/admin-page.php:1153
 msgid "Live Preview"
 msgstr "실시간 미리보기"
 
-#: templates/admin-page.php:1192
+#: templates/admin-page.php:1204
 msgid "All Widget Styles — Live Preview"
 msgstr "모든 위젯 스타일 — 실시간 미리보기"
 
-#: templates/admin-page.php:1196
+#: templates/admin-page.php:1208
 msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
 msgstr "모든 스타일을 실시간 환율로, 브라우저에서 바로 확인하세요. 각 미리보기는 다른 강조 색상을 사용하므로 원하는 색상을 외모에서 직접 선택해 보세요."
 
-#: templates/admin-page.php:1259
+#: templates/admin-page.php:1271
 msgid "This text color may be hard to read on this background."
 msgstr "이 텍스트 색상은 이 배경에서 읽기 어려울 수 있습니다."
 
-#: templates/admin-page.php:1260
+#: templates/admin-page.php:1272
 msgid "The accent is close to the background, so results use the text color instead."
 msgstr "강조 색상이 배경과 비슷하여 결과에는 텍스트 색상이 사용됩니다."
 
@@ -1006,123 +1019,127 @@ msgstr "핑크"
 msgid "Slate"
 msgstr "슬레이트"
 
-#: templates/setup-wizard.php:47
+#: templates/setup-wizard.php:64
 msgid "Set up your currency converter"
 msgstr "통화 변환기를 설정하세요"
 
-#: templates/setup-wizard.php:52
+#: templates/setup-wizard.php:69
 msgid "Set up your converter in three steps"
 msgstr "세 단계로 변환기를 설정하세요"
 
-#: templates/setup-wizard.php:54
+#: templates/setup-wizard.php:71
 msgid "Setup progress"
 msgstr "설정 진행 상황"
 
-#: templates/setup-wizard.php:55
+#: templates/setup-wizard.php:72
 msgid "Style"
 msgstr "스타일"
 
-#: templates/setup-wizard.php:56
+#: templates/setup-wizard.php:73
 msgid "Look"
 msgstr "모양"
 
-#: templates/setup-wizard.php:70
+#: templates/setup-wizard.php:87
 msgid "Pick a style"
 msgstr "스타일 선택"
 
-#: templates/setup-wizard.php:71
+#: templates/setup-wizard.php:88
 msgid "You can change this at any time. The live preview shows your choice with real rates."
 msgstr "언제든지 변경할 수 있습니다. 실시간 미리보기에서 실제 환율로 확인하세요."
 
-#: templates/setup-wizard.php:85
+#: templates/setup-wizard.php:102
 msgid "Match it to your site"
 msgstr "사이트에 맞추기"
 
-#: templates/setup-wizard.php:90
+#: templates/setup-wizard.php:121
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "배경을 선택하면 어울리는 강조 색상도 함께 선택됩니다. 아래에서 강조 색상을 변경할 수 있습니다."
+
+#: templates/setup-wizard.php:127
 msgid "Follow visitor’s device"
 msgstr "방문자의 기기 설정 따라가기"
 
-#: templates/setup-wizard.php:97
+#: templates/setup-wizard.php:134
 msgid "Accent color"
 msgstr "강조 색상"
 
-#: templates/setup-wizard.php:99
+#: templates/setup-wizard.php:136
 msgid "The first colors come from your theme."
 msgstr "처음 색상은 테마에서 가져옵니다."
 
-#: templates/setup-wizard.php:117
+#: templates/setup-wizard.php:154
 msgid "Convert from"
 msgstr "변환할 통화"
 
-#: templates/setup-wizard.php:125
+#: templates/setup-wizard.php:162
 msgid "Convert to"
 msgstr "변환 대상 통화"
 
-#: templates/setup-wizard.php:133
+#: templates/setup-wizard.php:170
 msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
 msgstr "방문자는 170개 이상의 통화 중에서 자유롭게 선택할 수 있습니다. 더 많은 옵션(언어, 숫자 형식, 차트 기간 등)은 설정 페이지에서 변경하세요."
 
-#: templates/setup-wizard.php:138
+#: templates/setup-wizard.php:175
 msgid "Where should it appear?"
 msgstr "어디에 표시할까요?"
 
-#: templates/setup-wizard.php:139
+#: templates/setup-wizard.php:176
 msgid "Pick one or more. You can turn these off later on the settings page."
 msgstr "하나 이상 선택하세요. 나중에 설정 페이지에서 끌 수 있습니다."
 
-#: templates/setup-wizard.php:147
+#: templates/setup-wizard.php:184
 msgid "A small round button in the corner. Visitors tap it to open the converter."
 msgstr "모서리에 위치한 작은 둥근 버튼입니다. 방문자가 탭하면 변환기가 열립니다."
 
-#: templates/setup-wizard.php:161
+#: templates/setup-wizard.php:198
 msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
 msgstr "글 본문 끝에 표시됩니다. 이미 변환기가 포함된 글은 제외됩니다."
 
-#: templates/setup-wizard.php:174
+#: templates/setup-wizard.php:211
 msgid "In a widget area"
 msgstr "위젯 영역에"
 
-#: templates/setup-wizard.php:175
+#: templates/setup-wizard.php:212
 msgid "Adds it once to the area you choose, such as your sidebar or footer."
 msgstr "선택한 영역(예: 사이드바, 푸터)에 한 번 추가됩니다."
 
-#: templates/setup-wizard.php:179
+#: templates/setup-wizard.php:216
 msgid "Widget area"
 msgstr "위젯 영역"
 
-#: templates/setup-wizard.php:180
+#: templates/setup-wizard.php:217
 msgid "Don’t add to a widget area"
 msgstr "위젯 영역에 추가하지 않음"
 
-#: templates/setup-wizard.php:190
+#: templates/setup-wizard.php:235
 msgid "On a specific page"
 msgstr "특정 페이지에"
 
-#: templates/setup-wizard.php:191
+#: templates/setup-wizard.php:236
 msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
-msgstr "에디터에서 “Currency Converter” 블록을 추가하거나, 이 단축코드를 붙여넣으세요:"
+msgstr "에디터에서 “통화 변환기” 블록을 추가하거나, 이 단축코드를 붙여넣으세요:"
 
-#: templates/setup-wizard.php:201
+#: templates/setup-wizard.php:246
 msgid "Skip setup"
 msgstr "설정 건너뛰기"
 
-#: templates/setup-wizard.php:203
+#: templates/setup-wizard.php:248
 msgid "Back"
 msgstr "뒤로"
 
-#: templates/setup-wizard.php:204
+#: templates/setup-wizard.php:249
 msgid "Next"
 msgstr "다음"
 
-#: templates/setup-wizard.php:205
+#: templates/setup-wizard.php:250
 msgid "Finish setup"
 msgstr "설정 완료"
 
-#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+#: templates/setup-wizard.php:255 templates/setup-wizard.php:256
 msgid "Live preview"
 msgstr "실시간 미리보기"
 
-#: templates/setup-wizard.php:213
+#: templates/setup-wizard.php:258
 msgid "Widget preview"
 msgstr "위젯 미리보기"
 

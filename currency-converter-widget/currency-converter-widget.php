@@ -3,7 +3,7 @@
  * Plugin Name: Currency Converter Widget
  * Plugin URI: https://wordpress.org/plugins/currency-converter-widget/
  * Description: Add a beautiful, customizable currency converter widget to your WordPress site. Real-time exchange rates, 16 widget styles, 170+ currencies. Powered by Currency.Wiki
- * Version: 4.4.0
+ * Version: 4.4.2
  * Author: Currency.Wiki
  * Author URI: https://currency.wiki
  * License: GPL v2 or later
@@ -11,7 +11,7 @@
  * Text Domain: currency-converter-widget
  * Domain Path: /languages
  * Requires at least: 6.0
- * Tested up to: 7.0
+ * Tested up to: 7.1
  * Requires PHP: 7.4
  */
 
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('CWC_VERSION', '4.4.0');
+define('CWC_VERSION', '4.4.2');
 define('CWC_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('CWC_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('CWC_PLUGIN_BASENAME', plugin_basename(__FILE__));
@@ -507,7 +507,7 @@ class Currency_Wiki_Converter {
                     height="%s"
                     frameborder="0"
                     scrolling="no"
-                    style="border-radius: 12px; overflow: hidden; max-width: 100%%;"
+                    style="border-radius: 12px; overflow: hidden; max-width: 100%%; color-scheme: normal;"
                     title="%s"
                     loading="lazy"
                 ></iframe>

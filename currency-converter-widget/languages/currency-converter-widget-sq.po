@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
-"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: assets/js/block-editor.js:435
@@ -79,10 +79,6 @@ msgstr "p.sh., USD,EUR,GBP,JPY,CAD"
 #: assets/js/block-editor.js:876
 msgid "Default Period"
 msgstr "Periudha e Paracaktuar"
-
-#: assets/js/block-editor.js:889
-msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
-msgstr "Zgjedhja e një sfondi zgjedh automatikisht edhe një ngjyrë theksuese që i përshtatet. Mund ta ndryshoni theksin më poshtë."
 
 #: assets/js/block-editor.js:911
 msgid "Clear it to pick dark or white text automatically."
@@ -246,171 +242,173 @@ msgstr "Në Monedhë:"
 msgid "Advanced Settings"
 msgstr "Cilësimet e Avancuara"
 
-#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+#: includes/class-cwc-onboarding.php:217 templates/admin-page.php:910
+#: templates/setup-wizard.php:274
 msgid "Currency converter"
 msgstr "Konvertues i monedhës"
 
-#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
-#: templates/admin-page.php:909
+#: includes/class-cwc-onboarding.php:218 includes/class-cwc-onboarding.php:221
+#: templates/admin-page.php:909 templates/setup-wizard.php:273
 msgid "Close currency converter"
 msgstr "Mbyll konvertuesin e monedhës"
 
-#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+#: includes/class-cwc-onboarding.php:221 templates/admin-page.php:912
+#: templates/setup-wizard.php:276
 msgid "Open currency converter"
 msgstr "Hap konvertuesin e monedhës"
 
-#: includes/class-cwc-onboarding.php:274
+#: includes/class-cwc-onboarding.php:281
 msgid "Copied"
 msgstr "Kopjuar"
 
-#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
-#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+#: includes/class-cwc-onboarding.php:282 templates/admin-page.php:985
+#: templates/admin-page.php:1109 templates/setup-wizard.php:239
 msgid "Copy"
 msgstr "Kopjo"
 
-#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
-#: includes/class-cwc-onboarding.php:558
+#: includes/class-cwc-onboarding.php:356 includes/class-cwc-onboarding.php:431
+#: includes/class-cwc-onboarding.php:574
 msgid "You do not have permission to do this."
 msgstr "Nuk keni leje për ta bërë këtë."
 
-#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+#: includes/class-cwc-onboarding.php:600 includes/class-cwc-onboarding.php:752
 msgid "Your currency converter isn’t on your site yet."
 msgstr "Konvertuesi juaj i monedhës ende nuk është në faqen tuaj."
 
-#: includes/class-cwc-onboarding.php:585
+#: includes/class-cwc-onboarding.php:601
 msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
 msgstr "Shtojeni me një klik: një buton lundrues në çdo faqe, poshtë postimeve të blogut ose në anën tuaj."
 
-#: includes/class-cwc-onboarding.php:587
+#: includes/class-cwc-onboarding.php:603
 msgid "Choose where it appears"
 msgstr "Zgjidhni ku të shfaqet"
 
-#: includes/class-cwc-onboarding.php:588
+#: includes/class-cwc-onboarding.php:604
 msgid "I’ll add it myself"
 msgstr "Do ta shtoj vetë"
 
-#: includes/class-cwc-onboarding.php:666
+#: includes/class-cwc-onboarding.php:682
 msgid "You are not allowed to do that."
 msgstr "Nuk ju lejohet ta bëni këtë."
 
-#: includes/class-cwc-onboarding.php:686
+#: includes/class-cwc-onboarding.php:702
 msgid "Thanks for using Currency Converter Widget."
 msgstr "Faleminderit që përdorni Currency Converter Widget."
 
-#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+#: includes/class-cwc-onboarding.php:703 templates/admin-page.php:189
 msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
 msgstr "Nëse ka qenë i dobishëm në faqen tuaj, një vlerësim i shkurtër në WordPress.org ndihmon pronarët e tjerë të faqeve ta gjejnë. Merr rreth një minutë."
 
-#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+#: includes/class-cwc-onboarding.php:705 templates/admin-page.php:191
 msgid "Leave a review"
 msgstr "Lini një vlerësim"
 
-#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: includes/class-cwc-onboarding.php:706 templates/admin-page.php:186
 #: templates/admin-page.php:192
 msgid "Maybe later"
 msgstr "Ndoshta më vonë"
 
-#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+#: includes/class-cwc-onboarding.php:707 templates/admin-page.php:195
 msgid "I already did"
 msgstr "E kam bërë tashmë"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Ask on the support forum"
 msgstr "Pyetni në forumin e mbështetjes"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Something not working?"
 msgstr "Diçka nuk funksionon?"
 
-#: includes/class-cwc-onboarding.php:712
+#: includes/class-cwc-onboarding.php:728
 msgid "Your currency converter is live."
 msgstr "Konvertuesi juaj i monedhës është aktiv."
 
-#: includes/class-cwc-onboarding.php:714
+#: includes/class-cwc-onboarding.php:730
 msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
 msgstr "U shtua në zonën e widget-it që zgjodhët; lëvizeni ose hiqeni te Pamja → Widget-e."
 
-#: includes/class-cwc-onboarding.php:717
+#: includes/class-cwc-onboarding.php:733
 msgid "Your settings are saved."
 msgstr "Cilësimet tuaja u ruajtën."
 
-#: includes/class-cwc-onboarding.php:718
+#: includes/class-cwc-onboarding.php:734
 msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
 msgstr "Shtoni bllokun Currency Converter në çdo faqe, ose ngjitni kodin e shkurtër më poshtë."
 
-#: includes/class-cwc-onboarding.php:722
+#: includes/class-cwc-onboarding.php:738
 msgid "View your site"
 msgstr "Shikoni faqen tuaj"
 
-#: includes/class-cwc-onboarding.php:737
+#: includes/class-cwc-onboarding.php:753
 msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
 msgstr "Aktivizoni një buton lundrues ose shfaqeni poshtë postimeve tuaja te “Ku shfaqet” më poshtë, ose shtoni bllokun në çdo faqe."
 
-#: includes/class-cwc-onboarding.php:739
+#: includes/class-cwc-onboarding.php:755
 msgid "Hide"
 msgstr "Fshih"
 
-#: includes/class-cwc-onboarding.php:750
+#: includes/class-cwc-onboarding.php:766
 msgid "It’s missing a feature I need"
 msgstr "I mungon një veçori që më duhet"
 
-#: includes/class-cwc-onboarding.php:751
+#: includes/class-cwc-onboarding.php:767
 msgid "It doesn’t match my site’s design"
 msgstr "Nuk përputhet me dizajnin e faqes sime"
 
-#: includes/class-cwc-onboarding.php:752
+#: includes/class-cwc-onboarding.php:768
 msgid "I couldn’t work out how to add it to my site"
 msgstr "Nuk arrita të kuptoj si ta shtoja në faqen time"
 
-#: includes/class-cwc-onboarding.php:753
+#: includes/class-cwc-onboarding.php:769
 msgid "It didn’t work or showed an error"
 msgstr "Nuk funksionoi ose shfaqi një gabim"
 
-#: includes/class-cwc-onboarding.php:754
+#: includes/class-cwc-onboarding.php:770
 msgid "I wanted to convert my store’s prices, not show a converter"
 msgstr "Doja të konvertoja çmimet e dyqanit tim, jo të shfaqja një konvertues"
 
-#: includes/class-cwc-onboarding.php:755
+#: includes/class-cwc-onboarding.php:771
 msgid "I’m only deactivating it for a while"
 msgstr "Jam duke e çaktivizuar vetëm për pak kohë"
 
-#: includes/class-cwc-onboarding.php:756
+#: includes/class-cwc-onboarding.php:772
 msgid "Something else"
 msgstr "Diçka tjetër"
 
-#: includes/class-cwc-onboarding.php:772
+#: includes/class-cwc-onboarding.php:788
 msgid "Before you go, what made you deactivate it?"
 msgstr "Para se të largoheni, çfarë ju bëri ta çaktivizonit?"
 
-#: includes/class-cwc-onboarding.php:773
+#: includes/class-cwc-onboarding.php:789
 msgid "One click helps us fix what matters. This is optional."
 msgstr "Një klik na ndihmon të rregullojmë atë që ka rëndësi. Kjo është opsionale."
 
-#: includes/class-cwc-onboarding.php:774
+#: includes/class-cwc-onboarding.php:790
 msgid "Anything you’d like to add? (optional)"
 msgstr "Ka diçka që dëshironi të shtoni? (opsionale)"
 
-#: includes/class-cwc-onboarding.php:775
+#: includes/class-cwc-onboarding.php:791
 msgid "Which feature, or what should it look like?"
 msgstr "Cilën veçori, ose si duhet të duket?"
 
-#: includes/class-cwc-onboarding.php:776
+#: includes/class-cwc-onboarding.php:792
 msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
 msgstr "Dërgimi ndan përgjigjen tuaj, sa kohë ishte i instaluar shtojca, nëse konvertuesi ishte në faqen tuaj, dhe versionet e shtojcës, WordPress dhe gjuhës së faqes me Currency.Wiki. Nuk dërgohet adresa e faqes, email apo të dhëna personale."
 
-#: includes/class-cwc-onboarding.php:777
+#: includes/class-cwc-onboarding.php:793
 msgid "Send and deactivate"
 msgstr "Dërgo dhe çaktivizo"
 
-#: includes/class-cwc-onboarding.php:778
+#: includes/class-cwc-onboarding.php:794
 msgid "Skip and deactivate"
 msgstr "Kalo dhe çaktivizo"
 
-#: includes/class-cwc-onboarding.php:779
+#: includes/class-cwc-onboarding.php:795
 msgid "Cancel"
 msgstr "Anulo"
 
-#: includes/class-cwc-onboarding.php:780
+#: includes/class-cwc-onboarding.php:796
 msgid "Deactivating…"
 msgstr "Duke çaktivizuar…"
 
@@ -434,7 +432,7 @@ msgstr "Ndërtuesi Avancuar"
 msgid "Widget Style"
 msgstr "Stili i Widget-it"
 
-#: templates/admin-page.php:254
+#: templates/admin-page.php:254 templates/setup-wizard.php:93
 msgid "New"
 msgstr "E re"
 
@@ -567,11 +565,13 @@ msgstr "Pamja"
 msgid "Theme"
 msgstr "Tema"
 
-#: templates/admin-page.php:595 templates/setup-wizard.php:91
+#: templates/admin-page.php:595 templates/setup-wizard.php:39
+#: templates/setup-wizard.php:128
 msgid "Light"
 msgstr "Dritë"
 
-#: templates/admin-page.php:600 templates/setup-wizard.php:92
+#: templates/admin-page.php:600 templates/setup-wizard.php:43
+#: templates/setup-wizard.php:129
 msgid "Dark"
 msgstr "Errësirë"
 
@@ -585,7 +585,8 @@ msgstr "Ngjyra e Akcentit"
 
 #: templates/admin-page.php:627 templates/admin-page.php:630
 #: templates/admin-page.php:631 templates/admin-page.php:637
-#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+#: templates/setup-wizard.php:116 templates/setup-wizard.php:118
+#: templates/setup-wizard.php:145 templates/setup-wizard.php:147
 msgid "Custom color"
 msgstr "Ngjyrë e personalizuar"
 
@@ -598,11 +599,11 @@ msgid "Pick your site’s colors. Borders, softer text and button text are worke
 msgstr "Zgjidhni ngjyrat e faqes suaj. Kufijtë, teksti më i butë dhe teksti i butonit përshtaten nga këto që çdo gjë të mbetet e lexueshme."
 
 #: templates/admin-page.php:661 templates/admin-page.php:663
-#: templates/setup-wizard.php:88
+#: templates/setup-wizard.php:105 templates/setup-wizard.php:125
 msgid "Background"
 msgstr "Sfond"
 
-#: templates/admin-page.php:668
+#: templates/admin-page.php:668 templates/setup-wizard.php:107
 msgid "Colors from your theme"
 msgstr "Ngjyra nga tema juaj"
 
@@ -746,11 +747,11 @@ msgstr "Periudha"
 msgid "Save Settings"
 msgstr "Ruaj Cilësimet"
 
-#: templates/admin-page.php:866 templates/setup-wizard.php:57
+#: templates/admin-page.php:866 templates/setup-wizard.php:74
 msgid "Where it appears"
 msgstr "Ku shfaqet"
 
-#: templates/admin-page.php:877 templates/setup-wizard.php:146
+#: templates/admin-page.php:877 templates/setup-wizard.php:183
 msgid "Floating button on every page"
 msgstr "Buton lundrues në çdo faqe"
 
@@ -758,11 +759,11 @@ msgstr "Buton lundrues në çdo faqe"
 msgid "A round button in the corner that opens the converter. Uses the settings above."
 msgstr "Një buton i rrumbullakët në cep që hap konvertuesin. Përdor cilësimet më sipër."
 
-#: templates/admin-page.php:882 templates/setup-wizard.php:151
+#: templates/admin-page.php:882 templates/setup-wizard.php:188
 msgid "Bottom right"
 msgstr "Poshtë djathtas"
 
-#: templates/admin-page.php:883 templates/setup-wizard.php:152
+#: templates/admin-page.php:883 templates/setup-wizard.php:189
 msgid "Bottom left"
 msgstr "Poshtë majtas"
 
@@ -778,11 +779,11 @@ msgstr "Distanca nga ana"
 msgid "Move it up if it covers a chat button or cookie banner."
 msgstr "Lëvizeni lart nëse mbulon një buton chati ose baner cookies."
 
-#: templates/admin-page.php:917
+#: templates/admin-page.php:917 templates/setup-wizard.php:281
 msgid "Preview of the button on your pages. Click it to try the converter."
 msgstr "Parashikim i butonit në faqet tuaja. Klikoni për të provuar konvertuesin."
 
-#: templates/admin-page.php:925 templates/setup-wizard.php:160
+#: templates/admin-page.php:925 templates/setup-wizard.php:197
 msgid "Below every blog post"
 msgstr "Nën çdo postim në blog"
 
@@ -790,11 +791,11 @@ msgstr "Nën çdo postim në blog"
 msgid "Posts that already include the converter are skipped."
 msgstr "Postimet që tashmë përfshijnë konvertuesin anashkalohen."
 
-#: templates/admin-page.php:930 templates/setup-wizard.php:165
+#: templates/admin-page.php:930 templates/setup-wizard.php:202
 msgid "Posts only"
 msgstr "Vetëm postime"
 
-#: templates/admin-page.php:931 templates/setup-wizard.php:166
+#: templates/admin-page.php:931 templates/setup-wizard.php:203
 msgid "Posts and pages"
 msgstr "Postime dhe faqe"
 
@@ -810,171 +811,183 @@ msgstr "E shton një herë. Mund ta lëvizni ose ta hiqni më vonë te Pamja →
 msgid "Choose a widget area"
 msgstr "Zgjidhni një zonë widget-i"
 
-#: templates/admin-page.php:955
+#: templates/admin-page.php:956 templates/setup-wizard.php:226
+msgid "In a sidebar or footer"
+msgstr "Në një anë ose fundfaqe"
+
+#: templates/admin-page.php:957 templates/setup-wizard.php:227
+msgid "Your theme builds its sidebar and footer in the Site Editor. Open it, choose the footer or the template that has a sidebar, and add the “Currency Converter” block."
+msgstr "Tema juaj ndërton anën dhe fundfaqen në Redaktuesin e Faqes. Hapeni, zgjidhni fundfaqen ose shabllonin që ka anë, dhe shtoni bllokun “Konvertuesi i Monedhës”."
+
+#: templates/admin-page.php:961 templates/setup-wizard.php:229
+msgid "Open the Site Editor"
+msgstr "Hap Redaktuesin e Faqes"
+
+#: templates/admin-page.php:967
 msgid "Save placement"
 msgstr "Ruaj vendosjen"
 
-#: templates/admin-page.php:956
+#: templates/admin-page.php:968
 msgid "For a single page, use the shortcode or block below."
 msgstr "Për një faqe të vetme, përdorni shortcode ose bllokun më poshtë."
 
-#: templates/admin-page.php:965
+#: templates/admin-page.php:977
 msgid "Shortcode"
 msgstr "Kodi i Shkurtër"
 
-#: templates/admin-page.php:968
+#: templates/admin-page.php:980
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Kopjoni këtë kod të shkurtër dhe ngjitni në çdo postim, faqe, ose zonë vegle:"
 
-#: templates/admin-page.php:983
+#: templates/admin-page.php:995
 msgid "Theme Compatibility:"
 msgstr "Përputhshmëria me Temat:"
 
-#: templates/admin-page.php:984
+#: templates/admin-page.php:996
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Disa tema të WordPress mund të kenë konflikte me skriptin e veglës. Nëse përjetoni probleme me shfaqjen, provoni të përdorni modalitetin iframe:"
 
-#: templates/admin-page.php:999
+#: templates/admin-page.php:1011
 msgid "Iframe Limitations:"
 msgstr "Kufizimet e Iframe:"
 
-#: templates/admin-page.php:1002 templates/admin-page.php:1085
+#: templates/admin-page.php:1014 templates/admin-page.php:1097
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Menutë me rënie janë të përfshira brenda zonës së veglës"
 
-#: templates/admin-page.php:1003
+#: templates/admin-page.php:1015
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Listat e gjata të monedhave mund të kërkojnë rrotullim brenda veglës"
 
-#: templates/admin-page.php:1004
+#: templates/admin-page.php:1016
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Më së miri për shfaqjet e bllokuara të monedhës ose veglat e stilit shikues"
 
-#: templates/admin-page.php:1009
+#: templates/admin-page.php:1021
 msgid "Shortcode Examples"
 msgstr "Shembuj të Kodit të Shkurtër"
 
-#: templates/admin-page.php:1011
+#: templates/admin-page.php:1023
 msgid "Basic:"
 msgstr "Bazik:"
 
-#: templates/admin-page.php:1015
+#: templates/admin-page.php:1027
 msgid "Short alias:"
 msgstr "Shkurtore:"
 
-#: templates/admin-page.php:1019
+#: templates/admin-page.php:1031
 msgid "Custom currencies:"
 msgstr "Monedha të personalizuara:"
 
-#: templates/admin-page.php:1023
+#: templates/admin-page.php:1035
 msgid "Dark theme:"
 msgstr "Tema e errët:"
 
-#: templates/admin-page.php:1027
+#: templates/admin-page.php:1039
 msgid "Mini style:"
 msgstr "Stili mini:"
 
-#: templates/admin-page.php:1031
+#: templates/admin-page.php:1043
 msgid "With chart:"
 msgstr "Me grafik:"
 
-#: templates/admin-page.php:1041
+#: templates/admin-page.php:1053
 msgid "Embed Code (External Sites)"
 msgstr "Kodi i Embed (Site të Jashtme)"
 
-#: templates/admin-page.php:1044
+#: templates/admin-page.php:1056
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Për embedding në faqe që nuk janë WordPress (HTML, Shopify, Wix, etj.), përdorni kodin më poshtë:"
 
-#: templates/admin-page.php:1051
+#: templates/admin-page.php:1063
 msgid "Script (Recommended)"
 msgstr "Script (Të rekomanduar)"
 
-#: templates/admin-page.php:1055
+#: templates/admin-page.php:1067
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Zgjidhja rezervë)"
 
-#: templates/admin-page.php:1066
+#: templates/admin-page.php:1078
 msgid "Script Embed (Recommended)"
 msgstr "Script Embed (Të rekomanduar)"
 
-#: templates/admin-page.php:1068
+#: templates/admin-page.php:1080
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Widget me funksionalitete të plota me menu të rënda që shfaqen përpara përmbajtjes përreth. Më i miri për zgjedhjen interaktive të monedhës."
 
-#: templates/admin-page.php:1079
+#: templates/admin-page.php:1091
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe Embed (Zgjidhja rezervë)"
 
-#: templates/admin-page.php:1081
+#: templates/admin-page.php:1093
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Përdorni këtë nëse embed-i i skriptit shkakton konflikte me faqen tuaj. Funksionon në një sandbox të izoluar."
 
-#: templates/admin-page.php:1083
+#: templates/admin-page.php:1095
 msgid "Limitations:"
 msgstr "Kufizimet:"
 
-#: templates/admin-page.php:1086
+#: templates/admin-page.php:1098
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Listat e gjata të monedhave kërkojnë skroll në brendësi të widget-it"
 
-#: templates/admin-page.php:1087
+#: templates/admin-page.php:1099
 msgid "Best suited for locked currencies or viewer-style widgets"
 msgstr "Më së miri për monedhat e bllokuara ose veglat e stilit shikues"
 
-#: templates/admin-page.php:1106
+#: templates/admin-page.php:1118
 msgid "Gutenberg Block"
 msgstr "Blloku Gutenberg"
 
-#: templates/admin-page.php:1109
+#: templates/admin-page.php:1121
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Mund të shtoni gjithashtu widget-in duke përdorur redaktorin e bllokut Gutenberg:"
 
-#: templates/admin-page.php:1111
+#: templates/admin-page.php:1123
 msgid "Open the block editor in any post or page"
 msgstr "Hapni redaktorin e bllokut në çdo postim ose faqe"
 
-#: templates/admin-page.php:1112
+#: templates/admin-page.php:1124
 msgid "Click the + button to add a new block"
 msgstr "Klikoni butonin + për të shtuar një bllok të ri"
 
-#: templates/admin-page.php:1113
+#: templates/admin-page.php:1125
 msgid "Search for \"Currency Converter\""
 msgstr "Kërkoni për \"Konvertuesi i Monedhës\""
 
-#: templates/admin-page.php:1114
+#: templates/admin-page.php:1126
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Konfiguroni widget-in në anën e cilësimeve të bllokut"
 
-#: templates/admin-page.php:1125
+#: templates/admin-page.php:1137
 msgid "Need Help?"
 msgstr "Keni Nevojë për Ndihmë?"
 
-#: templates/admin-page.php:1126
+#: templates/admin-page.php:1138
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Vizitoni dokumentacionin tonë ose kontaktoni mbështetje për ndihmë."
 
-#: templates/admin-page.php:1128
+#: templates/admin-page.php:1140
 msgid "View Documentation"
 msgstr "Shih Dokumentacionin"
 
-#: templates/admin-page.php:1141
+#: templates/admin-page.php:1153
 msgid "Live Preview"
 msgstr "Parapamje në Kohë Reale"
 
-#: templates/admin-page.php:1192
+#: templates/admin-page.php:1204
 msgid "All Widget Styles — Live Preview"
 msgstr "Të gjitha stilet e widget-it — Parashikim i drejtpërdrejtë"
 
-#: templates/admin-page.php:1196
+#: templates/admin-page.php:1208
 msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
 msgstr "Çdo stil me norma të drejtpërdrejta, që përditësohen këtu në shfletuesin tuaj. Çdo parashikim përdor një ngjyrë të ndryshme theksuese që të shihni si duket çdo ngjyrë — zgjidhni tuajën te Pamja më sipër."
 
-#: templates/admin-page.php:1259
+#: templates/admin-page.php:1271
 msgid "This text color may be hard to read on this background."
 msgstr "Kjo ngjyrë teksti mund të jetë e vështirë për t’u lexuar në këtë sfond."
 
-#: templates/admin-page.php:1260
+#: templates/admin-page.php:1272
 msgid "The accent is close to the background, so results use the text color instead."
 msgstr "Theksi është afër sfondit, ndaj rezultatet përdorin ngjyrën e tekstit."
 
@@ -1006,123 +1019,127 @@ msgstr "Rozë"
 msgid "Slate"
 msgstr "Gri"
 
-#: templates/setup-wizard.php:47
+#: templates/setup-wizard.php:64
 msgid "Set up your currency converter"
 msgstr "Konfiguro konvertuesin tënd të monedhës"
 
-#: templates/setup-wizard.php:52
+#: templates/setup-wizard.php:69
 msgid "Set up your converter in three steps"
 msgstr "Konfiguro konvertuesin tënd në tre hapa"
 
-#: templates/setup-wizard.php:54
+#: templates/setup-wizard.php:71
 msgid "Setup progress"
 msgstr "Ecuria e konfigurimit"
 
-#: templates/setup-wizard.php:55
+#: templates/setup-wizard.php:72
 msgid "Style"
 msgstr "Stili"
 
-#: templates/setup-wizard.php:56
+#: templates/setup-wizard.php:73
 msgid "Look"
 msgstr "Pamja"
 
-#: templates/setup-wizard.php:70
+#: templates/setup-wizard.php:87
 msgid "Pick a style"
 msgstr "Zgjidh një stil"
 
-#: templates/setup-wizard.php:71
+#: templates/setup-wizard.php:88
 msgid "You can change this at any time. The live preview shows your choice with real rates."
 msgstr "Mund ta ndryshoni këtë në çdo kohë. Parashikimi i drejtpërdrejtë tregon zgjedhjen tuaj me norma reale."
 
-#: templates/setup-wizard.php:85
+#: templates/setup-wizard.php:102
 msgid "Match it to your site"
 msgstr "Përshtate me faqen tënde"
 
-#: templates/setup-wizard.php:90
+#: templates/setup-wizard.php:121
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Zgjedhja e një sfondi zgjedh automatikisht edhe një ngjyrë theksuese që i përshtatet. Mund ta ndryshoni theksin më poshtë."
+
+#: templates/setup-wizard.php:127
 msgid "Follow visitor’s device"
 msgstr "Ndiq pajisjen e vizitorit"
 
-#: templates/setup-wizard.php:97
+#: templates/setup-wizard.php:134
 msgid "Accent color"
 msgstr "Ngjyra theksuese"
 
-#: templates/setup-wizard.php:99
+#: templates/setup-wizard.php:136
 msgid "The first colors come from your theme."
 msgstr "Ngjyrat e para vijnë nga tema juaj."
 
-#: templates/setup-wizard.php:117
+#: templates/setup-wizard.php:154
 msgid "Convert from"
 msgstr "Konverto nga"
 
-#: templates/setup-wizard.php:125
+#: templates/setup-wizard.php:162
 msgid "Convert to"
 msgstr "Konverto në"
 
-#: templates/setup-wizard.php:133
+#: templates/setup-wizard.php:170
 msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
 msgstr "Vizitorët mund të zgjedhin çdo nga 170+ monedha. Më shumë opsione (gjuha, formati i numrave, periudha e grafikut) janë në faqen e cilësimeve."
 
-#: templates/setup-wizard.php:138
+#: templates/setup-wizard.php:175
 msgid "Where should it appear?"
 msgstr "Ku duhet të shfaqet?"
 
-#: templates/setup-wizard.php:139
+#: templates/setup-wizard.php:176
 msgid "Pick one or more. You can turn these off later on the settings page."
 msgstr "Zgjidh një ose më shumë. Mund t’i çaktivizoni këto më vonë nga faqja e cilësimeve."
 
-#: templates/setup-wizard.php:147
+#: templates/setup-wizard.php:184
 msgid "A small round button in the corner. Visitors tap it to open the converter."
 msgstr "Një buton i vogël i rrumbullakët në cep. Vizitorët e prekin për të hapur konvertuesin."
 
-#: templates/setup-wizard.php:161
+#: templates/setup-wizard.php:198
 msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
 msgstr "Shfaqet në fund të tekstit të postimit. Postimet që tashmë përfshijnë konvertuesin anashkalohen."
 
-#: templates/setup-wizard.php:174
+#: templates/setup-wizard.php:211
 msgid "In a widget area"
 msgstr "Në një zonë widget-i"
 
-#: templates/setup-wizard.php:175
+#: templates/setup-wizard.php:212
 msgid "Adds it once to the area you choose, such as your sidebar or footer."
 msgstr "E shton një herë në zonën që zgjidhni, siç është anësorja ose fundfaqja."
 
-#: templates/setup-wizard.php:179
+#: templates/setup-wizard.php:216
 msgid "Widget area"
 msgstr "Zona e widget-it"
 
-#: templates/setup-wizard.php:180
+#: templates/setup-wizard.php:217
 msgid "Don’t add to a widget area"
 msgstr "Mos e shto në një zonë widget-i"
 
-#: templates/setup-wizard.php:190
+#: templates/setup-wizard.php:235
 msgid "On a specific page"
 msgstr "Në një faqe të caktuar"
 
-#: templates/setup-wizard.php:191
+#: templates/setup-wizard.php:236
 msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
-msgstr "Në redaktues, shtoni bllokun “Currency Converter” ose ngjitni këtë shortcode:"
+msgstr "Në redaktues, shtoni bllokun “Konvertuesi i Monedhës” ose ngjitni këtë shortcode:"
 
-#: templates/setup-wizard.php:201
+#: templates/setup-wizard.php:246
 msgid "Skip setup"
 msgstr "Anashkalo konfigurimin"
 
-#: templates/setup-wizard.php:203
+#: templates/setup-wizard.php:248
 msgid "Back"
 msgstr "Prapa"
 
-#: templates/setup-wizard.php:204
+#: templates/setup-wizard.php:249
 msgid "Next"
 msgstr "Tjetër"
 
-#: templates/setup-wizard.php:205
+#: templates/setup-wizard.php:250
 msgid "Finish setup"
 msgstr "Përfundo konfigurimin"
 
-#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+#: templates/setup-wizard.php:255 templates/setup-wizard.php:256
 msgid "Live preview"
 msgstr "Parashikim i drejtpërdrejtë"
 
-#: templates/setup-wizard.php:213
+#: templates/setup-wizard.php:258
 msgid "Widget preview"
 msgstr "Parashikim i widget-it"
 

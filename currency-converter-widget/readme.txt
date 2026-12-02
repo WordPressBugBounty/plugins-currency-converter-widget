@@ -2,9 +2,9 @@
 Contributors: currencywiki
 Tags: currency converter, exchange rates, currency calculator, forex, money converter
 Requires at least: 6.0
-Tested up to: 7.2
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 4.4.0
+Stable tag: 4.4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -167,6 +167,19 @@ You can disable the clickable link, but the branding text is always shown.
 6. Gutenberg Block Editor - Settings Panel
 
 == Changelog ==
+
+= 4.4.2 =
+* New: On block themes, setup and settings explain how to add the converter to your sidebar or footer, with a button that opens the Site Editor
+* Fixed: The floating button preview now fits the widget exactly for every style, with no empty space under the classic styles
+* Fixed: Spacing between the color hints and the swatches on the setup screen
+* Fixed: Translations now use the block's own name, as shown in the block editor
+
+= 4.4.1 =
+* Improved: The setup screen lists the five new color styles first, marked New
+* Improved: Picking a new color style in setup now lets you choose its background color, and an accent that goes with it is picked for you
+* Improved: Ticking "Floating button" in setup shows how the button and converter will look on your pages
+* Fixed: Iframe embeds no longer show a white box around the widget on sites with a dark color scheme
+
 = 4.4.0 =
 * New: Five styles that use your site's own colors - Split, Classic Card, Pocket Table (rate, 30-day chart and a table of common amounts), Rate List and Inline Bar
 * New: Pick the background and text color as well as the accent, with swatches from your theme's color palette; borders, softer text and button text are worked out so everything stays readable
@@ -237,6 +250,12 @@ You can disable the clickable link, but the branding text is always shown.
 * Initial release
 
 == Upgrade Notice ==
+
+= 4.4.2 =
+Shows how to add the converter to a sidebar or footer on block themes, and fixes the floating button preview.
+
+= 4.4.1 =
+Setup now offers background colors for the new color styles and previews the floating button.
 
 = 4.4.0 =
 Adds five converter styles that take your site's own colors, floating button position controls, and complete translations of the settings screens in 77 languages.

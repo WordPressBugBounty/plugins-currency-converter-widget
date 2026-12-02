@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
-"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: assets/js/block-editor.js:435
@@ -79,10 +79,6 @@ msgstr "مثلاً، USD,EUR,GBP,JPY,CAD"
 #: assets/js/block-editor.js:876
 msgid "Default Period"
 msgstr "دوره پیش‌فرض"
-
-#: assets/js/block-editor.js:889
-msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
-msgstr "با انتخاب یک پس‌زمینه، یک رنگ تأکیدی هماهنگ نیز انتخاب می‌شود. همچنان می‌توانید رنگ تأکیدی را در پایین تغییر دهید."
 
 #: assets/js/block-editor.js:911
 msgid "Clear it to pick dark or white text automatically."
@@ -246,171 +242,173 @@ msgstr "به ارز:"
 msgid "Advanced Settings"
 msgstr "تنظیمات پیشرفته"
 
-#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+#: includes/class-cwc-onboarding.php:217 templates/admin-page.php:910
+#: templates/setup-wizard.php:274
 msgid "Currency converter"
 msgstr "تبدیل‌کننده ارز"
 
-#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
-#: templates/admin-page.php:909
+#: includes/class-cwc-onboarding.php:218 includes/class-cwc-onboarding.php:221
+#: templates/admin-page.php:909 templates/setup-wizard.php:273
 msgid "Close currency converter"
 msgstr "بستن تبدیل‌کننده ارز"
 
-#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+#: includes/class-cwc-onboarding.php:221 templates/admin-page.php:912
+#: templates/setup-wizard.php:276
 msgid "Open currency converter"
 msgstr "باز کردن تبدیل‌کننده ارز"
 
-#: includes/class-cwc-onboarding.php:274
+#: includes/class-cwc-onboarding.php:281
 msgid "Copied"
 msgstr "کپی شد"
 
-#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
-#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+#: includes/class-cwc-onboarding.php:282 templates/admin-page.php:985
+#: templates/admin-page.php:1109 templates/setup-wizard.php:239
 msgid "Copy"
 msgstr "کپی"
 
-#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
-#: includes/class-cwc-onboarding.php:558
+#: includes/class-cwc-onboarding.php:356 includes/class-cwc-onboarding.php:431
+#: includes/class-cwc-onboarding.php:574
 msgid "You do not have permission to do this."
 msgstr "شما اجازه انجام این کار را ندارید."
 
-#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+#: includes/class-cwc-onboarding.php:600 includes/class-cwc-onboarding.php:752
 msgid "Your currency converter isn’t on your site yet."
 msgstr "تبدیل‌کننده ارز شما هنوز در سایت قرار نگرفته است."
 
-#: includes/class-cwc-onboarding.php:585
+#: includes/class-cwc-onboarding.php:601
 msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
 msgstr "با یک کلیک اضافه کنید: دکمه شناور در همه صفحات، زیر پست‌های وبلاگ یا در نوار کناری."
 
-#: includes/class-cwc-onboarding.php:587
+#: includes/class-cwc-onboarding.php:603
 msgid "Choose where it appears"
 msgstr "انتخاب کنید کجا نمایش داده شود"
 
-#: includes/class-cwc-onboarding.php:588
+#: includes/class-cwc-onboarding.php:604
 msgid "I’ll add it myself"
 msgstr "خودم اضافه می‌کنم"
 
-#: includes/class-cwc-onboarding.php:666
+#: includes/class-cwc-onboarding.php:682
 msgid "You are not allowed to do that."
 msgstr "شما مجاز به انجام این کار نیستید."
 
-#: includes/class-cwc-onboarding.php:686
+#: includes/class-cwc-onboarding.php:702
 msgid "Thanks for using Currency Converter Widget."
 msgstr "از استفاده شما از Currency Converter Widget سپاسگزاریم."
 
-#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+#: includes/class-cwc-onboarding.php:703 templates/admin-page.php:189
 msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
 msgstr "اگر این ابزار در سایت شما مفید بوده است، یک نقد کوتاه در WordPress.org به دیگران کمک می‌کند آن را پیدا کنند. حدود یک دقیقه زمان می‌برد."
 
-#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+#: includes/class-cwc-onboarding.php:705 templates/admin-page.php:191
 msgid "Leave a review"
 msgstr "ثبت نظر"
 
-#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: includes/class-cwc-onboarding.php:706 templates/admin-page.php:186
 #: templates/admin-page.php:192
 msgid "Maybe later"
 msgstr "شاید بعداً"
 
-#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+#: includes/class-cwc-onboarding.php:707 templates/admin-page.php:195
 msgid "I already did"
 msgstr "قبلاً انجام دادم"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Ask on the support forum"
 msgstr "در انجمن پشتیبانی بپرسید"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Something not working?"
 msgstr "چیزی کار نمی‌کند؟"
 
-#: includes/class-cwc-onboarding.php:712
+#: includes/class-cwc-onboarding.php:728
 msgid "Your currency converter is live."
 msgstr "تبدیل‌کننده ارز شما فعال است."
 
-#: includes/class-cwc-onboarding.php:714
+#: includes/class-cwc-onboarding.php:730
 msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
 msgstr "در ناحیه ویجت انتخابی شما اضافه شد؛ برای جابجایی یا حذف به نمایش → ابزارک‌ها بروید."
 
-#: includes/class-cwc-onboarding.php:717
+#: includes/class-cwc-onboarding.php:733
 msgid "Your settings are saved."
 msgstr "تنظیمات شما ذخیره شد."
 
-#: includes/class-cwc-onboarding.php:718
+#: includes/class-cwc-onboarding.php:734
 msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
 msgstr "بلوک تبدیل‌کننده ارز را به هر صفحه اضافه کنید یا کد کوتاه زیر را جای‌گذاری کنید."
 
-#: includes/class-cwc-onboarding.php:722
+#: includes/class-cwc-onboarding.php:738
 msgid "View your site"
 msgstr "مشاهده سایت"
 
-#: includes/class-cwc-onboarding.php:737
+#: includes/class-cwc-onboarding.php:753
 msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
 msgstr "دکمه شناور را فعال کنید یا آن را زیر پست‌ها در بخش «محل نمایش» زیر نشان دهید، یا بلوک را به هر صفحه اضافه کنید."
 
-#: includes/class-cwc-onboarding.php:739
+#: includes/class-cwc-onboarding.php:755
 msgid "Hide"
 msgstr "مخفی کردن"
 
-#: includes/class-cwc-onboarding.php:750
+#: includes/class-cwc-onboarding.php:766
 msgid "It’s missing a feature I need"
 msgstr "یک ویژگی مورد نیاز من را ندارد"
 
-#: includes/class-cwc-onboarding.php:751
+#: includes/class-cwc-onboarding.php:767
 msgid "It doesn’t match my site’s design"
 msgstr "با طراحی سایت من هماهنگ نیست"
 
-#: includes/class-cwc-onboarding.php:752
+#: includes/class-cwc-onboarding.php:768
 msgid "I couldn’t work out how to add it to my site"
 msgstr "نتوانستم آن را به سایت اضافه کنم"
 
-#: includes/class-cwc-onboarding.php:753
+#: includes/class-cwc-onboarding.php:769
 msgid "It didn’t work or showed an error"
 msgstr "کار نکرد یا خطا نمایش داد"
 
-#: includes/class-cwc-onboarding.php:754
+#: includes/class-cwc-onboarding.php:770
 msgid "I wanted to convert my store’s prices, not show a converter"
 msgstr "می‌خواستم قیمت‌های فروشگاه را تبدیل کنم، نه فقط یک مبدل نمایش دهم"
 
-#: includes/class-cwc-onboarding.php:755
+#: includes/class-cwc-onboarding.php:771
 msgid "I’m only deactivating it for a while"
 msgstr "فقط برای مدتی غیرفعال می‌کنم"
 
-#: includes/class-cwc-onboarding.php:756
+#: includes/class-cwc-onboarding.php:772
 msgid "Something else"
 msgstr "دلیل دیگری"
 
-#: includes/class-cwc-onboarding.php:772
+#: includes/class-cwc-onboarding.php:788
 msgid "Before you go, what made you deactivate it?"
 msgstr "قبل از خروج، چه چیزی باعث شد آن را غیرفعال کنید؟"
 
-#: includes/class-cwc-onboarding.php:773
+#: includes/class-cwc-onboarding.php:789
 msgid "One click helps us fix what matters. This is optional."
 msgstr "یک کلیک به ما کمک می‌کند مشکل را رفع کنیم. این بخش اختیاری است."
 
-#: includes/class-cwc-onboarding.php:774
+#: includes/class-cwc-onboarding.php:790
 msgid "Anything you’d like to add? (optional)"
 msgstr "موردی هست که می‌خواهید اضافه کنید؟ (اختیاری)"
 
-#: includes/class-cwc-onboarding.php:775
+#: includes/class-cwc-onboarding.php:791
 msgid "Which feature, or what should it look like?"
 msgstr "کدام ویژگی یا باید چه ظاهری داشته باشد؟"
 
-#: includes/class-cwc-onboarding.php:776
+#: includes/class-cwc-onboarding.php:792
 msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
 msgstr "با ارسال، پاسخ شما، مدت نصب افزونه، فعال بودن مبدل در سایت و نسخه‌های افزونه، وردپرس و زبان سایت با Currency.Wiki به اشتراک گذاشته می‌شود. هیچ آدرس سایت، ایمیل یا اطلاعات شخصی ارسال نمی‌شود."
 
-#: includes/class-cwc-onboarding.php:777
+#: includes/class-cwc-onboarding.php:793
 msgid "Send and deactivate"
 msgstr "ارسال و غیرفعال کردن"
 
-#: includes/class-cwc-onboarding.php:778
+#: includes/class-cwc-onboarding.php:794
 msgid "Skip and deactivate"
 msgstr "رد کردن و غیرفعال کردن"
 
-#: includes/class-cwc-onboarding.php:779
+#: includes/class-cwc-onboarding.php:795
 msgid "Cancel"
 msgstr "انصراف"
 
-#: includes/class-cwc-onboarding.php:780
+#: includes/class-cwc-onboarding.php:796
 msgid "Deactivating…"
 msgstr "در حال غیرفعال‌سازی…"
 
@@ -434,7 +432,7 @@ msgstr "سازنده پیشرفته"
 msgid "Widget Style"
 msgstr "سبک ویجت"
 
-#: templates/admin-page.php:254
+#: templates/admin-page.php:254 templates/setup-wizard.php:93
 msgid "New"
 msgstr "جدید"
 
@@ -567,11 +565,13 @@ msgstr "ظاهر"
 msgid "Theme"
 msgstr "تم"
 
-#: templates/admin-page.php:595 templates/setup-wizard.php:91
+#: templates/admin-page.php:595 templates/setup-wizard.php:39
+#: templates/setup-wizard.php:128
 msgid "Light"
 msgstr "روشن"
 
-#: templates/admin-page.php:600 templates/setup-wizard.php:92
+#: templates/admin-page.php:600 templates/setup-wizard.php:43
+#: templates/setup-wizard.php:129
 msgid "Dark"
 msgstr "تاریک"
 
@@ -585,7 +585,8 @@ msgstr "رنگ تأکید"
 
 #: templates/admin-page.php:627 templates/admin-page.php:630
 #: templates/admin-page.php:631 templates/admin-page.php:637
-#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+#: templates/setup-wizard.php:116 templates/setup-wizard.php:118
+#: templates/setup-wizard.php:145 templates/setup-wizard.php:147
 msgid "Custom color"
 msgstr "رنگ سفارشی"
 
@@ -598,11 +599,11 @@ msgid "Pick your site’s colors. Borders, softer text and button text are worke
 msgstr "رنگ‌های سایت خود را انتخاب کنید. حاشیه‌ها، متن ملایم‌تر و متن دکمه بر اساس آن‌ها تنظیم می‌شوند تا همه چیز خوانا بماند."
 
 #: templates/admin-page.php:661 templates/admin-page.php:663
-#: templates/setup-wizard.php:88
+#: templates/setup-wizard.php:105 templates/setup-wizard.php:125
 msgid "Background"
 msgstr "پس‌زمینه"
 
-#: templates/admin-page.php:668
+#: templates/admin-page.php:668 templates/setup-wizard.php:107
 msgid "Colors from your theme"
 msgstr "رنگ‌ها از قالب شما"
 
@@ -746,11 +747,11 @@ msgstr "دوره"
 msgid "Save Settings"
 msgstr "ذخیره تنظیمات"
 
-#: templates/admin-page.php:866 templates/setup-wizard.php:57
+#: templates/admin-page.php:866 templates/setup-wizard.php:74
 msgid "Where it appears"
 msgstr "محل نمایش"
 
-#: templates/admin-page.php:877 templates/setup-wizard.php:146
+#: templates/admin-page.php:877 templates/setup-wizard.php:183
 msgid "Floating button on every page"
 msgstr "دکمه شناور در تمام صفحات"
 
@@ -758,11 +759,11 @@ msgstr "دکمه شناور در تمام صفحات"
 msgid "A round button in the corner that opens the converter. Uses the settings above."
 msgstr "یک دکمه گرد در گوشه که مبدل را باز می‌کند. از تنظیمات بالا استفاده می‌کند."
 
-#: templates/admin-page.php:882 templates/setup-wizard.php:151
+#: templates/admin-page.php:882 templates/setup-wizard.php:188
 msgid "Bottom right"
 msgstr "پایین راست"
 
-#: templates/admin-page.php:883 templates/setup-wizard.php:152
+#: templates/admin-page.php:883 templates/setup-wizard.php:189
 msgid "Bottom left"
 msgstr "پایین چپ"
 
@@ -778,11 +779,11 @@ msgstr "فاصله از کناره"
 msgid "Move it up if it covers a chat button or cookie banner."
 msgstr "اگر روی دکمه چت یا بنر کوکی قرار گرفت، آن را بالاتر ببرید."
 
-#: templates/admin-page.php:917
+#: templates/admin-page.php:917 templates/setup-wizard.php:281
 msgid "Preview of the button on your pages. Click it to try the converter."
 msgstr "پیش‌نمایش دکمه در صفحات شما. برای تست مبدل روی آن کلیک کنید."
 
-#: templates/admin-page.php:925 templates/setup-wizard.php:160
+#: templates/admin-page.php:925 templates/setup-wizard.php:197
 msgid "Below every blog post"
 msgstr "زیر هر پست وبلاگ"
 
@@ -790,11 +791,11 @@ msgstr "زیر هر پست وبلاگ"
 msgid "Posts that already include the converter are skipped."
 msgstr "پست‌هایی که قبلاً مبدل دارند، رد می‌شوند."
 
-#: templates/admin-page.php:930 templates/setup-wizard.php:165
+#: templates/admin-page.php:930 templates/setup-wizard.php:202
 msgid "Posts only"
 msgstr "فقط پست‌ها"
 
-#: templates/admin-page.php:931 templates/setup-wizard.php:166
+#: templates/admin-page.php:931 templates/setup-wizard.php:203
 msgid "Posts and pages"
 msgstr "پست‌ها و برگه‌ها"
 
@@ -810,171 +811,183 @@ msgstr "یک بار اضافه می‌شود. بعداً می‌توانید آ�
 msgid "Choose a widget area"
 msgstr "یک ناحیه ویجت را انتخاب کنید"
 
-#: templates/admin-page.php:955
+#: templates/admin-page.php:956 templates/setup-wizard.php:226
+msgid "In a sidebar or footer"
+msgstr "در نوار کناری یا پاورقی"
+
+#: templates/admin-page.php:957 templates/setup-wizard.php:227
+msgid "Your theme builds its sidebar and footer in the Site Editor. Open it, choose the footer or the template that has a sidebar, and add the “Currency Converter” block."
+msgstr "قالب شما نوار کناری و پاورقی را در ویرایشگر سایت می‌سازد. آن را باز کنید، پاورقی یا قالب دارای نوار کناری را انتخاب کنید و بلوک «تبدیل کننده ارز» را اضافه کنید."
+
+#: templates/admin-page.php:961 templates/setup-wizard.php:229
+msgid "Open the Site Editor"
+msgstr "ویرایشگر سایت را باز کنید"
+
+#: templates/admin-page.php:967
 msgid "Save placement"
 msgstr "ذخیره محل قرارگیری"
 
-#: templates/admin-page.php:956
+#: templates/admin-page.php:968
 msgid "For a single page, use the shortcode or block below."
 msgstr "برای یک صفحه خاص، از کد کوتاه یا بلوک زیر استفاده کنید."
 
-#: templates/admin-page.php:965
+#: templates/admin-page.php:977
 msgid "Shortcode"
 msgstr "کد کوتاه"
 
-#: templates/admin-page.php:968
+#: templates/admin-page.php:980
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "این کد کوتاه را کپی کنید و در هر پست، صفحه یا ناحیه ویجت بچسبانید:"
 
-#: templates/admin-page.php:983
+#: templates/admin-page.php:995
 msgid "Theme Compatibility:"
 msgstr "سازگاری با تم:"
 
-#: templates/admin-page.php:984
+#: templates/admin-page.php:996
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "برخی از تم‌های وردپرس ممکن است با اسکریپت ویجت تداخل داشته باشند. اگر با مشکلات نمایش مواجه شدید، سعی کنید از حالت iframe استفاده کنید:"
 
-#: templates/admin-page.php:999
+#: templates/admin-page.php:1011
 msgid "Iframe Limitations:"
 msgstr "محدودیت‌های iframe:"
 
-#: templates/admin-page.php:1002 templates/admin-page.php:1085
+#: templates/admin-page.php:1014 templates/admin-page.php:1097
 msgid "Dropdown menus are contained within the widget area"
 msgstr "منوهای کشویی در ناحیه ویجت قرار دارند"
 
-#: templates/admin-page.php:1003
+#: templates/admin-page.php:1015
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "لیست‌های طولانی ارز ممکن است نیاز به اسکرول در داخل ویجت داشته باشند"
 
-#: templates/admin-page.php:1004
+#: templates/admin-page.php:1016
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "بهترین برای نمایش‌های قفل شده ارز یا ویجت‌های سبک بیننده"
 
-#: templates/admin-page.php:1009
+#: templates/admin-page.php:1021
 msgid "Shortcode Examples"
 msgstr "نمونه‌های کد کوتاه"
 
-#: templates/admin-page.php:1011
+#: templates/admin-page.php:1023
 msgid "Basic:"
 msgstr "پایه:"
 
-#: templates/admin-page.php:1015
+#: templates/admin-page.php:1027
 msgid "Short alias:"
 msgstr "نام مستعار کوتاه:"
 
-#: templates/admin-page.php:1019
+#: templates/admin-page.php:1031
 msgid "Custom currencies:"
 msgstr "ارزهای سفارشی:"
 
-#: templates/admin-page.php:1023
+#: templates/admin-page.php:1035
 msgid "Dark theme:"
 msgstr "تم تیره:"
 
-#: templates/admin-page.php:1027
+#: templates/admin-page.php:1039
 msgid "Mini style:"
 msgstr "سبک مینی:"
 
-#: templates/admin-page.php:1031
+#: templates/admin-page.php:1043
 msgid "With chart:"
 msgstr "با نمودار:"
 
-#: templates/admin-page.php:1041
+#: templates/admin-page.php:1053
 msgid "Embed Code (External Sites)"
 msgstr "کد جاسازی (سایت‌های خارجی)"
 
-#: templates/admin-page.php:1044
+#: templates/admin-page.php:1056
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "برای جاسازی در وب‌سایت‌های غیر وردپرسی (HTML، Shopify، Wix و غیره)، از کد زیر استفاده کنید:"
 
-#: templates/admin-page.php:1051
+#: templates/admin-page.php:1063
 msgid "Script (Recommended)"
 msgstr "اسکریپت (توصیه شده)"
 
-#: templates/admin-page.php:1055
+#: templates/admin-page.php:1067
 msgid "Iframe (Fallback)"
 msgstr "Iframe (گزینه پشتیبان)"
 
-#: templates/admin-page.php:1066
+#: templates/admin-page.php:1078
 msgid "Script Embed (Recommended)"
 msgstr "جاسازی اسکریپت (توصیه شده)"
 
-#: templates/admin-page.php:1068
+#: templates/admin-page.php:1080
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "ویجت کامل با منوهای کشویی که در جلوی محتوای اطراف نمایش داده می‌شود. بهترین گزینه برای انتخاب ارز تعاملی."
 
-#: templates/admin-page.php:1079
+#: templates/admin-page.php:1091
 msgid "Iframe Embed (Fallback Option)"
 msgstr "جاسازی Iframe (گزینه پشتیبان)"
 
-#: templates/admin-page.php:1081
+#: templates/admin-page.php:1093
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "از این استفاده کنید اگر جاسازی اسکریپت باعث تداخل با وب‌سایت شما می‌شود. در یک محیط ایزوله کار می‌کند."
 
-#: templates/admin-page.php:1083
+#: templates/admin-page.php:1095
 msgid "Limitations:"
 msgstr "محدودیت‌ها:"
 
-#: templates/admin-page.php:1086
+#: templates/admin-page.php:1098
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "لیست‌های طولانی ارز نیاز به اسکرول در داخل ویجت دارند"
 
-#: templates/admin-page.php:1087
+#: templates/admin-page.php:1099
 msgid "Best suited for locked currencies or viewer-style widgets"
 msgstr "بهترین برای ارزهای قفل شده یا ویجت‌های سبک بیننده"
 
-#: templates/admin-page.php:1106
+#: templates/admin-page.php:1118
 msgid "Gutenberg Block"
 msgstr "بلوک گوتنبرگ"
 
-#: templates/admin-page.php:1109
+#: templates/admin-page.php:1121
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "شما همچنین می‌توانید ویجت را با استفاده از ویرایشگر بلوک گوتنبرگ اضافه کنید:"
 
-#: templates/admin-page.php:1111
+#: templates/admin-page.php:1123
 msgid "Open the block editor in any post or page"
 msgstr "ویرایشگر بلوک را در هر پست یا صفحه باز کنید"
 
-#: templates/admin-page.php:1112
+#: templates/admin-page.php:1124
 msgid "Click the + button to add a new block"
 msgstr "روی دکمه + کلیک کنید تا یک بلوک جدید اضافه کنید"
 
-#: templates/admin-page.php:1113
+#: templates/admin-page.php:1125
 msgid "Search for \"Currency Converter\""
 msgstr "به دنبال \"مبدل ارز\" بگردید"
 
-#: templates/admin-page.php:1114
+#: templates/admin-page.php:1126
 msgid "Configure the widget in the block settings sidebar"
 msgstr "ویجت را در نوار کناری تنظیمات بلوک پیکربندی کنید"
 
-#: templates/admin-page.php:1125
+#: templates/admin-page.php:1137
 msgid "Need Help?"
 msgstr "به کمک نیاز دارید؟"
 
-#: templates/admin-page.php:1126
+#: templates/admin-page.php:1138
 msgid "Visit our documentation or contact support for assistance."
 msgstr "به مستندات ما مراجعه کنید یا برای کمک با پشتیبانی تماس بگیرید."
 
-#: templates/admin-page.php:1128
+#: templates/admin-page.php:1140
 msgid "View Documentation"
 msgstr "مشاهده مستندات"
 
-#: templates/admin-page.php:1141
+#: templates/admin-page.php:1153
 msgid "Live Preview"
 msgstr "پیش‌نمایش زنده"
 
-#: templates/admin-page.php:1192
+#: templates/admin-page.php:1204
 msgid "All Widget Styles — Live Preview"
 msgstr "همه سبک‌های ویجت — پیش‌نمایش زنده"
 
-#: templates/admin-page.php:1196
+#: templates/admin-page.php:1208
 msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
 msgstr "هر سبک با نرخ زنده، همین‌جا در مرورگر شما به‌روزرسانی می‌شود. هر پیش‌نمایش از رنگ تاکیدی متفاوتی استفاده می‌کند تا ببینید هر رنگ چگونه به نظر می‌رسد — رنگ دلخواه خود را از بخش نمایش بالا انتخاب کنید."
 
-#: templates/admin-page.php:1259
+#: templates/admin-page.php:1271
 msgid "This text color may be hard to read on this background."
 msgstr "این رنگ متن ممکن است روی این پس‌زمینه خوانا نباشد."
 
-#: templates/admin-page.php:1260
+#: templates/admin-page.php:1272
 msgid "The accent is close to the background, so results use the text color instead."
 msgstr "رنگ تاکیدی نزدیک به پس‌زمینه است، بنابراین نتایج با رنگ متن نمایش داده می‌شوند."
 
@@ -1006,123 +1019,127 @@ msgstr "صورتی"
 msgid "Slate"
 msgstr "سنگی"
 
-#: templates/setup-wizard.php:47
+#: templates/setup-wizard.php:64
 msgid "Set up your currency converter"
 msgstr "مبدل ارز خود را راه‌اندازی کنید"
 
-#: templates/setup-wizard.php:52
+#: templates/setup-wizard.php:69
 msgid "Set up your converter in three steps"
 msgstr "مبدل خود را در سه مرحله راه‌اندازی کنید"
 
-#: templates/setup-wizard.php:54
+#: templates/setup-wizard.php:71
 msgid "Setup progress"
 msgstr "پیشرفت راه‌اندازی"
 
-#: templates/setup-wizard.php:55
+#: templates/setup-wizard.php:72
 msgid "Style"
 msgstr "سبک"
 
-#: templates/setup-wizard.php:56
+#: templates/setup-wizard.php:73
 msgid "Look"
 msgstr "ظاهر"
 
-#: templates/setup-wizard.php:70
+#: templates/setup-wizard.php:87
 msgid "Pick a style"
 msgstr "یک سبک انتخاب کنید"
 
-#: templates/setup-wizard.php:71
+#: templates/setup-wizard.php:88
 msgid "You can change this at any time. The live preview shows your choice with real rates."
 msgstr "هر زمان می‌توانید این را تغییر دهید. پیش‌نمایش زنده انتخاب شما را با نرخ واقعی نشان می‌دهد."
 
-#: templates/setup-wizard.php:85
+#: templates/setup-wizard.php:102
 msgid "Match it to your site"
 msgstr "با سایت خود هماهنگ کنید"
 
-#: templates/setup-wizard.php:90
+#: templates/setup-wizard.php:121
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "با انتخاب یک پس‌زمینه، یک رنگ تأکیدی هماهنگ نیز انتخاب می‌شود. همچنان می‌توانید رنگ تأکیدی را در پایین تغییر دهید."
+
+#: templates/setup-wizard.php:127
 msgid "Follow visitor’s device"
 msgstr "مطابق دستگاه بازدیدکننده"
 
-#: templates/setup-wizard.php:97
+#: templates/setup-wizard.php:134
 msgid "Accent color"
 msgstr "رنگ تاکیدی"
 
-#: templates/setup-wizard.php:99
+#: templates/setup-wizard.php:136
 msgid "The first colors come from your theme."
 msgstr "اولین رنگ‌ها از قالب شما گرفته می‌شوند."
 
-#: templates/setup-wizard.php:117
+#: templates/setup-wizard.php:154
 msgid "Convert from"
 msgstr "تبدیل از"
 
-#: templates/setup-wizard.php:125
+#: templates/setup-wizard.php:162
 msgid "Convert to"
 msgstr "تبدیل به"
 
-#: templates/setup-wizard.php:133
+#: templates/setup-wizard.php:170
 msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
 msgstr "بازدیدکنندگان همچنان می‌توانند هر یک از ۱۷۰+ ارز را انتخاب کنند. گزینه‌های بیشتر (زبان، فرمت عدد، بازه نمودار) در صفحه تنظیمات موجود است."
 
-#: templates/setup-wizard.php:138
+#: templates/setup-wizard.php:175
 msgid "Where should it appear?"
 msgstr "کجا نمایش داده شود؟"
 
-#: templates/setup-wizard.php:139
+#: templates/setup-wizard.php:176
 msgid "Pick one or more. You can turn these off later on the settings page."
 msgstr "یک یا چند مورد را انتخاب کنید. بعداً می‌توانید این موارد را در صفحه تنظیمات غیرفعال کنید."
 
-#: templates/setup-wizard.php:147
+#: templates/setup-wizard.php:184
 msgid "A small round button in the corner. Visitors tap it to open the converter."
 msgstr "یک دکمه گرد کوچک در گوشه. بازدیدکنندگان برای باز کردن مبدل روی آن می‌زنند."
 
-#: templates/setup-wizard.php:161
+#: templates/setup-wizard.php:198
 msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
 msgstr "در انتهای متن پست نمایش داده می‌شود. پست‌هایی که قبلاً مبدل دارند، رد می‌شوند."
 
-#: templates/setup-wizard.php:174
+#: templates/setup-wizard.php:211
 msgid "In a widget area"
 msgstr "در یک ناحیه ویجت"
 
-#: templates/setup-wizard.php:175
+#: templates/setup-wizard.php:212
 msgid "Adds it once to the area you choose, such as your sidebar or footer."
 msgstr "یک بار به ناحیه انتخابی شما (مثلاً سایدبار یا فوتر) اضافه می‌شود."
 
-#: templates/setup-wizard.php:179
+#: templates/setup-wizard.php:216
 msgid "Widget area"
 msgstr "ناحیه ویجت"
 
-#: templates/setup-wizard.php:180
+#: templates/setup-wizard.php:217
 msgid "Don’t add to a widget area"
 msgstr "به ناحیه ویجت اضافه نشود"
 
-#: templates/setup-wizard.php:190
+#: templates/setup-wizard.php:235
 msgid "On a specific page"
 msgstr "در یک صفحه خاص"
 
-#: templates/setup-wizard.php:191
+#: templates/setup-wizard.php:236
 msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
-msgstr "در ویرایشگر، بلوک «تبدیل‌کننده ارز» را اضافه کنید یا این کد کوتاه را جای‌گذاری کنید:"
+msgstr "در ویرایشگر، بلوک «تبدیل کننده ارز» را اضافه کنید یا این کد کوتاه را جای‌گذاری کنید:"
 
-#: templates/setup-wizard.php:201
+#: templates/setup-wizard.php:246
 msgid "Skip setup"
 msgstr "رد کردن راه‌اندازی"
 
-#: templates/setup-wizard.php:203
+#: templates/setup-wizard.php:248
 msgid "Back"
 msgstr "بازگشت"
 
-#: templates/setup-wizard.php:204
+#: templates/setup-wizard.php:249
 msgid "Next"
 msgstr "بعدی"
 
-#: templates/setup-wizard.php:205
+#: templates/setup-wizard.php:250
 msgid "Finish setup"
 msgstr "پایان راه‌اندازی"
 
-#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+#: templates/setup-wizard.php:255 templates/setup-wizard.php:256
 msgid "Live preview"
 msgstr "پیش‌نمایش زنده"
 
-#: templates/setup-wizard.php:213
+#: templates/setup-wizard.php:258
 msgid "Widget preview"
 msgstr "پیش‌نمایش ویجت"
 

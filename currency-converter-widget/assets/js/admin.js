@@ -667,9 +667,11 @@
         // Update dimensions display text (show actual widget dimensions, not preview height)
         $('#cwc-preview-dimensions').text(isDesignStyle(style) ? dimensions.width + 'px wide' : dimensions.width + ' × ' + dimensions.height + 'px');
 
-        floatPreview.src = url;
-        floatPreview.w = dimensions.width;
-        floatPreview.h = isDesignStyle(style) ? previewHeight : dimensions.height;
+        if (floatPreview.src !== url) {
+            floatPreview.src = url;
+            floatPreview.w = dimensions.width;
+            floatPreview.h = isDesignStyle(style) ? previewHeight : dimensions.height;
+        }
         renderFloatPreview();
     }
 
@@ -1101,7 +1103,7 @@
   width="${dimensions.width}"
   height="${isDesignStyle(style) ? ($('#cwc-preview-iframe').data('cwcDesignHeight') || dimensions.height) : dimensions.height}"
   frameborder="0"
-  style="border-radius: 12px; overflow: hidden;"
+  style="border-radius: 12px; overflow: hidden; color-scheme: normal;"
 ></iframe>`;
         }
 
@@ -1811,8 +1813,17 @@
     // The colour styles report their height, so the preview fits them exactly
     function initPreviewHeight() {
         window.addEventListener('message', function (e) {
-            if (e.origin !== 'https://widget.currency.wiki' || !e.data || e.data.type !== 'cwd-height') return;
+            if (e.origin !== 'https://widget.currency.wiki' || !e.data) return;
             const floatFrame = $('#cwc-float-preview iframe')[0];
+            if (e.data.type === 'cwc-embed-height') {
+                const ch = parseInt(e.data.height, 10);
+                if (floatFrame && e.source === floatFrame.contentWindow && ch && ch <= 2000 && ch !== floatPreview.h) {
+                    floatPreview.h = ch;
+                    renderFloatPreview();
+                }
+                return;
+            }
+            if (e.data.type !== 'cwd-height') return;
             if (floatFrame && e.source === floatFrame.contentWindow) {
                 const fh = parseInt(e.data.height, 10);
                 if (fh && fh <= 2000 && fh !== floatPreview.h) {

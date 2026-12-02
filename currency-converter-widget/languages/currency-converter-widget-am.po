@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
-"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: assets/js/block-editor.js:435
@@ -79,10 +79,6 @@ msgstr "ምሳሌ፣ USD,EUR,GBP,JPY,CAD"
 #: assets/js/block-editor.js:876
 msgid "Default Period"
 msgstr "የአስተዳደር ጊዜ"
-
-#: assets/js/block-editor.js:889
-msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
-msgstr "መደበኛ መደበኛ የበለጠ ቀለም ሲመረጥ ከእሱ ጋር የሚሄድ አክሰንት ይመረጣል። ከዚህ በታች አክሰንቱን መቀየር ይችላሉ።"
 
 #: assets/js/block-editor.js:911
 msgid "Clear it to pick dark or white text automatically."
@@ -246,171 +242,173 @@ msgstr "ወደ ገንዘብ:"
 msgid "Advanced Settings"
 msgstr "የውስጥ ቅንብር"
 
-#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+#: includes/class-cwc-onboarding.php:217 templates/admin-page.php:910
+#: templates/setup-wizard.php:274
 msgid "Currency converter"
 msgstr "የገንዘብ ለውጥ መቀየሪያ"
 
-#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
-#: templates/admin-page.php:909
+#: includes/class-cwc-onboarding.php:218 includes/class-cwc-onboarding.php:221
+#: templates/admin-page.php:909 templates/setup-wizard.php:273
 msgid "Close currency converter"
 msgstr "የገንዘብ ለውጥ መቀየሪያውን ዝጋ"
 
-#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+#: includes/class-cwc-onboarding.php:221 templates/admin-page.php:912
+#: templates/setup-wizard.php:276
 msgid "Open currency converter"
 msgstr "የገንዘብ ለውጥ መቀየሪያውን ክፈት"
 
-#: includes/class-cwc-onboarding.php:274
+#: includes/class-cwc-onboarding.php:281
 msgid "Copied"
 msgstr "ተቀድቷል"
 
-#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
-#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+#: includes/class-cwc-onboarding.php:282 templates/admin-page.php:985
+#: templates/admin-page.php:1109 templates/setup-wizard.php:239
 msgid "Copy"
 msgstr "የገንዘብ ገጽታ ማስተካከያ:"
 
-#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
-#: includes/class-cwc-onboarding.php:558
+#: includes/class-cwc-onboarding.php:356 includes/class-cwc-onboarding.php:431
+#: includes/class-cwc-onboarding.php:574
 msgid "You do not have permission to do this."
 msgstr "ይህን ማድረግ ፈቃድ የሎትም።"
 
-#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+#: includes/class-cwc-onboarding.php:600 includes/class-cwc-onboarding.php:752
 msgid "Your currency converter isn’t on your site yet."
 msgstr "የገንዘብ ለውጥ መቀየሪያዎ አሁን በድር ጣቢያዎ ላይ አይታይም።"
 
-#: includes/class-cwc-onboarding.php:585
+#: includes/class-cwc-onboarding.php:601
 msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
 msgstr "በአንድ ጠቅ ያክሉት፡ በሁሉም ገጾች ላይ የሚንከባከብ አዝራር፣ በብሎግ ልጥፎች በታች፣ ወይም በጎን መስመር ውስጥ።"
 
-#: includes/class-cwc-onboarding.php:587
+#: includes/class-cwc-onboarding.php:603
 msgid "Choose where it appears"
 msgstr "የሚታይበትን ቦታ ይምረጡ"
 
-#: includes/class-cwc-onboarding.php:588
+#: includes/class-cwc-onboarding.php:604
 msgid "I’ll add it myself"
 msgstr "ራሴ እጨምራለሁ"
 
-#: includes/class-cwc-onboarding.php:666
+#: includes/class-cwc-onboarding.php:682
 msgid "You are not allowed to do that."
 msgstr "ይህን ማድረግ አትችሉም።"
 
-#: includes/class-cwc-onboarding.php:686
+#: includes/class-cwc-onboarding.php:702
 msgid "Thanks for using Currency Converter Widget."
 msgstr "ስለ Currency Converter Widget ስለተጠቀሙ እናመሰግናለን።"
 
-#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+#: includes/class-cwc-onboarding.php:703 templates/admin-page.php:189
 msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
 msgstr "በድር ጣቢያዎ ላይ ተጠቃሚ ከሆነ፣ በWordPress.org ላይ አነስተኛ ግምገማ ማቅረብ ለሌሎች የድር ጣቢያ ባለቤቶች ማግኘቱን ይረዳል። አንድ ደቂቃ ይወስዳል።"
 
-#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+#: includes/class-cwc-onboarding.php:705 templates/admin-page.php:191
 msgid "Leave a review"
 msgstr "ግምገማ ይስጡ"
 
-#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: includes/class-cwc-onboarding.php:706 templates/admin-page.php:186
 #: templates/admin-page.php:192
 msgid "Maybe later"
 msgstr "ከዚህ በኋላ"
 
-#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+#: includes/class-cwc-onboarding.php:707 templates/admin-page.php:195
 msgid "I already did"
 msgstr "አስቀድሞ አደረግኩት"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Ask on the support forum"
 msgstr "በድጋፍ ፎረም ጠይቁ"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Something not working?"
 msgstr "አንዳንድ ነገር አይሰራም?"
 
-#: includes/class-cwc-onboarding.php:712
+#: includes/class-cwc-onboarding.php:728
 msgid "Your currency converter is live."
 msgstr "የገንዘብ ለውጥ መቀየሪያዎ በቀጥታ ላይ ነው።"
 
-#: includes/class-cwc-onboarding.php:714
+#: includes/class-cwc-onboarding.php:730
 msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
 msgstr "በምረጡት የዊጅት ቦታ ታክሏል፤ በAppearance → Widgets ውስጥ ያንቀሳቅሱ ወይም ያስወግዱት።"
 
-#: includes/class-cwc-onboarding.php:717
+#: includes/class-cwc-onboarding.php:733
 msgid "Your settings are saved."
 msgstr "ቅንብሮችዎ ተቀይረዋል።"
 
-#: includes/class-cwc-onboarding.php:718
+#: includes/class-cwc-onboarding.php:734
 msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
 msgstr "የCurrency Converter ቦታን ወደ ማንኛውም ገጽ ያክሉ፣ ወይም ከታች የታየውን shortcode ይቅዱ።"
 
-#: includes/class-cwc-onboarding.php:722
+#: includes/class-cwc-onboarding.php:738
 msgid "View your site"
 msgstr "ድር ጣቢያዎን ይመልከቱ"
 
-#: includes/class-cwc-onboarding.php:737
+#: includes/class-cwc-onboarding.php:753
 msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
 msgstr "ንክኪ አዝራሩን ያንቁ ወይም በልጥፎችዎ በታች ከ“የሚታይበት ቦታ” በታች ያሳዩት፣ ወይም ቦታውን ወደ ማንኛውም ገጽ ያክሉ።"
 
-#: includes/class-cwc-onboarding.php:739
+#: includes/class-cwc-onboarding.php:755
 msgid "Hide"
 msgstr "ደብቅ"
 
-#: includes/class-cwc-onboarding.php:750
+#: includes/class-cwc-onboarding.php:766
 msgid "It’s missing a feature I need"
 msgstr "የሚያስፈልገኝ ባለባበል ባጣበት"
 
-#: includes/class-cwc-onboarding.php:751
+#: includes/class-cwc-onboarding.php:767
 msgid "It doesn’t match my site’s design"
 msgstr "ከድር ጣቢያዬ ገጽታ ጋር አልተመሳሰለም"
 
-#: includes/class-cwc-onboarding.php:752
+#: includes/class-cwc-onboarding.php:768
 msgid "I couldn’t work out how to add it to my site"
 msgstr "ወደ ድር ጣቢያዬ ለመጨመር አላችሁም"
 
-#: includes/class-cwc-onboarding.php:753
+#: includes/class-cwc-onboarding.php:769
 msgid "It didn’t work or showed an error"
 msgstr "አልሰራም ወይም ስህተት አሳየ"
 
-#: includes/class-cwc-onboarding.php:754
+#: includes/class-cwc-onboarding.php:770
 msgid "I wanted to convert my store’s prices, not show a converter"
 msgstr "የመደብሩ ዋጋዎችን ለመቀየር እንደሚፈልጉ ነበር፣ መቀየሪያ ማሳየት አይደለም"
 
-#: includes/class-cwc-onboarding.php:755
+#: includes/class-cwc-onboarding.php:771
 msgid "I’m only deactivating it for a while"
 msgstr "ለጊዜው ብቻ እያጠፋሁት ነው"
 
-#: includes/class-cwc-onboarding.php:756
+#: includes/class-cwc-onboarding.php:772
 msgid "Something else"
 msgstr "ሌላ ነገር"
 
-#: includes/class-cwc-onboarding.php:772
+#: includes/class-cwc-onboarding.php:788
 msgid "Before you go, what made you deactivate it?"
 msgstr "ከሄዱ በፊት፣ ለምን አጠፋችው?"
 
-#: includes/class-cwc-onboarding.php:773
+#: includes/class-cwc-onboarding.php:789
 msgid "One click helps us fix what matters. This is optional."
 msgstr "አንድ ጠቅ ያስችላል የሚገባውን እንድናስተካክል። አማራጭ ነው።"
 
-#: includes/class-cwc-onboarding.php:774
+#: includes/class-cwc-onboarding.php:790
 msgid "Anything you’d like to add? (optional)"
 msgstr "ማንኛውንም ማከል ይፈልጋሉ? (አማራጭ)"
 
-#: includes/class-cwc-onboarding.php:775
+#: includes/class-cwc-onboarding.php:791
 msgid "Which feature, or what should it look like?"
 msgstr "የትኛውን ባለባበል ወይም እንዴት እንደሚታይ ይፈልጋሉ?"
 
-#: includes/class-cwc-onboarding.php:776
+#: includes/class-cwc-onboarding.php:792
 msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
 msgstr "መላክ ሲደረግ መልስዎ፣ መተግበሪያው ስንት ጊዜ እንደተጫነ፣ መቀየሪያው በድር ጣቢያዎ ላይ ነበር ወይም አይደለም፣ እና የመተግበሪያው፣ WordPress እና የድር ጣቢያዎ ቋንቋ እትም ከCurrency.Wiki ጋር ይጋለጣል። የድር ጣቢያ አድራሻ፣ ኢሜይል ወይም የግል መረጃ አይላከውም።"
 
-#: includes/class-cwc-onboarding.php:777
+#: includes/class-cwc-onboarding.php:793
 msgid "Send and deactivate"
 msgstr "ላክና አጠፋ"
 
-#: includes/class-cwc-onboarding.php:778
+#: includes/class-cwc-onboarding.php:794
 msgid "Skip and deactivate"
 msgstr "ዝለልና አጠፋ"
 
-#: includes/class-cwc-onboarding.php:779
+#: includes/class-cwc-onboarding.php:795
 msgid "Cancel"
 msgstr "ይቅር"
 
-#: includes/class-cwc-onboarding.php:780
+#: includes/class-cwc-onboarding.php:796
 msgid "Deactivating…"
 msgstr "በመከልከል ላይ..."
 
@@ -434,7 +432,7 @@ msgstr "የዕውቅ አውታር"
 msgid "Widget Style"
 msgstr "ዊጅት ዓይነት"
 
-#: templates/admin-page.php:254
+#: templates/admin-page.php:254 templates/setup-wizard.php:93
 msgid "New"
 msgstr "አዲስ"
 
@@ -567,11 +565,13 @@ msgstr "ውበት"
 msgid "Theme"
 msgstr "ታሪክ"
 
-#: templates/admin-page.php:595 templates/setup-wizard.php:91
+#: templates/admin-page.php:595 templates/setup-wizard.php:39
+#: templates/setup-wizard.php:128
 msgid "Light"
 msgstr "ቀለም ቀለም"
 
-#: templates/admin-page.php:600 templates/setup-wizard.php:92
+#: templates/admin-page.php:600 templates/setup-wizard.php:43
+#: templates/setup-wizard.php:129
 msgid "Dark"
 msgstr "ጨለማ"
 
@@ -585,7 +585,8 @@ msgstr "የአካል ቀለም"
 
 #: templates/admin-page.php:627 templates/admin-page.php:630
 #: templates/admin-page.php:631 templates/admin-page.php:637
-#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+#: templates/setup-wizard.php:116 templates/setup-wizard.php:118
+#: templates/setup-wizard.php:145 templates/setup-wizard.php:147
 msgid "Custom color"
 msgstr "በብጁ ቀለም"
 
@@ -598,11 +599,11 @@ msgid "Pick your site’s colors. Borders, softer text and button text are worke
 msgstr "የድር ጣቢያዎን ቀለሞች ይምረጡ። ድንበሮች፣ የቀለም ደንብ ጽሑፎችና የአዝራር ጽሑፍ ከእነዚህ ይተገናኛሉ ስለዚህ ሁሉም ተነቃቃ ይቀርባል።"
 
 #: templates/admin-page.php:661 templates/admin-page.php:663
-#: templates/setup-wizard.php:88
+#: templates/setup-wizard.php:105 templates/setup-wizard.php:125
 msgid "Background"
 msgstr "መደበኛ ቦታ"
 
-#: templates/admin-page.php:668
+#: templates/admin-page.php:668 templates/setup-wizard.php:107
 msgid "Colors from your theme"
 msgstr "ከገጽታዎ ቀለሞች"
 
@@ -746,11 +747,11 @@ msgstr "ጊዜ"
 msgid "Save Settings"
 msgstr "ቅንብሮችን ይቀይሩ"
 
-#: templates/admin-page.php:866 templates/setup-wizard.php:57
+#: templates/admin-page.php:866 templates/setup-wizard.php:74
 msgid "Where it appears"
 msgstr "የሚታየበት ቦታ"
 
-#: templates/admin-page.php:877 templates/setup-wizard.php:146
+#: templates/admin-page.php:877 templates/setup-wizard.php:183
 msgid "Floating button on every page"
 msgstr "በእያንዳንዱ ገጽ ላይ የሚንቀሳቀስ አዝራር"
 
@@ -758,11 +759,11 @@ msgstr "በእያንዳንዱ ገጽ ላይ የሚንቀሳቀስ አዝራር"
 msgid "A round button in the corner that opens the converter. Uses the settings above."
 msgstr "በማዕከሉ ዙር አዝራር በአንድ ወገን ይታያል እና መቀየር ይችላሉ። ከላይ ያሉትን ቅንብሮች ይጠቀማል።"
 
-#: templates/admin-page.php:882 templates/setup-wizard.php:151
+#: templates/admin-page.php:882 templates/setup-wizard.php:188
 msgid "Bottom right"
 msgstr "በታች ቀኝ"
 
-#: templates/admin-page.php:883 templates/setup-wizard.php:152
+#: templates/admin-page.php:883 templates/setup-wizard.php:189
 msgid "Bottom left"
 msgstr "በታች ግራ"
 
@@ -778,11 +779,11 @@ msgstr "ከጎን ያለው ርቀት"
 msgid "Move it up if it covers a chat button or cookie banner."
 msgstr "የቻት አዝራር ወይም የኩኪ ሰንደቅ ከደፈነ ወደ ላይ ያንቀሳቁሉት።"
 
-#: templates/admin-page.php:917
+#: templates/admin-page.php:917 templates/setup-wizard.php:281
 msgid "Preview of the button on your pages. Click it to try the converter."
 msgstr "በገጾችዎ ላይ የአዝራሩ ቅድመ እይታ። መቀየር ለማድረግ ይጫኑት።"
 
-#: templates/admin-page.php:925 templates/setup-wizard.php:160
+#: templates/admin-page.php:925 templates/setup-wizard.php:197
 msgid "Below every blog post"
 msgstr "በእያንዳንዱ ብሎግ ልጥፍ በታች"
 
@@ -790,11 +791,11 @@ msgstr "በእያንዳንዱ ብሎግ ልጥፍ በታች"
 msgid "Posts that already include the converter are skipped."
 msgstr "የቀድሞ መቀነባበሪያ ያሉበት ልጥፍ ይወሰዳል።"
 
-#: templates/admin-page.php:930 templates/setup-wizard.php:165
+#: templates/admin-page.php:930 templates/setup-wizard.php:202
 msgid "Posts only"
 msgstr "ልጥፎች ብቻ"
 
-#: templates/admin-page.php:931 templates/setup-wizard.php:166
+#: templates/admin-page.php:931 templates/setup-wizard.php:203
 msgid "Posts and pages"
 msgstr "ልጥፎችና ገጾች"
 
@@ -810,171 +811,183 @@ msgstr "አንዴ ያክላል። በኋላ በመልክዓ ቅርጸት → ዊ
 msgid "Choose a widget area"
 msgstr "ዊጅት ቦታ ይምረጡ"
 
-#: templates/admin-page.php:955
+#: templates/admin-page.php:956 templates/setup-wizard.php:226
+msgid "In a sidebar or footer"
+msgstr "በጎን መስመር ወይም በግርጌ"
+
+#: templates/admin-page.php:957 templates/setup-wizard.php:227
+msgid "Your theme builds its sidebar and footer in the Site Editor. Open it, choose the footer or the template that has a sidebar, and add the “Currency Converter” block."
+msgstr "ገጽታዎ ጎን መስመሩን እና ግርጌውን በSite Editor ውስጥ ይገነባል። እሱን ይክፈቱ፣ ግርጌውን ወይም ጎን መስመር ያለውን አብነት ይምረጡ፣ እና “ገንዘብ ለውጥ” block ያክሉ።"
+
+#: templates/admin-page.php:961 templates/setup-wizard.php:229
+msgid "Open the Site Editor"
+msgstr "Site Editor ይክፈቱ"
+
+#: templates/admin-page.php:967
 msgid "Save placement"
 msgstr "ቦታ ያስቀመጡ"
 
-#: templates/admin-page.php:956
+#: templates/admin-page.php:968
 msgid "For a single page, use the shortcode or block below."
 msgstr "ለአንድ ገጽ ብቻ፣ ከታች ያለውን shortcode ወይም block ይጠቀሙ።"
 
-#: templates/admin-page.php:965
+#: templates/admin-page.php:977
 msgid "Shortcode"
 msgstr "ይህን የቅንብር ኮድ ይቅዱ እና ወደ ማንኛውም ጽሁፍ፣ ገጽ፣ ወይም ዊጅት ይህን ይገባ:"
 
-#: templates/admin-page.php:968
+#: templates/admin-page.php:980
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "የአይፍሬም ገደቦች:"
 
-#: templates/admin-page.php:983
+#: templates/admin-page.php:995
 msgid "Theme Compatibility:"
 msgstr "የዳር ምንጮች በዊጅት አካባቢ ይወሰዳሉ"
 
-#: templates/admin-page.php:984
+#: templates/admin-page.php:996
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "ረጅም የገንዘብ ዝርዝሮች ውስጥ ማለፍ ይኖርባቸዋል"
 
-#: templates/admin-page.php:999
+#: templates/admin-page.php:1011
 msgid "Iframe Limitations:"
 msgstr "ለተያያዘ የገንዘብ ዝርዝር ወይም የተመለከተ ዊጅቶች ይሻላል"
 
-#: templates/admin-page.php:1002 templates/admin-page.php:1085
+#: templates/admin-page.php:1014 templates/admin-page.php:1097
 msgid "Dropdown menus are contained within the widget area"
 msgstr "ለተያያዘ ገንዘብ ወይም የተመለከተ ዊጅቶች ይሻላል"
 
-#: templates/admin-page.php:1003
+#: templates/admin-page.php:1015
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "የቅንብር አንደኛ ምሳሌዎች"
 
-#: templates/admin-page.php:1004
+#: templates/admin-page.php:1016
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Best suited for locked currency displays or viewer-style widgets"
 
-#: templates/admin-page.php:1009
+#: templates/admin-page.php:1021
 msgid "Shortcode Examples"
 msgstr "Shortcode Examples"
 
-#: templates/admin-page.php:1011
+#: templates/admin-page.php:1023
 msgid "Basic:"
 msgstr "መሠረታዊ:"
 
-#: templates/admin-page.php:1015
+#: templates/admin-page.php:1027
 msgid "Short alias:"
 msgstr " 짧은 አሊያስ:"
 
-#: templates/admin-page.php:1019
+#: templates/admin-page.php:1031
 msgid "Custom currencies:"
 msgstr "ባለሙያ ገንዘብ:"
 
-#: templates/admin-page.php:1023
+#: templates/admin-page.php:1035
 msgid "Dark theme:"
 msgstr "ጨለማ ገጽታ:"
 
-#: templates/admin-page.php:1027
+#: templates/admin-page.php:1039
 msgid "Mini style:"
 msgstr "ሚኒ አይነት:"
 
-#: templates/admin-page.php:1031
+#: templates/admin-page.php:1043
 msgid "With chart:"
 msgstr "ግንባር ጋር:"
 
-#: templates/admin-page.php:1041
+#: templates/admin-page.php:1053
 msgid "Embed Code (External Sites)"
 msgstr "እንደ ይህ ኮድ ይጠቀሙ (ወጣቶች ጣቢያዎች)"
 
-#: templates/admin-page.php:1044
+#: templates/admin-page.php:1056
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "እንደ ይህ ኮድ ይጠቀሙ በአንዳንድ የማይሆኑ ድህረ ገጾች (HTML, Shopify, Wix, ወዘተ):"
 
-#: templates/admin-page.php:1051
+#: templates/admin-page.php:1063
 msgid "Script (Recommended)"
 msgstr "ስክሪፕት (የተመረጠ)"
 
-#: templates/admin-page.php:1055
+#: templates/admin-page.php:1067
 msgid "Iframe (Fallback)"
 msgstr "አይፍሬም (የተመረጠ)"
 
-#: templates/admin-page.php:1066
+#: templates/admin-page.php:1078
 msgid "Script Embed (Recommended)"
 msgstr "ስክሪፕት እንደ ይህ ይጠቀሙ (የተመረጠ)"
 
-#: templates/admin-page.php:1068
+#: templates/admin-page.php:1080
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "የአስተዳደር ዝርዝር የሚያሳይ የሙሉ ባለባለ ውጤት እንደ ምርጫ ይገኛል። ለአንዳንድ ገንዘብ ምርጫ የተመረጠ ነው።"
 
-#: templates/admin-page.php:1079
+#: templates/admin-page.php:1091
 msgid "Iframe Embed (Fallback Option)"
 msgstr "አይፍሬም እንደ ይህ ይጠቀሙ (የተመረጠ አማራጭ)"
 
-#: templates/admin-page.php:1081
+#: templates/admin-page.php:1093
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "ይህ ኮድ ይጠቀሙ የስክሪፕት እንደ ይህ ይጠቀሙ ይኖርበታል። በተለያዩ የተለየ የተወሰነ የስርዓት ይሰራል።"
 
-#: templates/admin-page.php:1083
+#: templates/admin-page.php:1095
 msgid "Limitations:"
 msgstr "የተወሰነ ገደቦች:"
 
-#: templates/admin-page.php:1086
+#: templates/admin-page.php:1098
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "ረዘም ገንዘብ ዝርዝሮች በውጤቱ ውስጥ ይወርዳሉ"
 
-#: templates/admin-page.php:1087
+#: templates/admin-page.php:1099
 msgid "Best suited for locked currencies or viewer-style widgets"
 msgstr "Best suited for locked currencies or viewer-style widgets"
 
-#: templates/admin-page.php:1106
+#: templates/admin-page.php:1118
 msgid "Gutenberg Block"
 msgstr "ጉተንበርግ ቦታ"
 
-#: templates/admin-page.php:1109
+#: templates/admin-page.php:1121
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "እንዲሁም በጉተንበርግ ቦታ እንደ ይህ ይጠቀሙ:"
 
-#: templates/admin-page.php:1111
+#: templates/admin-page.php:1123
 msgid "Open the block editor in any post or page"
 msgstr "በማንኛውም ጽሁፍ ወይም ገጽ ውስጥ ቦታ ክፈት"
 
-#: templates/admin-page.php:1112
+#: templates/admin-page.php:1124
 msgid "Click the + button to add a new block"
 msgstr "አዲስ ቦታ ለመጨመር ወደ + ቁልፍ ጠቅ ይቀጥሉ"
 
-#: templates/admin-page.php:1113
+#: templates/admin-page.php:1125
 msgid "Search for \"Currency Converter\""
 msgstr "እንደ ይህ ይፈልጉ \"ገንዘብ ምርት\""
 
-#: templates/admin-page.php:1114
+#: templates/admin-page.php:1126
 msgid "Configure the widget in the block settings sidebar"
 msgstr "ቦታ ውስጥ የውጤት ምርጫ ይቀይሩ"
 
-#: templates/admin-page.php:1125
+#: templates/admin-page.php:1137
 msgid "Need Help?"
 msgstr "እርዳታ ይፈልጋሉ?"
 
-#: templates/admin-page.php:1126
+#: templates/admin-page.php:1138
 msgid "Visit our documentation or contact support for assistance."
 msgstr "ወደ የእኛ ሰነዶች ይጎብኙ ወይም ወደ ድጋፍ ይደውሉ።"
 
-#: templates/admin-page.php:1128
+#: templates/admin-page.php:1140
 msgid "View Documentation"
 msgstr "ሰነዶችን ይመልከቱ"
 
-#: templates/admin-page.php:1141
+#: templates/admin-page.php:1153
 msgid "Live Preview"
 msgstr "ቀይር ተቀባ!"
 
-#: templates/admin-page.php:1192
+#: templates/admin-page.php:1204
 msgid "All Widget Styles — Live Preview"
 msgstr "ሁሉም የዊጅት አይነቶች — ቀጥታ ቅድመ እይታ"
 
-#: templates/admin-page.php:1196
+#: templates/admin-page.php:1208
 msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
 msgstr "እያንዳንዱ አይነት በቀጥታ ዋጋዎች እዚህ በአሳሽዎ ውስጥ ይታያል። እያንዳንዱ ቅድመ እይታ በተለያዩ የመዳበሪያ ቀለሞች ይታያል — የራስዎን ቀለም ከላይ በመልክዓ ቅርጸት ይምረጡ።"
 
-#: templates/admin-page.php:1259
+#: templates/admin-page.php:1271
 msgid "This text color may be hard to read on this background."
 msgstr "ይህ የጽሑፍ ቀለም በዚህ መደብ ላይ ማንበብ አይቻልም።"
 
-#: templates/admin-page.php:1260
+#: templates/admin-page.php:1272
 msgid "The accent is close to the background, so results use the text color instead."
 msgstr "የመዳበሪያ ቀለም ከመደቡ ጋር ቅርብ ነው፣ ስለዚህ ውጤቶች የጽሑፍ ቀለም ይጠቀማሉ።"
 
@@ -1006,123 +1019,127 @@ msgstr "Pink"
 msgid "Slate"
 msgstr "ፕሪንክ"
 
-#: templates/setup-wizard.php:47
+#: templates/setup-wizard.php:64
 msgid "Set up your currency converter"
 msgstr "የገንዘብ ለውጥ መቀየሪያዎን ያዘጋጁ"
 
-#: templates/setup-wizard.php:52
+#: templates/setup-wizard.php:69
 msgid "Set up your converter in three steps"
 msgstr "መቀየሪያዎን በሶስት ደረጃዎች ያዘጋጁ"
 
-#: templates/setup-wizard.php:54
+#: templates/setup-wizard.php:71
 msgid "Setup progress"
 msgstr "የአዘጋጅት እድገት"
 
-#: templates/setup-wizard.php:55
+#: templates/setup-wizard.php:72
 msgid "Style"
 msgstr "ዓይነት"
 
-#: templates/setup-wizard.php:56
+#: templates/setup-wizard.php:73
 msgid "Look"
 msgstr "መልኩ"
 
-#: templates/setup-wizard.php:70
+#: templates/setup-wizard.php:87
 msgid "Pick a style"
 msgstr "አይነት ይምረጡ"
 
-#: templates/setup-wizard.php:71
+#: templates/setup-wizard.php:88
 msgid "You can change this at any time. The live preview shows your choice with real rates."
 msgstr "ይህን በማንኛውም ጊዜ መቀየር ይችላሉ። ቀጥታ ቅድመ እይታ በእውነተኛ ዋጋዎች የምርጫዎን ያሳያል።"
 
-#: templates/setup-wizard.php:85
+#: templates/setup-wizard.php:102
 msgid "Match it to your site"
 msgstr "ከጣቢያዎ ጋር ያመሳሰሉት"
 
-#: templates/setup-wizard.php:90
+#: templates/setup-wizard.php:121
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "መደበኛ መደበኛ የበለጠ ቀለም ሲመረጥ ከእሱ ጋር የሚሄድ አክሰንት ይመረጣል። ከዚህ በታች አክሰንቱን መቀየር ይችላሉ።"
+
+#: templates/setup-wizard.php:127
 msgid "Follow visitor’s device"
 msgstr "የጎብኚዎችን መሳሪያ ይከተሉ"
 
-#: templates/setup-wizard.php:97
+#: templates/setup-wizard.php:134
 msgid "Accent color"
 msgstr "የመዳበሪያ ቀለም"
 
-#: templates/setup-wizard.php:99
+#: templates/setup-wizard.php:136
 msgid "The first colors come from your theme."
 msgstr "የመጀመሪያ ቀለሞች ከቴምዎ ይመጣሉ።"
 
-#: templates/setup-wizard.php:117
+#: templates/setup-wizard.php:154
 msgid "Convert from"
 msgstr "ከ"
 
-#: templates/setup-wizard.php:125
+#: templates/setup-wizard.php:162
 msgid "Convert to"
 msgstr "ወደ"
 
-#: templates/setup-wizard.php:133
+#: templates/setup-wizard.php:170
 msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
 msgstr "ጎብኚዎች ከ170+ ገንዘቦች ማንኛውንም ሊመርጡ ይችላሉ። ተጨማሪ አማራጮች (ቋንቋ፣ የቁጥር ቅርጸት፣ የገቢ ጊዜ) በቅንብር ገፅ ላይ አሉ።"
 
-#: templates/setup-wizard.php:138
+#: templates/setup-wizard.php:175
 msgid "Where should it appear?"
 msgstr "የሚታየበት ቦታ?"
 
-#: templates/setup-wizard.php:139
+#: templates/setup-wizard.php:176
 msgid "Pick one or more. You can turn these off later on the settings page."
 msgstr "አንድ ወይም ከዚያ በላይ ይምረጡ። እነዚህን በኋላ በቅንብር ገፅ ላይ ማጥፋት ይችላሉ።"
 
-#: templates/setup-wizard.php:147
+#: templates/setup-wizard.php:184
 msgid "A small round button in the corner. Visitors tap it to open the converter."
 msgstr "በአንድ ወገን ያለ ትንሽ ዙር አዝራር። ጎብኚዎች መቀየር ለማድረግ ይጫኑታል።"
 
-#: templates/setup-wizard.php:161
+#: templates/setup-wizard.php:198
 msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
 msgstr "በልጥፉ መጨረሻ ይታያል። ቀድሞ መቀነባበሪያ ያለው ልጥፍ ይወሰዳል።"
 
-#: templates/setup-wizard.php:174
+#: templates/setup-wizard.php:211
 msgid "In a widget area"
 msgstr "በዊጅት ቦታ"
 
-#: templates/setup-wizard.php:175
+#: templates/setup-wizard.php:212
 msgid "Adds it once to the area you choose, such as your sidebar or footer."
 msgstr "ወደ የት ቦታ እንደ ጎን ወይም ወደ ጫፍ አንዴ ያክላል።"
 
-#: templates/setup-wizard.php:179
+#: templates/setup-wizard.php:216
 msgid "Widget area"
 msgstr "የዊጅት ቦታ"
 
-#: templates/setup-wizard.php:180
+#: templates/setup-wizard.php:217
 msgid "Don’t add to a widget area"
 msgstr "ወደ ዊጅት ቦታ አታክል"
 
-#: templates/setup-wizard.php:190
+#: templates/setup-wizard.php:235
 msgid "On a specific page"
 msgstr "በተወሰነ ገጽ ላይ"
 
-#: templates/setup-wizard.php:191
+#: templates/setup-wizard.php:236
 msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
-msgstr "በኤዲተሩ ውስጥ “Currency Converter” block ያክሉ ወይም ይህን አንቀጽ ለጥፉ።"
+msgstr "በኤዲተሩ ውስጥ “ገንዘብ ለውጥ” block ያክሉ ወይም ይህን አንቀጽ ለጥፉ።"
 
-#: templates/setup-wizard.php:201
+#: templates/setup-wizard.php:246
 msgid "Skip setup"
 msgstr "አዘጋጅትን ዝለል"
 
-#: templates/setup-wizard.php:203
+#: templates/setup-wizard.php:248
 msgid "Back"
 msgstr "ወደ ኋላ"
 
-#: templates/setup-wizard.php:204
+#: templates/setup-wizard.php:249
 msgid "Next"
 msgstr "ቀጣይ"
 
-#: templates/setup-wizard.php:205
+#: templates/setup-wizard.php:250
 msgid "Finish setup"
 msgstr "አዘጋጅትን ጨርስ"
 
-#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+#: templates/setup-wizard.php:255 templates/setup-wizard.php:256
 msgid "Live preview"
 msgstr "ቀጥታ ቅድመ እይታ"
 
-#: templates/setup-wizard.php:213
+#: templates/setup-wizard.php:258
 msgid "Widget preview"
 msgstr "የዊጅት ቅድመ እይታ"
 

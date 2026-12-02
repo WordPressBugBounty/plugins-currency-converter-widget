@@ -949,6 +949,18 @@ $accent_colors = [
                                 </select>
                             </div>
                         </div>
+                        <?php elseif (CWC_Onboarding::needs_site_editor_hint()) : ?>
+                        <div class="cwc-placement-item">
+                            <label>
+                                <span>
+                                    <strong><?php esc_html_e('In a sidebar or footer', 'currency-converter-widget'); ?></strong>
+                                    <small><?php esc_html_e('Your theme builds its sidebar and footer in the Site Editor. Open it, choose the footer or the template that has a sidebar, and add the “Currency Converter” block.', 'currency-converter-widget'); ?></small>
+                                </span>
+                            </label>
+                            <div class="cwc-placement-extra">
+                                <a class="button" href="<?php echo esc_url(admin_url('site-editor.php')); ?>" target="_blank" rel="noopener"><?php esc_html_e('Open the Site Editor', 'currency-converter-widget'); ?></a>
+                            </div>
+                        </div>
                         <?php endif; ?>
 
                         <div class="cwc-placement-actions">

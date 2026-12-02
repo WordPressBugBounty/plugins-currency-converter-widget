@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
-"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: assets/js/block-editor.js:435
@@ -79,10 +79,6 @@ msgstr "උදාහරණයක් ලෙස, USD,EUR,GBP,JPY,CAD"
 #: assets/js/block-editor.js:876
 msgid "Default Period"
 msgstr "පෙරනිමි කාලය"
-
-#: assets/js/block-editor.js:889
-msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
-msgstr "පසුබිමක් තෝරාගැනීමෙන් ඒකට ගැළපෙන අක්සෙන්ට් වර්ණයද තෝරයි. ඔබට තවමත් පහතින් අක්සෙන්ට් වෙනස් කළ හැක."
 
 #: assets/js/block-editor.js:911
 msgid "Clear it to pick dark or white text automatically."
@@ -246,171 +242,173 @@ msgstr "මුදල් වෙත:"
 msgid "Advanced Settings"
 msgstr "උසස් සැකසුම්"
 
-#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+#: includes/class-cwc-onboarding.php:217 templates/admin-page.php:910
+#: templates/setup-wizard.php:274
 msgid "Currency converter"
 msgstr "මුදල් පරිවර්තකය"
 
-#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
-#: templates/admin-page.php:909
+#: includes/class-cwc-onboarding.php:218 includes/class-cwc-onboarding.php:221
+#: templates/admin-page.php:909 templates/setup-wizard.php:273
 msgid "Close currency converter"
 msgstr "මුදල් පරිවර්තකය වසන්න"
 
-#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+#: includes/class-cwc-onboarding.php:221 templates/admin-page.php:912
+#: templates/setup-wizard.php:276
 msgid "Open currency converter"
 msgstr "මුදල් පරිවර්තකය විවෘත කරන්න"
 
-#: includes/class-cwc-onboarding.php:274
+#: includes/class-cwc-onboarding.php:281
 msgid "Copied"
 msgstr "පිටපත් විය"
 
-#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
-#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+#: includes/class-cwc-onboarding.php:282 templates/admin-page.php:985
+#: templates/admin-page.php:1109 templates/setup-wizard.php:239
 msgid "Copy"
 msgstr "පිටපත් කරන්න"
 
-#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
-#: includes/class-cwc-onboarding.php:558
+#: includes/class-cwc-onboarding.php:356 includes/class-cwc-onboarding.php:431
+#: includes/class-cwc-onboarding.php:574
 msgid "You do not have permission to do this."
 msgstr "මෙය කිරීමට ඔබට අවසර නැත."
 
-#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+#: includes/class-cwc-onboarding.php:600 includes/class-cwc-onboarding.php:752
 msgid "Your currency converter isn’t on your site yet."
 msgstr "ඔබේ මුදල් පරිවර්තකය තවමත් ඔබේ අඩවියේ නැත."
 
-#: includes/class-cwc-onboarding.php:585
+#: includes/class-cwc-onboarding.php:601
 msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
 msgstr "එය එක් කරන්න එක ක්ලික් එකකින්: සෑම පිටුවකම පාවෙන බොත්තමක් ලෙස, ඔබේ බ්ලොග් පෝස්ට් වලට පහළින්, හෝ පැත්ත තීරුවේ."
 
-#: includes/class-cwc-onboarding.php:587
+#: includes/class-cwc-onboarding.php:603
 msgid "Choose where it appears"
 msgstr "එය පෙන්වන්නේ කොහෙදැයි තෝරන්න"
 
-#: includes/class-cwc-onboarding.php:588
+#: includes/class-cwc-onboarding.php:604
 msgid "I’ll add it myself"
 msgstr "මමම එකතු කරගන්නෙමි"
 
-#: includes/class-cwc-onboarding.php:666
+#: includes/class-cwc-onboarding.php:682
 msgid "You are not allowed to do that."
 msgstr "ඔබට එය කිරීමට අවසර නැත."
 
-#: includes/class-cwc-onboarding.php:686
+#: includes/class-cwc-onboarding.php:702
 msgid "Thanks for using Currency Converter Widget."
 msgstr "Currency Converter Widget භාවිතා කිරීම සඳහා ස්තුතියි."
 
-#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+#: includes/class-cwc-onboarding.php:703 templates/admin-page.php:189
 msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
 msgstr "ඔබේ අඩවියේ ප්‍රයෝජනවත් වූවා නම්, WordPress.org හි කෙටි සමාලෝචනයක් අනෙකුත් අඩවි හිමියන්ට සොයා ගැනීමට උදව් වේ. එය මිනිත්තුවක් පමණයි."
 
-#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+#: includes/class-cwc-onboarding.php:705 templates/admin-page.php:191
 msgid "Leave a review"
 msgstr "සමාලෝචනයක් තබන්න"
 
-#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: includes/class-cwc-onboarding.php:706 templates/admin-page.php:186
 #: templates/admin-page.php:192
 msgid "Maybe later"
 msgstr "පසුව කරන්නම්"
 
-#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+#: includes/class-cwc-onboarding.php:707 templates/admin-page.php:195
 msgid "I already did"
 msgstr "මම දැනටමත් කළා"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Ask on the support forum"
 msgstr "සහාය මණ්ඩපයේ ප්‍රශ්නයක් අසන්න"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Something not working?"
 msgstr "කිසිවක් ක්‍රියා නොකරන්නේද?"
 
-#: includes/class-cwc-onboarding.php:712
+#: includes/class-cwc-onboarding.php:728
 msgid "Your currency converter is live."
 msgstr "ඔබේ මුදල් පරිවර්තකය දැන් සජීවීයි."
 
-#: includes/class-cwc-onboarding.php:714
+#: includes/class-cwc-onboarding.php:730
 msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
 msgstr "එය ඔබ තෝරාගත් විජට් ප්‍රදේශයට එකතු විය; Appearance → Widgets යටතේ එය ගෙනයාම හෝ ඉවත් කිරීම කළ හැක."
 
-#: includes/class-cwc-onboarding.php:717
+#: includes/class-cwc-onboarding.php:733
 msgid "Your settings are saved."
 msgstr "ඔබේ සැකසුම් සුරැකී ඇත."
 
-#: includes/class-cwc-onboarding.php:718
+#: includes/class-cwc-onboarding.php:734
 msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
 msgstr "ඕනෑම පිටුවකට Currency Converter බ්ලොක් එක එක් කරන්න, හෝ පහත පෙන්වන කෙටි කේතය ඇතුළත් කරන්න."
 
-#: includes/class-cwc-onboarding.php:722
+#: includes/class-cwc-onboarding.php:738
 msgid "View your site"
 msgstr "ඔබේ අඩවිය බලන්න"
 
-#: includes/class-cwc-onboarding.php:737
+#: includes/class-cwc-onboarding.php:753
 msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
 msgstr "පාවෙන බොත්තමක් සක්‍රිය කරන්න හෝ පහත “එය පෙන්වන්නේ කොහෙද” යටතේ ඔබේ පෝස්ට් වලට පහළින් පෙන්වන්න, නැතහොත් ඕනෑම පිටුවකට බ්ලොක් එක එක් කරන්න."
 
-#: includes/class-cwc-onboarding.php:739
+#: includes/class-cwc-onboarding.php:755
 msgid "Hide"
 msgstr "සඟවන්න"
 
-#: includes/class-cwc-onboarding.php:750
+#: includes/class-cwc-onboarding.php:766
 msgid "It’s missing a feature I need"
 msgstr "මට අවශ්‍ය විශේෂාංගයක් නැත"
 
-#: includes/class-cwc-onboarding.php:751
+#: includes/class-cwc-onboarding.php:767
 msgid "It doesn’t match my site’s design"
 msgstr "මගේ අඩවියේ නිමාවට ගැලපෙන්නේ නැහැ"
 
-#: includes/class-cwc-onboarding.php:752
+#: includes/class-cwc-onboarding.php:768
 msgid "I couldn’t work out how to add it to my site"
 msgstr "මට එය අඩවියට එකතු කරන ආකාරය තේරෙන්නේ නැහැ"
 
-#: includes/class-cwc-onboarding.php:753
+#: includes/class-cwc-onboarding.php:769
 msgid "It didn’t work or showed an error"
 msgstr "එය ක්‍රියා නොකළේ හෝ දෝෂයක් පෙන්වීය"
 
-#: includes/class-cwc-onboarding.php:754
+#: includes/class-cwc-onboarding.php:770
 msgid "I wanted to convert my store’s prices, not show a converter"
 msgstr "මට අවශ්‍ය වුණේ මගේ වෙළඳසැලේ මිල පරිවර්තනය කිරීමයි, පරිවර්තකය පෙන්වීම නොවෙයි"
 
-#: includes/class-cwc-onboarding.php:755
+#: includes/class-cwc-onboarding.php:771
 msgid "I’m only deactivating it for a while"
 msgstr "මම තාවකාලිකව අක්‍රිය කරනවා"
 
-#: includes/class-cwc-onboarding.php:756
+#: includes/class-cwc-onboarding.php:772
 msgid "Something else"
 msgstr "වෙනත් හේතුවක්"
 
-#: includes/class-cwc-onboarding.php:772
+#: includes/class-cwc-onboarding.php:788
 msgid "Before you go, what made you deactivate it?"
 msgstr "යන්නට පෙර, ඔබ එය අක්‍රිය කළේ මොන හේතුවක්ද?"
 
-#: includes/class-cwc-onboarding.php:773
+#: includes/class-cwc-onboarding.php:789
 msgid "One click helps us fix what matters. This is optional."
 msgstr "එක ක්ලික් එකක් අපට වැදගත් දේ නිවැරදි කිරීමට උදව් වේ. මෙය අත්‍යවශ්‍ය නොවේ."
 
-#: includes/class-cwc-onboarding.php:774
+#: includes/class-cwc-onboarding.php:790
 msgid "Anything you’d like to add? (optional)"
 msgstr "එක් කිරීමට යමක් තිබේද? (අත්‍යවශ්‍ය නොවේ)"
 
-#: includes/class-cwc-onboarding.php:775
+#: includes/class-cwc-onboarding.php:791
 msgid "Which feature, or what should it look like?"
 msgstr "කොම විශේෂාංගයද, නැතහොත් එය කොහොම පෙනිය යුතුද?"
 
-#: includes/class-cwc-onboarding.php:776
+#: includes/class-cwc-onboarding.php:792
 msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
 msgstr "යැවීමෙන් ඔබේ පිළිතුර, ප්ලගිනය ස්ථාපිතව තිබූ කාලය, පරිවර්තකය අඩවියේ තිබුණේද යන්න සහ ඔබේ ප්ලගිනය, WordPress සහ අඩවි භාෂා අනුවාද Currency.Wiki වෙත යවයි. අඩවි ලිපිනය, ඊමේල් හෝ පුද්ගලික තොරතුරු යවන්නේ නැත."
 
-#: includes/class-cwc-onboarding.php:777
+#: includes/class-cwc-onboarding.php:793
 msgid "Send and deactivate"
 msgstr "යවන්න සහ අක්‍රිය කරන්න"
 
-#: includes/class-cwc-onboarding.php:778
+#: includes/class-cwc-onboarding.php:794
 msgid "Skip and deactivate"
 msgstr "මඟහරින්න සහ අක්‍රිය කරන්න"
 
-#: includes/class-cwc-onboarding.php:779
+#: includes/class-cwc-onboarding.php:795
 msgid "Cancel"
 msgstr "අවලංගු කරන්න"
 
-#: includes/class-cwc-onboarding.php:780
+#: includes/class-cwc-onboarding.php:796
 msgid "Deactivating…"
 msgstr "අක්‍රිය වෙමින්…"
 
@@ -434,7 +432,7 @@ msgstr "උසස් නිර්මාපක"
 msgid "Widget Style"
 msgstr "විජෙට් ශෛලිය"
 
-#: templates/admin-page.php:254
+#: templates/admin-page.php:254 templates/setup-wizard.php:93
 msgid "New"
 msgstr "නවයි"
 
@@ -567,11 +565,13 @@ msgstr "පෙනුම"
 msgid "Theme"
 msgstr "තේමාව"
 
-#: templates/admin-page.php:595 templates/setup-wizard.php:91
+#: templates/admin-page.php:595 templates/setup-wizard.php:39
+#: templates/setup-wizard.php:128
 msgid "Light"
 msgstr "ආලෝකය"
 
-#: templates/admin-page.php:600 templates/setup-wizard.php:92
+#: templates/admin-page.php:600 templates/setup-wizard.php:43
+#: templates/setup-wizard.php:129
 msgid "Dark"
 msgstr "අඳුරු"
 
@@ -585,7 +585,8 @@ msgstr "අක්ෂර වර්ණය"
 
 #: templates/admin-page.php:627 templates/admin-page.php:630
 #: templates/admin-page.php:631 templates/admin-page.php:637
-#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+#: templates/setup-wizard.php:116 templates/setup-wizard.php:118
+#: templates/setup-wizard.php:145 templates/setup-wizard.php:147
 msgid "Custom color"
 msgstr "අභිරුචි වර්ණය"
 
@@ -598,11 +599,11 @@ msgid "Pick your site’s colors. Borders, softer text and button text are worke
 msgstr "ඔබේ අඩවියේ වර්ණ තෝරන්න. සීමා, මෘදු අකුරු සහ බොත්තම් අකුරු ඒවාෙන් ගණනය කරයි, එබැවින් සියල්ල කියවිය හැකිය."
 
 #: templates/admin-page.php:661 templates/admin-page.php:663
-#: templates/setup-wizard.php:88
+#: templates/setup-wizard.php:105 templates/setup-wizard.php:125
 msgid "Background"
 msgstr "පසුබිම"
 
-#: templates/admin-page.php:668
+#: templates/admin-page.php:668 templates/setup-wizard.php:107
 msgid "Colors from your theme"
 msgstr "ඔබේ තේමාවෙන් වර්ණ"
 
@@ -746,11 +747,11 @@ msgstr "කාලය"
 msgid "Save Settings"
 msgstr "සැකසුම් සුරකින්න"
 
-#: templates/admin-page.php:866 templates/setup-wizard.php:57
+#: templates/admin-page.php:866 templates/setup-wizard.php:74
 msgid "Where it appears"
 msgstr "පෙන්වන්නේ කොහෙද"
 
-#: templates/admin-page.php:877 templates/setup-wizard.php:146
+#: templates/admin-page.php:877 templates/setup-wizard.php:183
 msgid "Floating button on every page"
 msgstr "සෑම පිටුවකම පාවෙන බොත්තමක්"
 
@@ -758,11 +759,11 @@ msgstr "සෑම පිටුවකම පාවෙන බොත්තමක්
 msgid "A round button in the corner that opens the converter. Uses the settings above."
 msgstr "කෝණයක වටකුරු බොත්තමක් පෙන්වයි, එය විවෘත කළ විට පරිවර්තකය දිස්වේ. ඉහත සැකසුම් භාවිතා කරයි."
 
-#: templates/admin-page.php:882 templates/setup-wizard.php:151
+#: templates/admin-page.php:882 templates/setup-wizard.php:188
 msgid "Bottom right"
 msgstr "පහළ දකුණ"
 
-#: templates/admin-page.php:883 templates/setup-wizard.php:152
+#: templates/admin-page.php:883 templates/setup-wizard.php:189
 msgid "Bottom left"
 msgstr "පහළ වම"
 
@@ -778,11 +779,11 @@ msgstr "පැත්තෙන් දුර"
 msgid "Move it up if it covers a chat button or cookie banner."
 msgstr "චැට් බොත්තමක් හෝ කුකී බැනරයක් ආවරණය කරන්නේ නම් ඉහළට ගෙන යන්න."
 
-#: templates/admin-page.php:917
+#: templates/admin-page.php:917 templates/setup-wizard.php:281
 msgid "Preview of the button on your pages. Click it to try the converter."
 msgstr "ඔබගේ පිටු වල බොත්තම පෙරදසුන. පරිවර්තකය උත්සාහ කිරීමට එය ක්ලික් කරන්න."
 
-#: templates/admin-page.php:925 templates/setup-wizard.php:160
+#: templates/admin-page.php:925 templates/setup-wizard.php:197
 msgid "Below every blog post"
 msgstr "සෑම බ්ලොග් පෝස්ට් එකකටම පහළින්"
 
@@ -790,11 +791,11 @@ msgstr "සෑම බ්ලොග් පෝස්ට් එකකටම පහ�
 msgid "Posts that already include the converter are skipped."
 msgstr "දැනටමත් පරිවර්තකය ඇතුළත් කළ පෝස්ට් මඟ හැරේ."
 
-#: templates/admin-page.php:930 templates/setup-wizard.php:165
+#: templates/admin-page.php:930 templates/setup-wizard.php:202
 msgid "Posts only"
 msgstr "පෝස්ට් පමණි"
 
-#: templates/admin-page.php:931 templates/setup-wizard.php:166
+#: templates/admin-page.php:931 templates/setup-wizard.php:203
 msgid "Posts and pages"
 msgstr "පෝස්ට් සහ පිටු"
 
@@ -810,171 +811,183 @@ msgstr "එය එක් වරක් එකතු කරයි. පසුව Ap
 msgid "Choose a widget area"
 msgstr "විජට් ප්‍රදේශයක් තෝරන්න"
 
-#: templates/admin-page.php:955
+#: templates/admin-page.php:956 templates/setup-wizard.php:226
+msgid "In a sidebar or footer"
+msgstr "පැත්ත තීරුවක හෝ පාදයේ"
+
+#: templates/admin-page.php:957 templates/setup-wizard.php:227
+msgid "Your theme builds its sidebar and footer in the Site Editor. Open it, choose the footer or the template that has a sidebar, and add the “Currency Converter” block."
+msgstr "ඔබේ තේමාව Site Editor තුළ පැත්ත තීරුව සහ පාදය ගොඩනඟයි. එය විවෘත කර, පාදය හෝ පැත්ත තීරුව සහිත ටෙම්ප්ලේට් එක තෝරන්න, සහ “මුදල් මාරුකරු” බ්ලොක් එක එක් කරන්න."
+
+#: templates/admin-page.php:961 templates/setup-wizard.php:229
+msgid "Open the Site Editor"
+msgstr "Site Editor විවෘත කරන්න"
+
+#: templates/admin-page.php:967
 msgid "Save placement"
 msgstr "ස්ථානය සුරකින්න"
 
-#: templates/admin-page.php:956
+#: templates/admin-page.php:968
 msgid "For a single page, use the shortcode or block below."
 msgstr "තනි පිටුවකට නම්, පහත කෙටි කේතය හෝ බ්ලොක් එක භාවිතා කරන්න."
 
-#: templates/admin-page.php:965
+#: templates/admin-page.php:977
 msgid "Shortcode"
 msgstr "කෙටි කේතය"
 
-#: templates/admin-page.php:968
+#: templates/admin-page.php:980
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "මෙම කෙටි කේතය පිටපත් කර, ඕනෑම පෝස්ට්, පිටුව, හෝ විජට් ප්‍රදේශයකට ඇතුළත් කරන්න:"
 
-#: templates/admin-page.php:983
+#: templates/admin-page.php:995
 msgid "Theme Compatibility:"
 msgstr "තේමාව සම්බන්ධතා:"
 
-#: templates/admin-page.php:984
+#: templates/admin-page.php:996
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "කිහිපයක් WordPress තේමාවන් විජට් ස්ක්‍රිප්ටය සමඟ ගැටළු ඇති කළ හැක. ඔබට ප්‍රදර්ශන ගැටළු ඇති වුවහොත්, iframe ආකාරය භාවිතා කිරීමට උත්සාහ කරන්න:"
 
-#: templates/admin-page.php:999
+#: templates/admin-page.php:1011
 msgid "Iframe Limitations:"
 msgstr "Iframe සීමා:"
 
-#: templates/admin-page.php:1002 templates/admin-page.php:1085
+#: templates/admin-page.php:1014 templates/admin-page.php:1097
 msgid "Dropdown menus are contained within the widget area"
 msgstr "අවපැත්තේ මෙනු විජට් ප්‍රදේශය තුළ අඩංගු වේ"
 
-#: templates/admin-page.php:1003
+#: templates/admin-page.php:1015
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "දිගු මුදල් ලැයිස්තු විජට් තුළ ගමන් කිරීම අවශ්‍ය විය හැක"
 
-#: templates/admin-page.php:1004
+#: templates/admin-page.php:1016
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "අගුළු දැමූ මුදල් ප්‍රදර්ශන හෝ දැකීමේ ශෛලී විජට් සඳහා හොඳම සුදුසුකම"
 
-#: templates/admin-page.php:1009
+#: templates/admin-page.php:1021
 msgid "Shortcode Examples"
 msgstr "කෙටි කේත උදාහරණ"
 
-#: templates/admin-page.php:1011
+#: templates/admin-page.php:1023
 msgid "Basic:"
 msgstr "මූලික:"
 
-#: templates/admin-page.php:1015
+#: templates/admin-page.php:1027
 msgid "Short alias:"
 msgstr "කෙටි නාමය:"
 
-#: templates/admin-page.php:1019
+#: templates/admin-page.php:1031
 msgid "Custom currencies:"
 msgstr "අභිරුචි මුදල්:"
 
-#: templates/admin-page.php:1023
+#: templates/admin-page.php:1035
 msgid "Dark theme:"
 msgstr "කළු තේමාව:"
 
-#: templates/admin-page.php:1027
+#: templates/admin-page.php:1039
 msgid "Mini style:"
 msgstr "කුඩා ශෛලිය:"
 
-#: templates/admin-page.php:1031
+#: templates/admin-page.php:1043
 msgid "With chart:"
 msgstr "කාර්තුව සමඟ:"
 
-#: templates/admin-page.php:1041
+#: templates/admin-page.php:1053
 msgid "Embed Code (External Sites)"
 msgstr "Embed Code (බාහිර වෙබ් අඩවි)"
 
-#: templates/admin-page.php:1044
+#: templates/admin-page.php:1056
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "WordPress නොවන වෙබ් අඩවි (HTML, Shopify, Wix, ආදී) සඳහා ඇතුළත් කිරීමට, පහත කේතය භාවිතා කරන්න:"
 
-#: templates/admin-page.php:1051
+#: templates/admin-page.php:1063
 msgid "Script (Recommended)"
 msgstr "ස්කෘප්ට් (නිර්දේශිත)"
 
-#: templates/admin-page.php:1055
+#: templates/admin-page.php:1067
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Fallback)"
 
-#: templates/admin-page.php:1066
+#: templates/admin-page.php:1078
 msgid "Script Embed (Recommended)"
 msgstr "ස්කෘප්ට් ඇතුළත් කිරීම (නිර්දේශිත)"
 
-#: templates/admin-page.php:1068
+#: templates/admin-page.php:1080
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "සමීප අන්තර්ගතය ඉදිරියට පෙන්වන ඩ්‍රොප්ඩවුන් මෙනු සමඟ සම්පූර්ණ විශේෂාංග සහිත විජට්. අන්තර්ක්‍රියාකාරී මුදල් තෝරා ගැනීම සඳහා හොඳම."
 
-#: templates/admin-page.php:1079
+#: templates/admin-page.php:1091
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe ඇතුළත් කිරීම (Fallback විකල්පය)"
 
-#: templates/admin-page.php:1081
+#: templates/admin-page.php:1093
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "ඔබේ වෙබ් අඩවිය සමඟ ගැටළු ඇති කරන විට මෙය භාවිතා කරන්න. වෙන්කර ඇති සෑන්ඩ්බොක්ස් තුළ ක්‍රියා කරයි."
 
-#: templates/admin-page.php:1083
+#: templates/admin-page.php:1095
 msgid "Limitations:"
 msgstr "සීමා:"
 
-#: templates/admin-page.php:1086
+#: templates/admin-page.php:1098
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "දිගු මුදල් ලැයිස්තු විජට් තුළ ස්කෝල් කිරීම අවශ්‍ය වේ"
 
-#: templates/admin-page.php:1087
+#: templates/admin-page.php:1099
 msgid "Best suited for locked currencies or viewer-style widgets"
 msgstr "අගුළු දැමූ මුදල් හෝ දැකීමේ ශෛලී විජට් සඳහා හොඳම සුදුසුකම"
 
-#: templates/admin-page.php:1106
+#: templates/admin-page.php:1118
 msgid "Gutenberg Block"
 msgstr "Gutenberg බ්ලොක්"
 
-#: templates/admin-page.php:1109
+#: templates/admin-page.php:1121
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Gutenberg බ්ලොක් සංස්කාරකය භාවිතා කරමින් විජට් එක එක් කිරීමට ඔබට හැක:"
 
-#: templates/admin-page.php:1111
+#: templates/admin-page.php:1123
 msgid "Open the block editor in any post or page"
 msgstr "ඕනෑම ලිපියක් හෝ පිටුවක බ්ලොක් සංස්කාරකය විවෘත කරන්න"
 
-#: templates/admin-page.php:1112
+#: templates/admin-page.php:1124
 msgid "Click the + button to add a new block"
 msgstr "නව බ්ලොක් එකක් එක් කිරීමට + බොත්තම ක්ලික් කරන්න"
 
-#: templates/admin-page.php:1113
+#: templates/admin-page.php:1125
 msgid "Search for \"Currency Converter\""
 msgstr "“Currency Converter” සොයා ගන්න"
 
-#: templates/admin-page.php:1114
+#: templates/admin-page.php:1126
 msgid "Configure the widget in the block settings sidebar"
 msgstr "බ්ලොක් සැකසුම් පැත්තේ විජට් එක සකසන්න"
 
-#: templates/admin-page.php:1125
+#: templates/admin-page.php:1137
 msgid "Need Help?"
 msgstr "උදව් අවශ්‍යද?"
 
-#: templates/admin-page.php:1126
+#: templates/admin-page.php:1138
 msgid "Visit our documentation or contact support for assistance."
 msgstr "උදව් සඳහා අපගේ ලේඛන පද්ධතියට පිවිසෙන්න හෝ සහාය සම්බන්ධ කර ගන්න."
 
-#: templates/admin-page.php:1128
+#: templates/admin-page.php:1140
 msgid "View Documentation"
 msgstr "ලේඛන පද්ධතිය බලන්න"
 
-#: templates/admin-page.php:1141
+#: templates/admin-page.php:1153
 msgid "Live Preview"
 msgstr "සජීවී පෙරදසුන"
 
-#: templates/admin-page.php:1192
+#: templates/admin-page.php:1204
 msgid "All Widget Styles — Live Preview"
 msgstr "සියලුම විජට් ශෛලී — සජීවී පෙරදසුන"
 
-#: templates/admin-page.php:1196
+#: templates/admin-page.php:1208
 msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
 msgstr "සියලුම ශෛලී සජීවී අනුපාත සමඟ, ඔබේ බ්‍රව්සරයේම යාවත්කාලීන වේ. එක් එක් පෙරදසුන වෙනස් අක්සෙන්ට් වර්ණයක් භාවිතා කරයි — ඔබට කැමති වර්ණය ඉහත Appearance යටතේ තෝරන්න."
 
-#: templates/admin-page.php:1259
+#: templates/admin-page.php:1271
 msgid "This text color may be hard to read on this background."
 msgstr "මෙම පසුබිම මත මෙම අකුරු වර්ණය කියවීමට අපහසු විය හැක."
 
-#: templates/admin-page.php:1260
+#: templates/admin-page.php:1272
 msgid "The accent is close to the background, so results use the text color instead."
 msgstr "අක්සෙන්ට් වර්ණය පසුබිමට සමීපයි, එබැවින් ප්‍රතිඵල සඳහා අකුරු වර්ණය භාවිතා කරයි."
 
@@ -1006,123 +1019,127 @@ msgstr "පිංකු"
 msgid "Slate"
 msgstr "සැලට්"
 
-#: templates/setup-wizard.php:47
+#: templates/setup-wizard.php:64
 msgid "Set up your currency converter"
 msgstr "ඔබේ මුදල් පරිවර්තකය සකසන්න"
 
-#: templates/setup-wizard.php:52
+#: templates/setup-wizard.php:69
 msgid "Set up your converter in three steps"
 msgstr "ඔබේ පරිවර්තකය පියවර තුනකින් සකසන්න"
 
-#: templates/setup-wizard.php:54
+#: templates/setup-wizard.php:71
 msgid "Setup progress"
 msgstr "සැකසුම් ප්‍රගතිය"
 
-#: templates/setup-wizard.php:55
+#: templates/setup-wizard.php:72
 msgid "Style"
 msgstr "ශෛලිය"
 
-#: templates/setup-wizard.php:56
+#: templates/setup-wizard.php:73
 msgid "Look"
 msgstr "පෙනුම"
 
-#: templates/setup-wizard.php:70
+#: templates/setup-wizard.php:87
 msgid "Pick a style"
 msgstr "ශෛලියක් තෝරන්න"
 
-#: templates/setup-wizard.php:71
+#: templates/setup-wizard.php:88
 msgid "You can change this at any time. The live preview shows your choice with real rates."
 msgstr "ඔබට මෙය ඕනෑම වේලාවක වෙනස් කළ හැක. සජීවී පෙරදසුන ඔබේ තේරීම සජීවී අනුපාත සමඟ පෙන්වයි."
 
-#: templates/setup-wizard.php:85
+#: templates/setup-wizard.php:102
 msgid "Match it to your site"
 msgstr "ඔබේ අඩවියට ගැලපෙන්න"
 
-#: templates/setup-wizard.php:90
+#: templates/setup-wizard.php:121
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "පසුබිමක් තෝරාගැනීමෙන් ඒකට ගැළපෙන අක්සෙන්ට් වර්ණයද තෝරයි. ඔබට තවමත් පහතින් අක්සෙන්ට් වෙනස් කළ හැක."
+
+#: templates/setup-wizard.php:127
 msgid "Follow visitor’s device"
 msgstr "පිරිසගේ උපාංගයට අනුව අනුගමනය කරන්න"
 
-#: templates/setup-wizard.php:97
+#: templates/setup-wizard.php:134
 msgid "Accent color"
 msgstr "අක්සෙන්ට් වර්ණය"
 
-#: templates/setup-wizard.php:99
+#: templates/setup-wizard.php:136
 msgid "The first colors come from your theme."
 msgstr "පළමු වර්ණ ඔබේ තේමාවෙන් එයි."
 
-#: templates/setup-wizard.php:117
+#: templates/setup-wizard.php:154
 msgid "Convert from"
 msgstr "වෙතින් පරිවර්තනය කරන්න"
 
-#: templates/setup-wizard.php:125
+#: templates/setup-wizard.php:162
 msgid "Convert to"
 msgstr "වෙතට පරිවර්තනය කරන්න"
 
-#: templates/setup-wizard.php:133
+#: templates/setup-wizard.php:170
 msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
 msgstr "පිරිසට තවමත් මුදල් 170+ ක් තෝරා ගත හැක. තවත් විකල්ප (භාෂාව, අංක ආකෘතිය, සටහන කාලය) සැකසුම් පිටුවේ ඇත."
 
-#: templates/setup-wizard.php:138
+#: templates/setup-wizard.php:175
 msgid "Where should it appear?"
 msgstr "පෙන්විය යුතු තැන කොහෙද?"
 
-#: templates/setup-wizard.php:139
+#: templates/setup-wizard.php:176
 msgid "Pick one or more. You can turn these off later on the settings page."
 msgstr "එකක් හෝ කිහිපයක් තෝරන්න. පසුව සැකසුම් පිටුවේදී මෙය අක්‍රිය කළ හැක."
 
-#: templates/setup-wizard.php:147
+#: templates/setup-wizard.php:184
 msgid "A small round button in the corner. Visitors tap it to open the converter."
 msgstr "කෝණයක කුඩා වටකුරු බොත්තමක්. පිරිස එය තට්ටු කර පරිවර්තකය විවෘත කරයි."
 
-#: templates/setup-wizard.php:161
+#: templates/setup-wizard.php:198
 msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
 msgstr "පෝස්ට් පෙළ අවසানে පෙන්වයි. දැනටමත් පරිවර්තකය ඇතුළත් කළ පෝස්ට් මඟ හැරේ."
 
-#: templates/setup-wizard.php:174
+#: templates/setup-wizard.php:211
 msgid "In a widget area"
 msgstr "විජට් ප්‍රදේශයක"
 
-#: templates/setup-wizard.php:175
+#: templates/setup-wizard.php:212
 msgid "Adds it once to the area you choose, such as your sidebar or footer."
 msgstr "ඔබ තෝරාගත් ප්‍රදේශයට එක් වරක් එකතු කරයි, උදාහරණයක් ලෙස ඔබේ පැත්තේ හෝ පාදයේ."
 
-#: templates/setup-wizard.php:179
+#: templates/setup-wizard.php:216
 msgid "Widget area"
 msgstr "විජට් ප්‍රදේශය"
 
-#: templates/setup-wizard.php:180
+#: templates/setup-wizard.php:217
 msgid "Don’t add to a widget area"
 msgstr "විජට් ප්‍රදේශයකට එක් නොකරන්න"
 
-#: templates/setup-wizard.php:190
+#: templates/setup-wizard.php:235
 msgid "On a specific page"
 msgstr "විශේෂ පිටුවක"
 
-#: templates/setup-wizard.php:191
+#: templates/setup-wizard.php:236
 msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
-msgstr "සංස්කාරකයේ “Currency Converter” බ්ලොක් එක එක් කරන්න, හෝ මෙම කෙටි කේතය ඇලවන්න:"
+msgstr "සංස්කාරකයේ “මුදල් මාරුකරු” බ්ලොක් එක එක් කරන්න, හෝ මෙම කෙටි කේතය ඇලවන්න:"
 
-#: templates/setup-wizard.php:201
+#: templates/setup-wizard.php:246
 msgid "Skip setup"
 msgstr "සැකසුම් මඟ හැරන්න"
 
-#: templates/setup-wizard.php:203
+#: templates/setup-wizard.php:248
 msgid "Back"
 msgstr "ආපසු"
 
-#: templates/setup-wizard.php:204
+#: templates/setup-wizard.php:249
 msgid "Next"
 msgstr "ඊළඟ"
 
-#: templates/setup-wizard.php:205
+#: templates/setup-wizard.php:250
 msgid "Finish setup"
 msgstr "සැකසුම් නිම කරන්න"
 
-#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+#: templates/setup-wizard.php:255 templates/setup-wizard.php:256
 msgid "Live preview"
 msgstr "සජීවී පෙරදසුන"
 
-#: templates/setup-wizard.php:213
+#: templates/setup-wizard.php:258
 msgid "Widget preview"
 msgstr "විජට් පෙරදසුන"
 

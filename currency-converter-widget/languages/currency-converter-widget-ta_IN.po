@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
-"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: assets/js/block-editor.js:435
@@ -79,10 +79,6 @@ msgstr "எடுத்துக்காட்டு: USD,EUR,GBP,JPY,CAD"
 #: assets/js/block-editor.js:876
 msgid "Default Period"
 msgstr "இயல்புநிலை காலம்"
-
-#: assets/js/block-editor.js:889
-msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
-msgstr "பின்னணியைத் தேர்ந்தெடுத்தால் அதற்கேற்றアクセன்டும் தேர்ந்தெடுக்கப்படும். கீழேアクセன்டை மாற்றலாம்."
 
 #: assets/js/block-editor.js:911
 msgid "Clear it to pick dark or white text automatically."
@@ -246,171 +242,173 @@ msgstr "செலுத்து:"
 msgid "Advanced Settings"
 msgstr "மேம்பட்ட அமைப்புகள்"
 
-#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+#: includes/class-cwc-onboarding.php:217 templates/admin-page.php:910
+#: templates/setup-wizard.php:274
 msgid "Currency converter"
 msgstr "பணம் மாற்றி கருவி"
 
-#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
-#: templates/admin-page.php:909
+#: includes/class-cwc-onboarding.php:218 includes/class-cwc-onboarding.php:221
+#: templates/admin-page.php:909 templates/setup-wizard.php:273
 msgid "Close currency converter"
 msgstr "பணம் மாற்றி கருவியை மூடு"
 
-#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+#: includes/class-cwc-onboarding.php:221 templates/admin-page.php:912
+#: templates/setup-wizard.php:276
 msgid "Open currency converter"
 msgstr "பணம் மாற்றி கருவியை திற"
 
-#: includes/class-cwc-onboarding.php:274
+#: includes/class-cwc-onboarding.php:281
 msgid "Copied"
 msgstr "நகலெடுக்கப்பட்டது"
 
-#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
-#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+#: includes/class-cwc-onboarding.php:282 templates/admin-page.php:985
+#: templates/admin-page.php:1109 templates/setup-wizard.php:239
 msgid "Copy"
 msgstr "பகிர்"
 
-#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
-#: includes/class-cwc-onboarding.php:558
+#: includes/class-cwc-onboarding.php:356 includes/class-cwc-onboarding.php:431
+#: includes/class-cwc-onboarding.php:574
 msgid "You do not have permission to do this."
 msgstr "இதைச் செய்ய உங்களுக்கு அனுமதி இல்லை."
 
-#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+#: includes/class-cwc-onboarding.php:600 includes/class-cwc-onboarding.php:752
 msgid "Your currency converter isn’t on your site yet."
 msgstr "உங்கள் பணம் மாற்றி கருவி இன்னும் உங்கள் தளத்தில் இல்லை."
 
-#: includes/class-cwc-onboarding.php:585
+#: includes/class-cwc-onboarding.php:601
 msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
 msgstr "ஒரு கிளிக்கில் சேர்க்கவும்: ஒவ்வொரு பக்கத்திலும் மிதக்கும் பொத்தானாக, உங்கள் பதிவுகளுக்குக் கீழே, அல்லது பக்கம் புறத்தில்."
 
-#: includes/class-cwc-onboarding.php:587
+#: includes/class-cwc-onboarding.php:603
 msgid "Choose where it appears"
 msgstr "இது எங்கு தோன்ற வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும்"
 
-#: includes/class-cwc-onboarding.php:588
+#: includes/class-cwc-onboarding.php:604
 msgid "I’ll add it myself"
 msgstr "நான் அதைச் சேர்க்கிறேன்"
 
-#: includes/class-cwc-onboarding.php:666
+#: includes/class-cwc-onboarding.php:682
 msgid "You are not allowed to do that."
 msgstr "உங்களுக்கு அதைச் செய்ய அனுமதி இல்லை."
 
-#: includes/class-cwc-onboarding.php:686
+#: includes/class-cwc-onboarding.php:702
 msgid "Thanks for using Currency Converter Widget."
 msgstr "Currency Converter Widget-ஐ பயன்படுத்தியதற்கு நன்றி."
 
-#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+#: includes/class-cwc-onboarding.php:703 templates/admin-page.php:189
 msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
 msgstr "இது உங்கள் தளத்தில் பயனுள்ளதாக இருந்தால், WordPress.org-இல் ஒரு குறுகிய மதிப்பீடு மற்ற தள உரிமையாளர்களுக்கு உதவும். இது ஒரு நிமிடம் மட்டுமே எடுக்கும்."
 
-#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+#: includes/class-cwc-onboarding.php:705 templates/admin-page.php:191
 msgid "Leave a review"
 msgstr "மதிப்பீடு இடவும்"
 
-#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: includes/class-cwc-onboarding.php:706 templates/admin-page.php:186
 #: templates/admin-page.php:192
 msgid "Maybe later"
 msgstr "பின்னர் நினைவில் வைக்கவும்"
 
-#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+#: includes/class-cwc-onboarding.php:707 templates/admin-page.php:195
 msgid "I already did"
 msgstr "நான் ஏற்கனவே செய்துவிட்டேன்"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Ask on the support forum"
 msgstr "ஆதரவு மன்றத்தில் கேளுங்கள்"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Something not working?"
 msgstr "ஏதேனும் வேலை செய்யவில்லையா?"
 
-#: includes/class-cwc-onboarding.php:712
+#: includes/class-cwc-onboarding.php:728
 msgid "Your currency converter is live."
 msgstr "உங்கள் பணம் மாற்றி கருவி தற்போது செயல்படுகிறது."
 
-#: includes/class-cwc-onboarding.php:714
+#: includes/class-cwc-onboarding.php:730
 msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
 msgstr "நீங்கள் தேர்ந்தெடுத்த விசெட் பகுதியில் சேர்க்கப்பட்டது; Appearance → Widgets-இல் அதை நகர்த்தவும் அல்லது அகற்றவும்."
 
-#: includes/class-cwc-onboarding.php:717
+#: includes/class-cwc-onboarding.php:733
 msgid "Your settings are saved."
 msgstr "உங்கள் அமைப்புகள் சேமிக்கப்பட்டுள்ளன."
 
-#: includes/class-cwc-onboarding.php:718
+#: includes/class-cwc-onboarding.php:734
 msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
 msgstr "Currency Converter பிளாக்கை எந்தப் பக்கத்திலும் சேர்க்கவும், அல்லது கீழே காட்டப்பட்டுள்ள குறியீட்டை ஒட்டவும்."
 
-#: includes/class-cwc-onboarding.php:722
+#: includes/class-cwc-onboarding.php:738
 msgid "View your site"
 msgstr "உங்கள் தளத்தைப் பார்க்கவும்"
 
-#: includes/class-cwc-onboarding.php:737
+#: includes/class-cwc-onboarding.php:753
 msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
 msgstr "“இது எங்கு தோன்றும்” பகுதியில் மிதக்கும் பொத்தானை இயக்கவும் அல்லது பதிவுகளுக்குக் கீழே காட்டவும், அல்லது எந்தப் பக்கத்திலும் பிளாக்கைச் சேர்க்கவும்."
 
-#: includes/class-cwc-onboarding.php:739
+#: includes/class-cwc-onboarding.php:755
 msgid "Hide"
 msgstr "மறை"
 
-#: includes/class-cwc-onboarding.php:750
+#: includes/class-cwc-onboarding.php:766
 msgid "It’s missing a feature I need"
 msgstr "நான் தேவைப்படும் அம்சம் இல்லை"
 
-#: includes/class-cwc-onboarding.php:751
+#: includes/class-cwc-onboarding.php:767
 msgid "It doesn’t match my site’s design"
 msgstr "இது என் தள வடிவமைப்புடன் பொருந்தவில்லை"
 
-#: includes/class-cwc-onboarding.php:752
+#: includes/class-cwc-onboarding.php:768
 msgid "I couldn’t work out how to add it to my site"
 msgstr "இதை என் தளத்தில் சேர்ப்பது எப்படி என்று புரியவில்லை"
 
-#: includes/class-cwc-onboarding.php:753
+#: includes/class-cwc-onboarding.php:769
 msgid "It didn’t work or showed an error"
 msgstr "இது வேலை செய்யவில்லை அல்லது பிழை காட்டியது"
 
-#: includes/class-cwc-onboarding.php:754
+#: includes/class-cwc-onboarding.php:770
 msgid "I wanted to convert my store’s prices, not show a converter"
 msgstr "நான் என் கடையின் விலைகளை மாற்ற விரும்பினேன், மாற்றி கருவியை காட்ட விரும்பவில்லை"
 
-#: includes/class-cwc-onboarding.php:755
+#: includes/class-cwc-onboarding.php:771
 msgid "I’m only deactivating it for a while"
 msgstr "நான் சிறிது நேரம் மட்டுமே முடக்குகிறேன்"
 
-#: includes/class-cwc-onboarding.php:756
+#: includes/class-cwc-onboarding.php:772
 msgid "Something else"
 msgstr "வேறு ஏதேனும்"
 
-#: includes/class-cwc-onboarding.php:772
+#: includes/class-cwc-onboarding.php:788
 msgid "Before you go, what made you deactivate it?"
 msgstr "நீங்கள் செல்லும் முன், ஏன் முடக்கியீர்கள்?"
 
-#: includes/class-cwc-onboarding.php:773
+#: includes/class-cwc-onboarding.php:789
 msgid "One click helps us fix what matters. This is optional."
 msgstr "ஒரு கிளிக் எங்களுக்கு முக்கியமானவற்றை சரிசெய்ய உதவும். இது விருப்பமானது."
 
-#: includes/class-cwc-onboarding.php:774
+#: includes/class-cwc-onboarding.php:790
 msgid "Anything you’d like to add? (optional)"
 msgstr "ஏதேனும் சேர்க்க விரும்புகிறீர்களா? (விருப்பம்)"
 
-#: includes/class-cwc-onboarding.php:775
+#: includes/class-cwc-onboarding.php:791
 msgid "Which feature, or what should it look like?"
 msgstr "எந்த அம்சம், அல்லது அது எப்படி இருக்க வேண்டும்?"
 
-#: includes/class-cwc-onboarding.php:776
+#: includes/class-cwc-onboarding.php:792
 msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
 msgstr "அனுப்பும் போது உங்கள் பதில், பிளகின் நிறுவப்பட்ட காலம், கருவி தளத்தில் இருந்ததா, உங்கள் பிளகின், WordPress மற்றும் தள மொழி பதிப்புகள் Currency.Wiki-க்கு பகிரப்படும். தள முகவரி, மின்னஞ்சல் அல்லது தனிப்பட்ட விவரங்கள் பகிரப்படாது."
 
-#: includes/class-cwc-onboarding.php:777
+#: includes/class-cwc-onboarding.php:793
 msgid "Send and deactivate"
 msgstr "அனுப்பி முடக்கவும்"
 
-#: includes/class-cwc-onboarding.php:778
+#: includes/class-cwc-onboarding.php:794
 msgid "Skip and deactivate"
 msgstr "தவிர்த்து முடக்கவும்"
 
-#: includes/class-cwc-onboarding.php:779
+#: includes/class-cwc-onboarding.php:795
 msgid "Cancel"
 msgstr "ரத்து செய்"
 
-#: includes/class-cwc-onboarding.php:780
+#: includes/class-cwc-onboarding.php:796
 msgid "Deactivating…"
 msgstr "முடக்கப்படுகிறது…"
 
@@ -434,7 +432,7 @@ msgstr "மேம்பட்ட கட்டமைப்பாளர்"
 msgid "Widget Style"
 msgstr "கருவி பாணி"
 
-#: templates/admin-page.php:254
+#: templates/admin-page.php:254 templates/setup-wizard.php:93
 msgid "New"
 msgstr "புதியது"
 
@@ -567,11 +565,13 @@ msgstr "வழக்கு"
 msgid "Theme"
 msgstr "தீம்"
 
-#: templates/admin-page.php:595 templates/setup-wizard.php:91
+#: templates/admin-page.php:595 templates/setup-wizard.php:39
+#: templates/setup-wizard.php:128
 msgid "Light"
 msgstr "ஒளி"
 
-#: templates/admin-page.php:600 templates/setup-wizard.php:92
+#: templates/admin-page.php:600 templates/setup-wizard.php:43
+#: templates/setup-wizard.php:129
 msgid "Dark"
 msgstr "மறுப்பு"
 
@@ -585,7 +585,8 @@ msgstr "அக்கெண்ட் நிறம்"
 
 #: templates/admin-page.php:627 templates/admin-page.php:630
 #: templates/admin-page.php:631 templates/admin-page.php:637
-#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+#: templates/setup-wizard.php:116 templates/setup-wizard.php:118
+#: templates/setup-wizard.php:145 templates/setup-wizard.php:147
 msgid "Custom color"
 msgstr "தனிப்பயன் நிறம்"
 
@@ -598,11 +599,11 @@ msgid "Pick your site’s colors. Borders, softer text and button text are worke
 msgstr "உங்கள் தள நிறங்களைத் தேர்ந்தெடுக்கவும். எல்லைகள், மென்மையான எழுத்து மற்றும் பொத்தான் எழுத்து அவற்றிலிருந்து கணக்கிடப்படும், எனவே அனைத்தும் வாசிக்க வசதியாக இருக்கும்."
 
 #: templates/admin-page.php:661 templates/admin-page.php:663
-#: templates/setup-wizard.php:88
+#: templates/setup-wizard.php:105 templates/setup-wizard.php:125
 msgid "Background"
 msgstr "பின்னணி"
 
-#: templates/admin-page.php:668
+#: templates/admin-page.php:668 templates/setup-wizard.php:107
 msgid "Colors from your theme"
 msgstr "உங்கள் தீமிலிருந்து நிறங்கள்"
 
@@ -746,11 +747,11 @@ msgstr "காலம்"
 msgid "Save Settings"
 msgstr "அமைப்புகளை சேமிக்கவும்"
 
-#: templates/admin-page.php:866 templates/setup-wizard.php:57
+#: templates/admin-page.php:866 templates/setup-wizard.php:74
 msgid "Where it appears"
 msgstr "எங்கு தோன்றும்"
 
-#: templates/admin-page.php:877 templates/setup-wizard.php:146
+#: templates/admin-page.php:877 templates/setup-wizard.php:183
 msgid "Floating button on every page"
 msgstr "ஒவ்வொரு பக்கத்திலும் மிதக்கும் பட்டன்"
 
@@ -758,11 +759,11 @@ msgstr "ஒவ்வொரு பக்கத்திலும் மிதக�
 msgid "A round button in the corner that opens the converter. Uses the settings above."
 msgstr "மூலைவில் ஒரு வட்ட பட்டன், மாற்றியைத் திறக்கும். மேலே உள்ள அமைப்புகளைப் பயன்படுத்துகிறது."
 
-#: templates/admin-page.php:882 templates/setup-wizard.php:151
+#: templates/admin-page.php:882 templates/setup-wizard.php:188
 msgid "Bottom right"
 msgstr "கீழ் வலது"
 
-#: templates/admin-page.php:883 templates/setup-wizard.php:152
+#: templates/admin-page.php:883 templates/setup-wizard.php:189
 msgid "Bottom left"
 msgstr "கீழ் இடது"
 
@@ -778,11 +779,11 @@ msgstr "பக்கத்திலிருந்து தூரம்"
 msgid "Move it up if it covers a chat button or cookie banner."
 msgstr "இது ஒரு சாட் பட்டன் அல்லது குக்கீ பேனரை மூடினால் மேலே நகர்த்தவும்."
 
-#: templates/admin-page.php:917
+#: templates/admin-page.php:917 templates/setup-wizard.php:281
 msgid "Preview of the button on your pages. Click it to try the converter."
 msgstr "உங்கள் பக்கங்களில் பட்டனின் முன்னோட்டம். மாற்றியை முயற்சிக்க அதைக் கிளிக் செய்யவும்."
 
-#: templates/admin-page.php:925 templates/setup-wizard.php:160
+#: templates/admin-page.php:925 templates/setup-wizard.php:197
 msgid "Below every blog post"
 msgstr "ஒவ்வொரு பதிவிற்கும் கீழே"
 
@@ -790,11 +791,11 @@ msgstr "ஒவ்வொரு பதிவிற்கும் கீழே"
 msgid "Posts that already include the converter are skipped."
 msgstr "ஏற்கனவே மாற்றி உள்ள பதிவுகள் தவிர்க்கப்படும்."
 
-#: templates/admin-page.php:930 templates/setup-wizard.php:165
+#: templates/admin-page.php:930 templates/setup-wizard.php:202
 msgid "Posts only"
 msgstr "பதிவுகள் மட்டும்"
 
-#: templates/admin-page.php:931 templates/setup-wizard.php:166
+#: templates/admin-page.php:931 templates/setup-wizard.php:203
 msgid "Posts and pages"
 msgstr "பதிவுகள் மற்றும் பக்கங்கள்"
 
@@ -810,171 +811,183 @@ msgstr "ஒருமுறை சேர்க்கும். பின்னர
 msgid "Choose a widget area"
 msgstr "விசெட் பகுதியைத் தேர்ந்தெடுக்கவும்"
 
-#: templates/admin-page.php:955
+#: templates/admin-page.php:956 templates/setup-wizard.php:226
+msgid "In a sidebar or footer"
+msgstr "பக்கம் புறம் அல்லது அடிக்குறிப்பில்"
+
+#: templates/admin-page.php:957 templates/setup-wizard.php:227
+msgid "Your theme builds its sidebar and footer in the Site Editor. Open it, choose the footer or the template that has a sidebar, and add the “Currency Converter” block."
+msgstr "உங்கள் தீம் பக்கம் புறம் மற்றும் அடிக்குறிப்பை Site Editor-ல் உருவாக்குகிறது. அதைத் திறந்து, அடிக்குறிப்பு அல்லது பக்கம் புறம் உள்ள டெம்ப்ளேட்டைத் தேர்ந்தெடுத்து, “பணம் மாற்றி” பிளாக்கைச் சேர்க்கவும்."
+
+#: templates/admin-page.php:961 templates/setup-wizard.php:229
+msgid "Open the Site Editor"
+msgstr "Site Editor-ஐத் திறக்கவும்"
+
+#: templates/admin-page.php:967
 msgid "Save placement"
 msgstr "இடத்தைச் சேமிக்கவும்"
 
-#: templates/admin-page.php:956
+#: templates/admin-page.php:968
 msgid "For a single page, use the shortcode or block below."
 msgstr "ஒரு தனிப்பட்ட பக்கத்திற்கு, கீழே உள்ள குறியீடு அல்லது பிளாக்கைப் பயன்படுத்தவும்."
 
-#: templates/admin-page.php:965
+#: templates/admin-page.php:977
 msgid "Shortcode"
 msgstr "சுருக்கக் குறியீடு"
 
-#: templates/admin-page.php:968
+#: templates/admin-page.php:980
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "இந்த சுருக்கக் குறியீட்டை நகலெடுத்து எந்த பதிவில், பக்கத்தில் அல்லது விசை பகுதியில் ஒட்டவும்:"
 
-#: templates/admin-page.php:983
+#: templates/admin-page.php:995
 msgid "Theme Compatibility:"
 msgstr "தீம் ஒத்திசைவு:"
 
-#: templates/admin-page.php:984
+#: templates/admin-page.php:996
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "சில WordPress தீம்கள் விசை ஸ்கிரிப்டுடன் மோதலாம். நீங்கள் காட்சி சிக்கல்களை அனுபவிக்கிறீர்களானால், iframe முறையைப் பயன்படுத்த முயற்சிக்கவும்:"
 
-#: templates/admin-page.php:999
+#: templates/admin-page.php:1011
 msgid "Iframe Limitations:"
 msgstr "Iframe வரம்புகள்:"
 
-#: templates/admin-page.php:1002 templates/admin-page.php:1085
+#: templates/admin-page.php:1014 templates/admin-page.php:1097
 msgid "Dropdown menus are contained within the widget area"
 msgstr "இருப்புப் பட்டியல்கள் விசை பகுதியில் உள்ளன"
 
-#: templates/admin-page.php:1003
+#: templates/admin-page.php:1015
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "நீண்ட நாணய பட்டியல்கள் விசையின் உள்ளே உருட்டுவதற்கு தேவைப்படும்"
 
-#: templates/admin-page.php:1004
+#: templates/admin-page.php:1016
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "பூட்டிய நாணயக் காட்சிகள் அல்லது பார்வையாளர்-பாணி விசைகளுக்கு சிறந்தது"
 
-#: templates/admin-page.php:1009
+#: templates/admin-page.php:1021
 msgid "Shortcode Examples"
 msgstr "சுருக்கக் குறியீடு எடுத்துக்காட்டுகள்"
 
-#: templates/admin-page.php:1011
+#: templates/admin-page.php:1023
 msgid "Basic:"
 msgstr "அடிப்படை:"
 
-#: templates/admin-page.php:1015
+#: templates/admin-page.php:1027
 msgid "Short alias:"
 msgstr "குறுகிய பெயர்:"
 
-#: templates/admin-page.php:1019
+#: templates/admin-page.php:1031
 msgid "Custom currencies:"
 msgstr "தனிப்பயன் நாணயங்கள்:"
 
-#: templates/admin-page.php:1023
+#: templates/admin-page.php:1035
 msgid "Dark theme:"
 msgstr "கருப்பு தீம்:"
 
-#: templates/admin-page.php:1027
+#: templates/admin-page.php:1039
 msgid "Mini style:"
 msgstr "சிறிய பாணி:"
 
-#: templates/admin-page.php:1031
+#: templates/admin-page.php:1043
 msgid "With chart:"
 msgstr "வரையறை உடன்:"
 
-#: templates/admin-page.php:1041
+#: templates/admin-page.php:1053
 msgid "Embed Code (External Sites)"
 msgstr "Embed குறியீடு (வெளியுறுப்புகள்)"
 
-#: templates/admin-page.php:1044
+#: templates/admin-page.php:1056
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "WordPress அல்லாத வலைத்தளங்களில் (HTML, Shopify, Wix, மற்றும் பிற) இடைநிறுத்துவதற்கான குறியீட்டை கீழே பயன்படுத்தவும்:"
 
-#: templates/admin-page.php:1051
+#: templates/admin-page.php:1063
 msgid "Script (Recommended)"
 msgstr "ஸ்கிரிப்ட் (பரிந்துரை)"
 
-#: templates/admin-page.php:1055
+#: templates/admin-page.php:1067
 msgid "Iframe (Fallback)"
 msgstr "ஐஃப்ரேம் (Fallback)"
 
-#: templates/admin-page.php:1066
+#: templates/admin-page.php:1078
 msgid "Script Embed (Recommended)"
 msgstr "ஸ்கிரிப்ட் Embed (பரிந்துரை)"
 
-#: templates/admin-page.php:1068
+#: templates/admin-page.php:1080
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "சுற்றியுள்ள உள்ளடக்கத்தின் முன்னால் காட்டு மெனுக்களை கொண்ட முழுமையான செயல்பாட்டு விக்ஜெட். தொடர்புடைய நாணயத் தேர்வுக்கு சிறந்தது."
 
-#: templates/admin-page.php:1079
+#: templates/admin-page.php:1091
 msgid "Iframe Embed (Fallback Option)"
 msgstr "ஐஃப்ரேம் Embed (Fallback விருப்பம்)"
 
-#: templates/admin-page.php:1081
+#: templates/admin-page.php:1093
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "உங்கள் வலைத்தளத்துடன் ஸ்கிரிப்ட் எம்பெட் மோதல்கள் ஏற்படுத்தினால் இதைப் பயன்படுத்தவும். தனிமைப்படுத்தப்பட்ட சாண்ட்பாக்ஸில் வேலை செய்கிறது."
 
-#: templates/admin-page.php:1083
+#: templates/admin-page.php:1095
 msgid "Limitations:"
 msgstr "கட்டுப்பாடுகள்:"
 
-#: templates/admin-page.php:1086
+#: templates/admin-page.php:1098
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "நீண்ட நாணய பட்டியல்கள் விக்ஜெட்டின் உள்ளே உருட்ட வேண்டும்"
 
-#: templates/admin-page.php:1087
+#: templates/admin-page.php:1099
 msgid "Best suited for locked currencies or viewer-style widgets"
 msgstr "பூட்டிய நாணயங்கள் அல்லது பார்வையாளர்-பாணி விசைகளுக்கு சிறந்தது"
 
-#: templates/admin-page.php:1106
+#: templates/admin-page.php:1118
 msgid "Gutenberg Block"
 msgstr "குடென்பெர்க் பிளாக்கு"
 
-#: templates/admin-page.php:1109
+#: templates/admin-page.php:1121
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "குடென்பெர்க் பிளாக் எடிட்டரைப் பயன்படுத்தி விக்ஜெட்டை கூடுதல் செய்யலாம்:"
 
-#: templates/admin-page.php:1111
+#: templates/admin-page.php:1123
 msgid "Open the block editor in any post or page"
 msgstr "எந்த பதிவில் அல்லது பக்கத்தில் பிளாக் எடிட்டரை திறக்கவும்"
 
-#: templates/admin-page.php:1112
+#: templates/admin-page.php:1124
 msgid "Click the + button to add a new block"
 msgstr "புதிய பிளாக்கைச் சேர்க்க + பொத்தானை அழுத்தவும்"
 
-#: templates/admin-page.php:1113
+#: templates/admin-page.php:1125
 msgid "Search for \"Currency Converter\""
 msgstr "\"Currency Converter\" என தேடவும்"
 
-#: templates/admin-page.php:1114
+#: templates/admin-page.php:1126
 msgid "Configure the widget in the block settings sidebar"
 msgstr "பிளாக் அமைப்புகளின் பக்கம் விக்ஜெட்டை கட்டமைக்கவும்"
 
-#: templates/admin-page.php:1125
+#: templates/admin-page.php:1137
 msgid "Need Help?"
 msgstr "உங்களுக்கு உதவி தேவை?"
 
-#: templates/admin-page.php:1126
+#: templates/admin-page.php:1138
 msgid "Visit our documentation or contact support for assistance."
 msgstr "உங்கள் ஆதரவைப் பெற அல்லது எங்கள் ஆவணங்களை பார்வையிடவும்."
 
-#: templates/admin-page.php:1128
+#: templates/admin-page.php:1140
 msgid "View Documentation"
 msgstr "ஆவணங்களைப் பார்வையிடவும்"
 
-#: templates/admin-page.php:1141
+#: templates/admin-page.php:1153
 msgid "Live Preview"
 msgstr "உயிர் முன்னோட்டம்"
 
-#: templates/admin-page.php:1192
+#: templates/admin-page.php:1204
 msgid "All Widget Styles — Live Preview"
 msgstr "அனைத்து விசெட் பாணிகள் — நேரடி முன்னோட்டம்"
 
-#: templates/admin-page.php:1196
+#: templates/admin-page.php:1208
 msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
 msgstr "ஒவ்வொரு பாணியும் நேரடி விகிதங்களுடன், உங்கள் உலாவியில் இங்கே புதுப்பிக்கப்படுகிறது. ஒவ்வொரு முன்னோட்டமும் வெவ்வேறு வண்ணத்தைப் பயன்படுத்துகிறது — மேலே Appearance இல் உங்கள் விருப்பத்தைத் தேர்ந்தெடுக்கலாம்."
 
-#: templates/admin-page.php:1259
+#: templates/admin-page.php:1271
 msgid "This text color may be hard to read on this background."
 msgstr "இந்த எழுத்துரு நிறம் இந்த பின்னணியில் படிக்க கடினமாக இருக்கலாம்."
 
-#: templates/admin-page.php:1260
+#: templates/admin-page.php:1272
 msgid "The accent is close to the background, so results use the text color instead."
 msgstr "அச்சு வண்ணம் பின்னணிக்கு அருகில் உள்ளது, எனவே முடிவுகள் எழுத்துரு வண்ணத்தைப் பயன்படுத்தும்."
 
@@ -1006,123 +1019,127 @@ msgstr "பிங்க்"
 msgid "Slate"
 msgstr "சாம்பல்"
 
-#: templates/setup-wizard.php:47
+#: templates/setup-wizard.php:64
 msgid "Set up your currency converter"
 msgstr "உங்கள் கரன்சி மாற்றியை அமைக்கவும்"
 
-#: templates/setup-wizard.php:52
+#: templates/setup-wizard.php:69
 msgid "Set up your converter in three steps"
 msgstr "மூன்று படிகளில் உங்கள் மாற்றியை அமைக்கவும்"
 
-#: templates/setup-wizard.php:54
+#: templates/setup-wizard.php:71
 msgid "Setup progress"
 msgstr "அமைப்பு முன்னேற்றம்"
 
-#: templates/setup-wizard.php:55
+#: templates/setup-wizard.php:72
 msgid "Style"
 msgstr "பாணி"
 
-#: templates/setup-wizard.php:56
+#: templates/setup-wizard.php:73
 msgid "Look"
 msgstr "பார்வை"
 
-#: templates/setup-wizard.php:70
+#: templates/setup-wizard.php:87
 msgid "Pick a style"
 msgstr "ஒரு பாணியைத் தேர்ந்தெடுக்கவும்"
 
-#: templates/setup-wizard.php:71
+#: templates/setup-wizard.php:88
 msgid "You can change this at any time. The live preview shows your choice with real rates."
 msgstr "இதை எப்போது வேண்டுமானாலும் மாற்றலாம். நேரடி முன்னோட்டம் உங்கள் தேர்வை உண்மையான விகிதங்களுடன் காட்டுகிறது."
 
-#: templates/setup-wizard.php:85
+#: templates/setup-wizard.php:102
 msgid "Match it to your site"
 msgstr "உங்கள் தளத்துடன் பொருத்தவும்"
 
-#: templates/setup-wizard.php:90
+#: templates/setup-wizard.php:121
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "பின்னணியைத் தேர்ந்தெடுத்தால் அதற்கேற்றアクセன்டும் தேர்ந்தெடுக்கப்படும். கீழேアクセன்டை மாற்றலாம்."
+
+#: templates/setup-wizard.php:127
 msgid "Follow visitor’s device"
 msgstr "பார்வையாளரின் சாதனத்தைப் பின்பற்றவும்"
 
-#: templates/setup-wizard.php:97
+#: templates/setup-wizard.php:134
 msgid "Accent color"
 msgstr "அச்சு வண்ணம்"
 
-#: templates/setup-wizard.php:99
+#: templates/setup-wizard.php:136
 msgid "The first colors come from your theme."
 msgstr "முதல் வண்ணங்கள் உங்கள் தீமிலிருந்து வருகிறது."
 
-#: templates/setup-wizard.php:117
+#: templates/setup-wizard.php:154
 msgid "Convert from"
 msgstr "இருந்து மாற்றவும்"
 
-#: templates/setup-wizard.php:125
+#: templates/setup-wizard.php:162
 msgid "Convert to"
 msgstr "க்கு மாற்றவும்"
 
-#: templates/setup-wizard.php:133
+#: templates/setup-wizard.php:170
 msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
 msgstr "பார்வையாளர்கள் 170+ நாணயங்களில் எதையும் தேர்ந்தெடுக்கலாம். மேலும் விருப்பங்கள் (மொழி, எண் வடிவம், வரைபட காலம்) அமைப்புகளில் உள்ளது."
 
-#: templates/setup-wizard.php:138
+#: templates/setup-wizard.php:175
 msgid "Where should it appear?"
 msgstr "எங்கு தோன்ற வேண்டும்?"
 
-#: templates/setup-wizard.php:139
+#: templates/setup-wizard.php:176
 msgid "Pick one or more. You can turn these off later on the settings page."
 msgstr "ஒன்று அல்லது அதற்கு மேற்பட்டவற்றைத் தேர்ந்தெடுக்கவும். பின்னர் அமைப்புகளில் இவை அணைக்கலாம்."
 
-#: templates/setup-wizard.php:147
+#: templates/setup-wizard.php:184
 msgid "A small round button in the corner. Visitors tap it to open the converter."
 msgstr "மூலைவில் சிறிய வட்ட பட்டன். பார்வையாளர்கள் அதைத் தட்டினால் மாற்றி திறக்கும்."
 
-#: templates/setup-wizard.php:161
+#: templates/setup-wizard.php:198
 msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
 msgstr "பதிவு உரையின் முடிவில் காட்டப்படும். ஏற்கனவே மாற்றி உள்ள பதிவுகள் தவிர்க்கப்படும்."
 
-#: templates/setup-wizard.php:174
+#: templates/setup-wizard.php:211
 msgid "In a widget area"
 msgstr "ஒரு விசெட் பகுதியில்"
 
-#: templates/setup-wizard.php:175
+#: templates/setup-wizard.php:212
 msgid "Adds it once to the area you choose, such as your sidebar or footer."
 msgstr "நீங்கள் தேர்ந்தெடுத்த பகுதியில் ஒருமுறை சேர்க்கும், உதாரணமாக பக்கம் புறம் அல்லது அடிக்குறிப்பு."
 
-#: templates/setup-wizard.php:179
+#: templates/setup-wizard.php:216
 msgid "Widget area"
 msgstr "விசெட் பகுதி"
 
-#: templates/setup-wizard.php:180
+#: templates/setup-wizard.php:217
 msgid "Don’t add to a widget area"
 msgstr "விசெட் பகுதியில் சேர்க்க வேண்டாம்"
 
-#: templates/setup-wizard.php:190
+#: templates/setup-wizard.php:235
 msgid "On a specific page"
 msgstr "ஒரு குறிப்பிட்ட பக்கத்தில்"
 
-#: templates/setup-wizard.php:191
+#: templates/setup-wizard.php:236
 msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
-msgstr "எடிட்டரில் “Currency Converter” பிளாக்கைச் சேர்க்கவும், அல்லது இந்த குறியீட்டை ஒட்டவும்:"
+msgstr "எடிட்டரில் “பணம் மாற்றி” பிளாக்கைச் சேர்க்கவும், அல்லது இந்த குறியீட்டை ஒட்டவும்:"
 
-#: templates/setup-wizard.php:201
+#: templates/setup-wizard.php:246
 msgid "Skip setup"
 msgstr "அமைப்பைத் தவிர்க்கவும்"
 
-#: templates/setup-wizard.php:203
+#: templates/setup-wizard.php:248
 msgid "Back"
 msgstr "பின்னே"
 
-#: templates/setup-wizard.php:204
+#: templates/setup-wizard.php:249
 msgid "Next"
 msgstr "அடுத்தது"
 
-#: templates/setup-wizard.php:205
+#: templates/setup-wizard.php:250
 msgid "Finish setup"
 msgstr "அமைப்பை முடிக்கவும்"
 
-#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+#: templates/setup-wizard.php:255 templates/setup-wizard.php:256
 msgid "Live preview"
 msgstr "நேரடி முன்னோட்டம்"
 
-#: templates/setup-wizard.php:213
+#: templates/setup-wizard.php:258
 msgid "Widget preview"
 msgstr "விசெட் முன்னோட்டம்"
 

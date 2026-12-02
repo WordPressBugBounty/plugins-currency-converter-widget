@@ -129,6 +129,10 @@
     margin: 10px 0 0;
 }
 
+.cwc-setup-field legend + .cwc-setup-hint {
+    margin: 0 0 12px;
+}
+
 /* Styles */
 .cwc-setup-styles {
     display: grid;
@@ -171,6 +175,27 @@
 .cwc-setup-style-name {
     font-weight: 600;
     font-size: 14px;
+}
+
+.cwc-setup-style-new {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: #dcfce7;
+    color: #166534;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 18px;
+    vertical-align: 1px;
+}
+
+.cwc-setup-float {
+    margin-top: 0;
+}
+
+.cwc-setup-float small {
+    color: #64748b;
 }
 
 .cwc-setup-style-desc {
@@ -260,7 +285,16 @@
     background: var(--swatch);
 }
 
-.cwc-setup-custom-picker {
+.cwc-setup-swatch--bg {
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.2);
+}
+
+.cwc-setup-swatch--bg:has(input:checked) {
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.2), 0 0 0 2px #fff, 0 0 0 4px #1f2937;
+}
+
+.cwc-setup-custom-picker,
+.cwc-setup-bg-picker {
     position: absolute;
     inset: 0;
     width: 100%;

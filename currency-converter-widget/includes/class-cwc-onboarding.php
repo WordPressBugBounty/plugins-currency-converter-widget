@@ -82,6 +82,13 @@ class CWC_Onboarding {
      * Widget areas the setup screen can add the converter to. Block themes
      * have no classic widget areas, so this is empty for them.
      */
+    /**
+     * Block themes have no widget areas: the sidebar and footer are edited in the Site Editor.
+     */
+    public static function needs_site_editor_hint() {
+        return function_exists('wp_is_block_theme') && wp_is_block_theme() && current_user_can('edit_theme_options');
+    }
+
     public static function get_sidebars() {
         global $wp_registered_sidebars;
         if (function_exists('wp_is_block_theme') && wp_is_block_theme()) {
@@ -379,8 +386,7 @@ class CWC_Onboarding {
             $to = 'EUR';
         }
 
-        $options = get_option('cwc_widget_options', []);
-        $options = array_merge($data['defaults'], is_array($options) ? $options : [], [
+        $chosen = [
             'style' => $style,
             'theme' => $theme,
             'accent' => $accent,
@@ -389,7 +395,17 @@ class CWC_Onboarding {
             'size' => '',
             'custom_width' => '',
             'custom_height' => '',
-        ]);
+        ];
+        if (in_array($style, Currency_Wiki_Converter::DESIGN_STYLES, true)) {
+            $bg = isset($_POST['bg']) ? sanitize_hex_color_no_hash(ltrim(sanitize_text_field(wp_unslash($_POST['bg'])), '#')) : '';
+            if ($bg) {
+                $chosen['bg'] = strtolower($bg);
+                $chosen['text_color'] = 'auto';
+            }
+        }
+
+        $options = get_option('cwc_widget_options', []);
+        $options = array_merge($data['defaults'], is_array($options) ? $options : [], $chosen);
         update_option('cwc_widget_options', $options);
 
         update_option('cwc_placement', self::placement_from_request());

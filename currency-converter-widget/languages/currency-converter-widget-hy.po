@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
-"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: assets/js/block-editor.js:435
@@ -79,10 +79,6 @@ msgstr "օրինակ՝ USD,EUR,GBP,JPY,CAD"
 #: assets/js/block-editor.js:876
 msgid "Default Period"
 msgstr "Զանգվածային ժամանակահատված"
-
-#: assets/js/block-editor.js:889
-msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
-msgstr "Երբ ընտրում եք ֆոնը, ավտոմատ ընտրվում է նաև համապատասխան շեշտադրումը։ Կարող եք փոխել շեշտադրումը ներքևում։"
 
 #: assets/js/block-editor.js:911
 msgid "Clear it to pick dark or white text automatically."
@@ -246,171 +242,173 @@ msgstr "Արժույթին:"
 msgid "Advanced Settings"
 msgstr "Գերազանցված կարգավորումներ"
 
-#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+#: includes/class-cwc-onboarding.php:217 templates/admin-page.php:910
+#: templates/setup-wizard.php:274
 msgid "Currency converter"
 msgstr "Արժույթի փոխարկիչ"
 
-#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
-#: templates/admin-page.php:909
+#: includes/class-cwc-onboarding.php:218 includes/class-cwc-onboarding.php:221
+#: templates/admin-page.php:909 templates/setup-wizard.php:273
 msgid "Close currency converter"
 msgstr "Փակել արժույթի փոխարկիչը"
 
-#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+#: includes/class-cwc-onboarding.php:221 templates/admin-page.php:912
+#: templates/setup-wizard.php:276
 msgid "Open currency converter"
 msgstr "Բացել արժույթի փոխարկիչը"
 
-#: includes/class-cwc-onboarding.php:274
+#: includes/class-cwc-onboarding.php:281
 msgid "Copied"
 msgstr "Պատճենված է"
 
-#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
-#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+#: includes/class-cwc-onboarding.php:282 templates/admin-page.php:985
+#: templates/admin-page.php:1109 templates/setup-wizard.php:239
 msgid "Copy"
 msgstr "Պատճենել"
 
-#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
-#: includes/class-cwc-onboarding.php:558
+#: includes/class-cwc-onboarding.php:356 includes/class-cwc-onboarding.php:431
+#: includes/class-cwc-onboarding.php:574
 msgid "You do not have permission to do this."
 msgstr "Դուք իրավունք չունեք դա անել։"
 
-#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+#: includes/class-cwc-onboarding.php:600 includes/class-cwc-onboarding.php:752
 msgid "Your currency converter isn’t on your site yet."
 msgstr "Ձեր արժույթի փոխարկիչը դեռ չի ավելացվել ձեր կայքում։"
 
-#: includes/class-cwc-onboarding.php:585
+#: includes/class-cwc-onboarding.php:601
 msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
 msgstr "Ավելացրեք այն մեկ սեղմումով՝ որպես լողացող կոճակ բոլոր էջերում, բլոգի գրառումների տակ կամ կողային սյունակում։"
 
-#: includes/class-cwc-onboarding.php:587
+#: includes/class-cwc-onboarding.php:603
 msgid "Choose where it appears"
 msgstr "Ընտրեք, թե որտեղ պետք է հայտնվի"
 
-#: includes/class-cwc-onboarding.php:588
+#: includes/class-cwc-onboarding.php:604
 msgid "I’ll add it myself"
 msgstr "Ես ինքս կավելացնեմ"
 
-#: includes/class-cwc-onboarding.php:666
+#: includes/class-cwc-onboarding.php:682
 msgid "You are not allowed to do that."
 msgstr "Դուք թույլտվություն չունեք դա անել։"
 
-#: includes/class-cwc-onboarding.php:686
+#: includes/class-cwc-onboarding.php:702
 msgid "Thanks for using Currency Converter Widget."
 msgstr "Շնորհակալություն Currency Converter Widget-ը օգտագործելու համար։"
 
-#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+#: includes/class-cwc-onboarding.php:703 templates/admin-page.php:189
 msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
 msgstr "Եթե այն օգտակար է եղել ձեր կայքում, WordPress.org-ում կարճ կարծիքը կօգնի մյուս կայքերի սեփականատերերին գտնել այն։ Դա մոտ մեկ րոպե է տևում։"
 
-#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+#: includes/class-cwc-onboarding.php:705 templates/admin-page.php:191
 msgid "Leave a review"
 msgstr "Թողնել կարծիք"
 
-#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: includes/class-cwc-onboarding.php:706 templates/admin-page.php:186
 #: templates/admin-page.php:192
 msgid "Maybe later"
 msgstr "Հետո"
 
-#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+#: includes/class-cwc-onboarding.php:707 templates/admin-page.php:195
 msgid "I already did"
 msgstr "Արդեն արել եմ"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Ask on the support forum"
 msgstr "Հարցնել աջակցության ֆորումում"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Something not working?"
 msgstr "Ինչ-որ բան չի աշխատում՞"
 
-#: includes/class-cwc-onboarding.php:712
+#: includes/class-cwc-onboarding.php:728
 msgid "Your currency converter is live."
 msgstr "Ձեր արժույթի փոխարկիչը ակտիվ է։"
 
-#: includes/class-cwc-onboarding.php:714
+#: includes/class-cwc-onboarding.php:730
 msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
 msgstr "Այն ավելացվել է ձեր ընտրած վիջետային տարածքում։ Տեղափոխելու կամ հեռացնելու համար անցեք Արտաքին տեսք → Վիջետներ։"
 
-#: includes/class-cwc-onboarding.php:717
+#: includes/class-cwc-onboarding.php:733
 msgid "Your settings are saved."
 msgstr "Ձեր կարգավորումները պահպանված են։"
 
-#: includes/class-cwc-onboarding.php:718
+#: includes/class-cwc-onboarding.php:734
 msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
 msgstr "Ավելացրեք Արժույթի փոխարկիչի բլոկը ցանկացած էջում կամ տեղադրեք ներքևում նշված կարճ կոդը։"
 
-#: includes/class-cwc-onboarding.php:722
+#: includes/class-cwc-onboarding.php:738
 msgid "View your site"
 msgstr "Դիտել ձեր կայքը"
 
-#: includes/class-cwc-onboarding.php:737
+#: includes/class-cwc-onboarding.php:753
 msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
 msgstr "Միացրեք լողացող կոճակը կամ ցուցադրեք այն գրառումների տակ «Որտեղ է հայտնվում» բաժնում, կամ ավելացրեք բլոկը ցանկացած էջում։"
 
-#: includes/class-cwc-onboarding.php:739
+#: includes/class-cwc-onboarding.php:755
 msgid "Hide"
 msgstr "Թաքցնել"
 
-#: includes/class-cwc-onboarding.php:750
+#: includes/class-cwc-onboarding.php:766
 msgid "It’s missing a feature I need"
 msgstr "Բացակայում է ինձ անհրաժեշտ ֆունկցիան"
 
-#: includes/class-cwc-onboarding.php:751
+#: includes/class-cwc-onboarding.php:767
 msgid "It doesn’t match my site’s design"
 msgstr "Չի համապատասխանում իմ կայքի դիզայնին"
 
-#: includes/class-cwc-onboarding.php:752
+#: includes/class-cwc-onboarding.php:768
 msgid "I couldn’t work out how to add it to my site"
 msgstr "Չկարողացա հասկանալ, թե ինչպես ավելացնել այն իմ կայքում"
 
-#: includes/class-cwc-onboarding.php:753
+#: includes/class-cwc-onboarding.php:769
 msgid "It didn’t work or showed an error"
 msgstr "Չաշխատեց կամ ցույց տվեց սխալ"
 
-#: includes/class-cwc-onboarding.php:754
+#: includes/class-cwc-onboarding.php:770
 msgid "I wanted to convert my store’s prices, not show a converter"
 msgstr "Ցանկանում էի փոխարկել իմ խանութի գները, ոչ թե ցուցադրել փոխարկիչ"
 
-#: includes/class-cwc-onboarding.php:755
+#: includes/class-cwc-onboarding.php:771
 msgid "I’m only deactivating it for a while"
 msgstr "Պարզապես ժամանակավորապես անջատում եմ այն"
 
-#: includes/class-cwc-onboarding.php:756
+#: includes/class-cwc-onboarding.php:772
 msgid "Something else"
 msgstr "Այլ պատճառ"
 
-#: includes/class-cwc-onboarding.php:772
+#: includes/class-cwc-onboarding.php:788
 msgid "Before you go, what made you deactivate it?"
 msgstr "Մինչ գնաք, ի՞նչն է ստիպել անջատել այն։"
 
-#: includes/class-cwc-onboarding.php:773
+#: includes/class-cwc-onboarding.php:789
 msgid "One click helps us fix what matters. This is optional."
 msgstr "Մեկ սեղմումով կարող եք օգնել մեզ շտկել կարևոր հարցերը։ Սա կամընտիր է։"
 
-#: includes/class-cwc-onboarding.php:774
+#: includes/class-cwc-onboarding.php:790
 msgid "Anything you’d like to add? (optional)"
 msgstr "Կա՞ ինչ-որ բան, որ ցանկանում եք ավելացնել։ (կամընտիր)"
 
-#: includes/class-cwc-onboarding.php:775
+#: includes/class-cwc-onboarding.php:791
 msgid "Which feature, or what should it look like?"
 msgstr "Ո՞ր ֆունկցիան կամ ինչպիսի՞ն պետք է լինի։"
 
-#: includes/class-cwc-onboarding.php:776
+#: includes/class-cwc-onboarding.php:792
 msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
 msgstr "Ուղարկելով՝ ձեր պատասխանը, պլագինի տեղադրման տևողությունը, արդյոք փոխարկիչը ակտիվ էր կայքում, ինչպես նաև ձեր պլագինի, WordPress-ի և կայքի լեզվի տարբերակները փոխանցվում են Currency.Wiki-ին։ Կայքի հասցեն, էլ. փոստը կամ անձնական տվյալներ չեն փոխանցվում։"
 
-#: includes/class-cwc-onboarding.php:777
+#: includes/class-cwc-onboarding.php:793
 msgid "Send and deactivate"
 msgstr "Ուղարկել և անջատել"
 
-#: includes/class-cwc-onboarding.php:778
+#: includes/class-cwc-onboarding.php:794
 msgid "Skip and deactivate"
 msgstr "Բաց թողնել և անջատել"
 
-#: includes/class-cwc-onboarding.php:779
+#: includes/class-cwc-onboarding.php:795
 msgid "Cancel"
 msgstr "Չեղարկել"
 
-#: includes/class-cwc-onboarding.php:780
+#: includes/class-cwc-onboarding.php:796
 msgid "Deactivating…"
 msgstr "Անջատվում է…"
 
@@ -434,7 +432,7 @@ msgstr "Գործառնական կառուցող"
 msgid "Widget Style"
 msgstr "Վիջետի ոճ"
 
-#: templates/admin-page.php:254
+#: templates/admin-page.php:254 templates/setup-wizard.php:93
 msgid "New"
 msgstr "Նոր"
 
@@ -567,11 +565,13 @@ msgstr "Մերևույթ"
 msgid "Theme"
 msgstr "Թեմա"
 
-#: templates/admin-page.php:595 templates/setup-wizard.php:91
+#: templates/admin-page.php:595 templates/setup-wizard.php:39
+#: templates/setup-wizard.php:128
 msgid "Light"
 msgstr "Լուսավոր"
 
-#: templates/admin-page.php:600 templates/setup-wizard.php:92
+#: templates/admin-page.php:600 templates/setup-wizard.php:43
+#: templates/setup-wizard.php:129
 msgid "Dark"
 msgstr "Մութ"
 
@@ -585,7 +585,8 @@ msgstr "Ակցենտի գույն"
 
 #: templates/admin-page.php:627 templates/admin-page.php:630
 #: templates/admin-page.php:631 templates/admin-page.php:637
-#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+#: templates/setup-wizard.php:116 templates/setup-wizard.php:118
+#: templates/setup-wizard.php:145 templates/setup-wizard.php:147
 msgid "Custom color"
 msgstr "Անհատական գույն"
 
@@ -598,11 +599,11 @@ msgid "Pick your site’s colors. Borders, softer text and button text are worke
 msgstr "Ընտրեք ձեր կայքի գույները։ Սահմանագծերը, մեղմ տեքստը և կոճակի տեքստը հաշվարկվում են դրանցից, որպեսզի ամեն ինչ ընթեռնելի մնա։"
 
 #: templates/admin-page.php:661 templates/admin-page.php:663
-#: templates/setup-wizard.php:88
+#: templates/setup-wizard.php:105 templates/setup-wizard.php:125
 msgid "Background"
 msgstr "Ֆոն"
 
-#: templates/admin-page.php:668
+#: templates/admin-page.php:668 templates/setup-wizard.php:107
 msgid "Colors from your theme"
 msgstr "Գույներ ձեր թեմայից"
 
@@ -746,11 +747,11 @@ msgstr "Ժամանակահատված"
 msgid "Save Settings"
 msgstr "Պահպանել կարգավորումները"
 
-#: templates/admin-page.php:866 templates/setup-wizard.php:57
+#: templates/admin-page.php:866 templates/setup-wizard.php:74
 msgid "Where it appears"
 msgstr "Որտեղ է հայտնվում"
 
-#: templates/admin-page.php:877 templates/setup-wizard.php:146
+#: templates/admin-page.php:877 templates/setup-wizard.php:183
 msgid "Floating button on every page"
 msgstr "Լողացող կոճակ յուրաքանչյուր էջում"
 
@@ -758,11 +759,11 @@ msgstr "Լողացող կոճակ յուրաքանչյուր էջում"
 msgid "A round button in the corner that opens the converter. Uses the settings above."
 msgstr "Կլոր կոճակ անկյունում, որը բացում է փոխարկիչը։ Օգտագործում է վերևի կարգավորումները։"
 
-#: templates/admin-page.php:882 templates/setup-wizard.php:151
+#: templates/admin-page.php:882 templates/setup-wizard.php:188
 msgid "Bottom right"
 msgstr "Ստորին աջ"
 
-#: templates/admin-page.php:883 templates/setup-wizard.php:152
+#: templates/admin-page.php:883 templates/setup-wizard.php:189
 msgid "Bottom left"
 msgstr "Ստորին ձախ"
 
@@ -778,11 +779,11 @@ msgstr "Հեռավորություն կողքից"
 msgid "Move it up if it covers a chat button or cookie banner."
 msgstr "Բարձրացրեք, եթե ծածկում է չաթի կոճակը կամ cookie-ի վահանակը։"
 
-#: templates/admin-page.php:917
+#: templates/admin-page.php:917 templates/setup-wizard.php:281
 msgid "Preview of the button on your pages. Click it to try the converter."
 msgstr "Ձեր էջերում կոճակի նախադիտում։ Սեղմեք՝ փոխարկիչը փորձելու համար։"
 
-#: templates/admin-page.php:925 templates/setup-wizard.php:160
+#: templates/admin-page.php:925 templates/setup-wizard.php:197
 msgid "Below every blog post"
 msgstr "Յուրաքանչյուր բլոգային գրառման ներքևում"
 
@@ -790,11 +791,11 @@ msgstr "Յուրաքանչյուր բլոգային գրառման ներքևո�
 msgid "Posts that already include the converter are skipped."
 msgstr "Գրառումները, որոնք արդեն պարունակում են փոխարկիչ, բաց են թողնվում։"
 
-#: templates/admin-page.php:930 templates/setup-wizard.php:165
+#: templates/admin-page.php:930 templates/setup-wizard.php:202
 msgid "Posts only"
 msgstr "Միայն գրառումներ"
 
-#: templates/admin-page.php:931 templates/setup-wizard.php:166
+#: templates/admin-page.php:931 templates/setup-wizard.php:203
 msgid "Posts and pages"
 msgstr "Գրառումներ և էջեր"
 
@@ -810,171 +811,183 @@ msgstr "Ավելացնում է մեկ անգամ։ Հետագայում կար�
 msgid "Choose a widget area"
 msgstr "Ընտրեք վիջետային տարածք"
 
-#: templates/admin-page.php:955
+#: templates/admin-page.php:956 templates/setup-wizard.php:226
+msgid "In a sidebar or footer"
+msgstr "Կողային սյունակում կամ էջատակում"
+
+#: templates/admin-page.php:957 templates/setup-wizard.php:227
+msgid "Your theme builds its sidebar and footer in the Site Editor. Open it, choose the footer or the template that has a sidebar, and add the “Currency Converter” block."
+msgstr "Ձեր թեման կողային սյունակը և էջատակը ձևավորում է Կայքի խմբագրիչում։ Բացեք այն, ընտրեք էջատակը կամ այն շաբլոնը, որտեղ կա կողային սյունակ, և ավելացրեք «Վալյուտայի փոխարկիչ» բլոկը։"
+
+#: templates/admin-page.php:961 templates/setup-wizard.php:229
+msgid "Open the Site Editor"
+msgstr "Բացեք Կայքի խմբագրիչը"
+
+#: templates/admin-page.php:967
 msgid "Save placement"
 msgstr "Պահպանել տեղադրությունը"
 
-#: templates/admin-page.php:956
+#: templates/admin-page.php:968
 msgid "For a single page, use the shortcode or block below."
 msgstr "Միայն մեկ էջի համար օգտագործեք ստորև նշված կարճ կոդը կամ բլոկը։"
 
-#: templates/admin-page.php:965
+#: templates/admin-page.php:977
 msgid "Shortcode"
 msgstr "Կարճ կոդ"
 
-#: templates/admin-page.php:968
+#: templates/admin-page.php:980
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "Պատճենեք այս կարճ կոդը և տեղադրեք այն ցանկացած գրառման, էջի կամ վիջետային տարածքում:"
 
-#: templates/admin-page.php:983
+#: templates/admin-page.php:995
 msgid "Theme Compatibility:"
 msgstr "Թեմայի համատեղելիություն:"
 
-#: templates/admin-page.php:984
+#: templates/admin-page.php:996
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "Որոշ WordPress թեմաներ կարող են հակասել վիջետի սցենարին: Եթե դուք հանդիպում եք ցուցադրման խնդիրների, փորձեք օգտագործել iframe ռեժիմը:"
 
-#: templates/admin-page.php:999
+#: templates/admin-page.php:1011
 msgid "Iframe Limitations:"
 msgstr "Iframe-ի սահմանափակումներ:"
 
-#: templates/admin-page.php:1002 templates/admin-page.php:1085
+#: templates/admin-page.php:1014 templates/admin-page.php:1097
 msgid "Dropdown menus are contained within the widget area"
 msgstr "Նիհար մենյուները գտնվում են վիջետային տարածքում"
 
-#: templates/admin-page.php:1003
+#: templates/admin-page.php:1015
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "Երկար արժույթի ցուցակները կարող են պահանջել սքրոլինգ վիջետի ներսում"
 
-#: templates/admin-page.php:1004
+#: templates/admin-page.php:1016
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "Լավագույնը փակված արժույթների ցուցադրությունների կամ դիտողի ոճի վիջետների համար"
 
-#: templates/admin-page.php:1009
+#: templates/admin-page.php:1021
 msgid "Shortcode Examples"
 msgstr "Կարճ կոդի օրինակներ"
 
-#: templates/admin-page.php:1011
+#: templates/admin-page.php:1023
 msgid "Basic:"
 msgstr "Հիմնական:"
 
-#: templates/admin-page.php:1015
+#: templates/admin-page.php:1027
 msgid "Short alias:"
 msgstr "Կարճ ալիաս:"
 
-#: templates/admin-page.php:1019
+#: templates/admin-page.php:1031
 msgid "Custom currencies:"
 msgstr "Արտաքին արժույթներ:"
 
-#: templates/admin-page.php:1023
+#: templates/admin-page.php:1035
 msgid "Dark theme:"
 msgstr "Մութ թեմա:"
 
-#: templates/admin-page.php:1027
+#: templates/admin-page.php:1039
 msgid "Mini style:"
 msgstr "Մինի ոճ:"
 
-#: templates/admin-page.php:1031
+#: templates/admin-page.php:1043
 msgid "With chart:"
 msgstr "Գծագրով:"
 
-#: templates/admin-page.php:1041
+#: templates/admin-page.php:1053
 msgid "Embed Code (External Sites)"
 msgstr "Ներդրված կոդ (Արտաքին կայքեր)"
 
-#: templates/admin-page.php:1044
+#: templates/admin-page.php:1056
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "Որպեսզի ներդրեք ոչ-WordPress կայքերում (HTML, Shopify, Wix և այլն), օգտագործեք ստորև նշված կոդը:"
 
-#: templates/admin-page.php:1051
+#: templates/admin-page.php:1063
 msgid "Script (Recommended)"
 msgstr "Սցենար (Առաջարկվող)"
 
-#: templates/admin-page.php:1055
+#: templates/admin-page.php:1067
 msgid "Iframe (Fallback)"
 msgstr "Iframe (Fallback)"
 
-#: templates/admin-page.php:1066
+#: templates/admin-page.php:1078
 msgid "Script Embed (Recommended)"
 msgstr "Սցենարի ներդրում (Առաջարկվող)"
 
-#: templates/admin-page.php:1068
+#: templates/admin-page.php:1080
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "Լրիվ գործառույթներով վիջետ, որը ունի բացվող մենյուներ, որոնք ցուցադրվում են շրջապատող բովանդակության առջև: Լավագույնն է ինտերակտիվ արժույթի ընտրության համար:"
 
-#: templates/admin-page.php:1079
+#: templates/admin-page.php:1091
 msgid "Iframe Embed (Fallback Option)"
 msgstr "Iframe ներդրում (Fallback տարբերակ)"
 
-#: templates/admin-page.php:1081
+#: templates/admin-page.php:1093
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "Օգտագործեք սա, եթե սցենարի ներդրումը հակասություններ է առաջացնում ձեր կայքի հետ: Աշխատում է մեկուսացված ավազանում:"
 
-#: templates/admin-page.php:1083
+#: templates/admin-page.php:1095
 msgid "Limitations:"
 msgstr "Սահմանափակումներ:"
 
-#: templates/admin-page.php:1086
+#: templates/admin-page.php:1098
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "Երկար արժույթի ցուցակները պահանջում են սքրոլինգ վիջետի ներսում"
 
-#: templates/admin-page.php:1087
+#: templates/admin-page.php:1099
 msgid "Best suited for locked currencies or viewer-style widgets"
 msgstr "Լավագույնը փակված արժույթների կամ դիտողի ոճի վիջետների համար"
 
-#: templates/admin-page.php:1106
+#: templates/admin-page.php:1118
 msgid "Gutenberg Block"
 msgstr "Gutenberg Բլոկ"
 
-#: templates/admin-page.php:1109
+#: templates/admin-page.php:1121
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "Դուք կարող եք նաև ավելացնել վիջետը օգտագործելով Gutenberg բլոկի խմբագիր:"
 
-#: templates/admin-page.php:1111
+#: templates/admin-page.php:1123
 msgid "Open the block editor in any post or page"
 msgstr "Բացեք բլոկի խմբագիրը ցանկացած գրառման կամ էջի մեջ"
 
-#: templates/admin-page.php:1112
+#: templates/admin-page.php:1124
 msgid "Click the + button to add a new block"
 msgstr "Սեղմեք + կոճակը նոր բլոկ ավելացնելու համար"
 
-#: templates/admin-page.php:1113
+#: templates/admin-page.php:1125
 msgid "Search for \"Currency Converter\""
 msgstr "Որոնեք \"Արժույթի փոխարկիչ\""
 
-#: templates/admin-page.php:1114
+#: templates/admin-page.php:1126
 msgid "Configure the widget in the block settings sidebar"
 msgstr "Կարգավորեք վիջետը բլոկի կարգավորումների կողային վահանակում"
 
-#: templates/admin-page.php:1125
+#: templates/admin-page.php:1137
 msgid "Need Help?"
 msgstr "Պետք է օգնություն?"
 
-#: templates/admin-page.php:1126
+#: templates/admin-page.php:1138
 msgid "Visit our documentation or contact support for assistance."
 msgstr "Այցելեք մեր փաստաթղթերը կամ կապվեք աջակցությանը օգնության համար:"
 
-#: templates/admin-page.php:1128
+#: templates/admin-page.php:1140
 msgid "View Documentation"
 msgstr "Դիտել փաստաթղթերը"
 
-#: templates/admin-page.php:1141
+#: templates/admin-page.php:1153
 msgid "Live Preview"
 msgstr "Կյանքի նախադիտում"
 
-#: templates/admin-page.php:1192
+#: templates/admin-page.php:1204
 msgid "All Widget Styles — Live Preview"
 msgstr "Բոլոր վիջետների ոճերը — Կենդանի նախադիտում"
 
-#: templates/admin-page.php:1196
+#: templates/admin-page.php:1208
 msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
 msgstr "Յուրաքանչյուր ոճ՝ կենդանի փոխարժեքներով, որոնք թարմացվում են հենց ձեր դիտարկչում։ Յուրաքանչյուր նախադիտում ունի տարբեր շեշտակի գույն, որպեսզի տեսնեք, թե ինչպես է ցանկացած գույն նայվում — ընտրեք ձեր գույնը վերևի Արտաքին տեսք բաժնում։"
 
-#: templates/admin-page.php:1259
+#: templates/admin-page.php:1271
 msgid "This text color may be hard to read on this background."
 msgstr "Այս տեքստի գույնը կարող է դժվար ընթեռնելի լինել այս ֆոնի վրա։"
 
-#: templates/admin-page.php:1260
+#: templates/admin-page.php:1272
 msgid "The accent is close to the background, so results use the text color instead."
 msgstr "Շեշտակի գույնը մոտ է ֆոնին, ուստի արդյունքները օգտագործում են տեքստի գույնը։"
 
@@ -1006,123 +1019,127 @@ msgstr "վարդագույն"
 msgid "Slate"
 msgstr "սև"
 
-#: templates/setup-wizard.php:47
+#: templates/setup-wizard.php:64
 msgid "Set up your currency converter"
 msgstr "Կարգավորեք ձեր արժույթի փոխարկիչը"
 
-#: templates/setup-wizard.php:52
+#: templates/setup-wizard.php:69
 msgid "Set up your converter in three steps"
 msgstr "Կարգավորեք փոխարկիչը երեք քայլով"
 
-#: templates/setup-wizard.php:54
+#: templates/setup-wizard.php:71
 msgid "Setup progress"
 msgstr "Կարգավորման առաջընթաց"
 
-#: templates/setup-wizard.php:55
+#: templates/setup-wizard.php:72
 msgid "Style"
 msgstr "Ոճ"
 
-#: templates/setup-wizard.php:56
+#: templates/setup-wizard.php:73
 msgid "Look"
 msgstr "Տեսք"
 
-#: templates/setup-wizard.php:70
+#: templates/setup-wizard.php:87
 msgid "Pick a style"
 msgstr "Ընտրեք ոճ"
 
-#: templates/setup-wizard.php:71
+#: templates/setup-wizard.php:88
 msgid "You can change this at any time. The live preview shows your choice with real rates."
 msgstr "Դուք կարող եք փոխել սա ցանկացած պահի։ Կենդանի նախադիտումը ցույց է տալիս ձեր ընտրությունը իրական փոխարժեքներով։"
 
-#: templates/setup-wizard.php:85
+#: templates/setup-wizard.php:102
 msgid "Match it to your site"
 msgstr "Համապատասխանեցրեք ձեր կայքին"
 
-#: templates/setup-wizard.php:90
+#: templates/setup-wizard.php:121
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "Երբ ընտրում եք ֆոնը, ավտոմատ ընտրվում է նաև համապատասխան շեշտադրումը։ Կարող եք փոխել շեշտադրումը ներքևում։"
+
+#: templates/setup-wizard.php:127
 msgid "Follow visitor’s device"
 msgstr "Հետևել այցելողի սարքին"
 
-#: templates/setup-wizard.php:97
+#: templates/setup-wizard.php:134
 msgid "Accent color"
 msgstr "Շեշտակի գույն"
 
-#: templates/setup-wizard.php:99
+#: templates/setup-wizard.php:136
 msgid "The first colors come from your theme."
 msgstr "Առաջին գույները գալիս են ձեր թեմայից։"
 
-#: templates/setup-wizard.php:117
+#: templates/setup-wizard.php:154
 msgid "Convert from"
 msgstr "Փոխարկել՝"
 
-#: templates/setup-wizard.php:125
+#: templates/setup-wizard.php:162
 msgid "Convert to"
 msgstr "Փոխարկել՝"
 
-#: templates/setup-wizard.php:133
+#: templates/setup-wizard.php:170
 msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
 msgstr "Այցելուները կարող են ընտրել 170+ արժույթներից ցանկացածը։ Ավելի շատ տարբերակներ (լեզու, թվերի ձևաչափ, գրաֆիկի ժամանակահատված) կան կարգավորումների էջում։"
 
-#: templates/setup-wizard.php:138
+#: templates/setup-wizard.php:175
 msgid "Where should it appear?"
 msgstr "Որտե՞ղ պետք է հայտնվի։"
 
-#: templates/setup-wizard.php:139
+#: templates/setup-wizard.php:176
 msgid "Pick one or more. You can turn these off later on the settings page."
 msgstr "Ընտրեք մեկը կամ մի քանիսը։ Կարող եք դրանք անջատել հետո կարգավորումների էջում։"
 
-#: templates/setup-wizard.php:147
+#: templates/setup-wizard.php:184
 msgid "A small round button in the corner. Visitors tap it to open the converter."
 msgstr "Փոքր կլոր կոճակ անկյունում։ Այցելուները սեղմում են՝ փոխարկիչը բացելու համար։"
 
-#: templates/setup-wizard.php:161
+#: templates/setup-wizard.php:198
 msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
 msgstr "Ցուցադրվում է գրառման տեքստի վերջում։ Գրառումները, որոնք արդեն պարունակում են փոխարկիչ, բաց են թողնվում։"
 
-#: templates/setup-wizard.php:174
+#: templates/setup-wizard.php:211
 msgid "In a widget area"
 msgstr "Վիջետային տարածքում"
 
-#: templates/setup-wizard.php:175
+#: templates/setup-wizard.php:212
 msgid "Adds it once to the area you choose, such as your sidebar or footer."
 msgstr "Ավելացնում է մեկ անգամ ձեր ընտրած տարածքում, օրինակ՝ կողային սյունակում կամ էջատակում։"
 
-#: templates/setup-wizard.php:179
+#: templates/setup-wizard.php:216
 msgid "Widget area"
 msgstr "Վիջետային տարածք"
 
-#: templates/setup-wizard.php:180
+#: templates/setup-wizard.php:217
 msgid "Don’t add to a widget area"
 msgstr "Չավելացնել վիջետային տարածքում"
 
-#: templates/setup-wizard.php:190
+#: templates/setup-wizard.php:235
 msgid "On a specific page"
 msgstr "Հատուկ էջում"
 
-#: templates/setup-wizard.php:191
+#: templates/setup-wizard.php:236
 msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
-msgstr "Խմբագրիչում ավելացրեք «Արժույթի փոխարկիչ» բլոկը կամ տեղադրեք այս կարճ կոդը՝"
+msgstr "Խմբագրիչում ավելացրեք «Վալյուտայի փոխարկիչ» բլոկը կամ տեղադրեք այս կարճ կոդը՝"
 
-#: templates/setup-wizard.php:201
+#: templates/setup-wizard.php:246
 msgid "Skip setup"
 msgstr "Բաց թողնել կարգավորումը"
 
-#: templates/setup-wizard.php:203
+#: templates/setup-wizard.php:248
 msgid "Back"
 msgstr "Հետ"
 
-#: templates/setup-wizard.php:204
+#: templates/setup-wizard.php:249
 msgid "Next"
 msgstr "Հաջորդը"
 
-#: templates/setup-wizard.php:205
+#: templates/setup-wizard.php:250
 msgid "Finish setup"
 msgstr "Ավարտել կարգավորումը"
 
-#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+#: templates/setup-wizard.php:255 templates/setup-wizard.php:256
 msgid "Live preview"
 msgstr "Կենդանի նախադիտում"
 
-#: templates/setup-wizard.php:213
+#: templates/setup-wizard.php:258
 msgid "Widget preview"
 msgstr "Վիջետի նախադիտում"
 

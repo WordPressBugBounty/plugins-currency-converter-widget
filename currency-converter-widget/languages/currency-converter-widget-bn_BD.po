@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/currency-converter-widget\n"
-"POT-Creation-Date: 2026-11-30 00:00+0000\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: assets/js/block-editor.js:435
@@ -79,10 +79,6 @@ msgstr "যেমন: USD,EUR,GBP,JPY,CAD"
 #: assets/js/block-editor.js:876
 msgid "Default Period"
 msgstr "ডিফল্ট সময়কাল"
-
-#: assets/js/block-editor.js:889
-msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
-msgstr "একটি ব্যাকগ্রাউন্ড নির্বাচন করলে তার সাথে মানানসই একটি অ্যাকসেন্টও নির্ধারিত হয়। আপনি নিচে থেকে অ্যাকসেন্ট পরিবর্তন করতে পারেন।"
 
 #: assets/js/block-editor.js:911
 msgid "Clear it to pick dark or white text automatically."
@@ -246,171 +242,173 @@ msgstr "কারেন্সিতে:"
 msgid "Advanced Settings"
 msgstr "উন্নত সেটিংস"
 
-#: includes/class-cwc-onboarding.php:210 templates/admin-page.php:910
+#: includes/class-cwc-onboarding.php:217 templates/admin-page.php:910
+#: templates/setup-wizard.php:274
 msgid "Currency converter"
 msgstr "কারেন্সি কনভার্টার"
 
-#: includes/class-cwc-onboarding.php:211 includes/class-cwc-onboarding.php:214
-#: templates/admin-page.php:909
+#: includes/class-cwc-onboarding.php:218 includes/class-cwc-onboarding.php:221
+#: templates/admin-page.php:909 templates/setup-wizard.php:273
 msgid "Close currency converter"
 msgstr "কারেন্সি কনভার্টার বন্ধ করুন"
 
-#: includes/class-cwc-onboarding.php:214 templates/admin-page.php:912
+#: includes/class-cwc-onboarding.php:221 templates/admin-page.php:912
+#: templates/setup-wizard.php:276
 msgid "Open currency converter"
 msgstr "কারেন্সি কনভার্টার খুলুন"
 
-#: includes/class-cwc-onboarding.php:274
+#: includes/class-cwc-onboarding.php:281
 msgid "Copied"
 msgstr "কপি হয়েছে"
 
-#: includes/class-cwc-onboarding.php:275 templates/admin-page.php:973
-#: templates/admin-page.php:1097 templates/setup-wizard.php:194
+#: includes/class-cwc-onboarding.php:282 templates/admin-page.php:985
+#: templates/admin-page.php:1109 templates/setup-wizard.php:239
 msgid "Copy"
 msgstr "কপি"
 
-#: includes/class-cwc-onboarding.php:349 includes/class-cwc-onboarding.php:415
-#: includes/class-cwc-onboarding.php:558
+#: includes/class-cwc-onboarding.php:356 includes/class-cwc-onboarding.php:431
+#: includes/class-cwc-onboarding.php:574
 msgid "You do not have permission to do this."
 msgstr "আপনার এটি করার অনুমতি নেই।"
 
-#: includes/class-cwc-onboarding.php:584 includes/class-cwc-onboarding.php:736
+#: includes/class-cwc-onboarding.php:600 includes/class-cwc-onboarding.php:752
 msgid "Your currency converter isn’t on your site yet."
 msgstr "আপনার কারেন্সি কনভার্টার এখনো সাইটে যুক্ত হয়নি।"
 
-#: includes/class-cwc-onboarding.php:585
+#: includes/class-cwc-onboarding.php:601
 msgid "Add it in one click: a floating button on every page, below your blog posts, or in your sidebar."
 msgstr "এক ক্লিকে যোগ করুন: প্রতিটি পাতায় ভাসমান বোতাম, ব্লগ পোস্টের নিচে, অথবা সাইডবারে।"
 
-#: includes/class-cwc-onboarding.php:587
+#: includes/class-cwc-onboarding.php:603
 msgid "Choose where it appears"
 msgstr "এটি কোথায় প্রদর্শিত হবে নির্বাচন করুন"
 
-#: includes/class-cwc-onboarding.php:588
+#: includes/class-cwc-onboarding.php:604
 msgid "I’ll add it myself"
 msgstr "আমি নিজেই যোগ করব"
 
-#: includes/class-cwc-onboarding.php:666
+#: includes/class-cwc-onboarding.php:682
 msgid "You are not allowed to do that."
 msgstr "আপনার এটি করার অনুমোদন নেই।"
 
-#: includes/class-cwc-onboarding.php:686
+#: includes/class-cwc-onboarding.php:702
 msgid "Thanks for using Currency Converter Widget."
 msgstr "Currency Converter Widget ব্যবহার করার জন্য ধন্যবাদ।"
 
-#: includes/class-cwc-onboarding.php:687 templates/admin-page.php:189
+#: includes/class-cwc-onboarding.php:703 templates/admin-page.php:189
 msgid "If it’s been useful on your site, a short review on WordPress.org helps other site owners find it. It takes about a minute."
 msgstr "আপনার সাইটে এটি উপকারী হলে, WordPress.org-এ একটি সংক্ষিপ্ত রিভিউ অন্য সাইট মালিকদের খুঁজে পেতে সাহায্য করবে। এটি মাত্র এক মিনিট সময় নেয়।"
 
-#: includes/class-cwc-onboarding.php:689 templates/admin-page.php:191
+#: includes/class-cwc-onboarding.php:705 templates/admin-page.php:191
 msgid "Leave a review"
 msgstr "রিভিউ দিন"
 
-#: includes/class-cwc-onboarding.php:690 templates/admin-page.php:186
+#: includes/class-cwc-onboarding.php:706 templates/admin-page.php:186
 #: templates/admin-page.php:192
 msgid "Maybe later"
 msgstr "পরবর্তীতে"
 
-#: includes/class-cwc-onboarding.php:691 templates/admin-page.php:195
+#: includes/class-cwc-onboarding.php:707 templates/admin-page.php:195
 msgid "I already did"
 msgstr "আমি ইতিমধ্যে দিয়েছি"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Ask on the support forum"
 msgstr "সাপোর্ট ফোরামে জিজ্ঞাসা করুন"
 
-#: includes/class-cwc-onboarding.php:692 templates/admin-page.php:197
+#: includes/class-cwc-onboarding.php:708 templates/admin-page.php:197
 msgid "Something not working?"
 msgstr "কিছু কাজ করছে না?"
 
-#: includes/class-cwc-onboarding.php:712
+#: includes/class-cwc-onboarding.php:728
 msgid "Your currency converter is live."
 msgstr "আপনার কারেন্সি কনভার্টার সক্রিয় আছে।"
 
-#: includes/class-cwc-onboarding.php:714
+#: includes/class-cwc-onboarding.php:730
 msgid "It was added to the widget area you chose; move or remove it under Appearance → Widgets."
 msgstr "আপনি যে উইজেট এলাকায় যোগ করেছেন সেখানে এটি যুক্ত হয়েছে; Appearance → Widgets-এ গিয়ে সরান বা স্থানান্তর করুন।"
 
-#: includes/class-cwc-onboarding.php:717
+#: includes/class-cwc-onboarding.php:733
 msgid "Your settings are saved."
 msgstr "আপনার সেটিংস সংরক্ষিত হয়েছে।"
 
-#: includes/class-cwc-onboarding.php:718
+#: includes/class-cwc-onboarding.php:734
 msgid "Add the Currency Converter block to any page, or paste the shortcode shown below."
 msgstr "যেকোনো পাতায় Currency Converter ব্লক যোগ করুন, অথবা নিচের শর্টকোডটি পেস্ট করুন।"
 
-#: includes/class-cwc-onboarding.php:722
+#: includes/class-cwc-onboarding.php:738
 msgid "View your site"
 msgstr "আপনার সাইট দেখুন"
 
-#: includes/class-cwc-onboarding.php:737
+#: includes/class-cwc-onboarding.php:753
 msgid "Turn on a floating button or show it below your posts under “Where it appears” below, or add the block to any page."
 msgstr "“এটি কোথায় প্রদর্শিত হবে” অংশে ভাসমান বোতাম চালু করুন বা পোস্টের নিচে দেখান, অথবা যেকোনো পাতায় ব্লক যোগ করুন।"
 
-#: includes/class-cwc-onboarding.php:739
+#: includes/class-cwc-onboarding.php:755
 msgid "Hide"
 msgstr "লুকান"
 
-#: includes/class-cwc-onboarding.php:750
+#: includes/class-cwc-onboarding.php:766
 msgid "It’s missing a feature I need"
 msgstr "আমি যেটা চাই সেটি নেই"
 
-#: includes/class-cwc-onboarding.php:751
+#: includes/class-cwc-onboarding.php:767
 msgid "It doesn’t match my site’s design"
 msgstr "এটি আমার সাইটের ডিজাইনের সাথে মিলছে না"
 
-#: includes/class-cwc-onboarding.php:752
+#: includes/class-cwc-onboarding.php:768
 msgid "I couldn’t work out how to add it to my site"
 msgstr "আমি কীভাবে সাইটে যোগ করব বুঝতে পারিনি"
 
-#: includes/class-cwc-onboarding.php:753
+#: includes/class-cwc-onboarding.php:769
 msgid "It didn’t work or showed an error"
 msgstr "এটি কাজ করেনি বা কোনো ত্রুটি দেখিয়েছে"
 
-#: includes/class-cwc-onboarding.php:754
+#: includes/class-cwc-onboarding.php:770
 msgid "I wanted to convert my store’s prices, not show a converter"
 msgstr "আমি আমার স্টোরের দামের রূপান্তর করতে চেয়েছিলাম, কনভার্টার দেখাতে নয়"
 
-#: includes/class-cwc-onboarding.php:755
+#: includes/class-cwc-onboarding.php:771
 msgid "I’m only deactivating it for a while"
 msgstr "আমি শুধু কিছু সময়ের জন্য এটি নিষ্ক্রিয় করছি"
 
-#: includes/class-cwc-onboarding.php:756
+#: includes/class-cwc-onboarding.php:772
 msgid "Something else"
 msgstr "অন্যান্য"
 
-#: includes/class-cwc-onboarding.php:772
+#: includes/class-cwc-onboarding.php:788
 msgid "Before you go, what made you deactivate it?"
 msgstr "যাওয়ার আগে, আপনি কেন এটি নিষ্ক্রিয় করলেন?"
 
-#: includes/class-cwc-onboarding.php:773
+#: includes/class-cwc-onboarding.php:789
 msgid "One click helps us fix what matters. This is optional."
 msgstr "এক ক্লিক আমাদের গুরুত্বপূর্ণ সমস্যা সমাধানে সাহায্য করে। এটি ঐচ্ছিক।"
 
-#: includes/class-cwc-onboarding.php:774
+#: includes/class-cwc-onboarding.php:790
 msgid "Anything you’d like to add? (optional)"
 msgstr "আপনার কিছু যোগ করার আছে কি? (ঐচ্ছিক)"
 
-#: includes/class-cwc-onboarding.php:775
+#: includes/class-cwc-onboarding.php:791
 msgid "Which feature, or what should it look like?"
 msgstr "কোন ফিচারটি, বা এটি দেখতে কেমন হওয়া উচিত?"
 
-#: includes/class-cwc-onboarding.php:776
+#: includes/class-cwc-onboarding.php:792
 msgid "Sending shares your answer, how long the plugin was installed, whether the converter was on your site, and your plugin, WordPress and site-language versions with Currency.Wiki. No site address, email or personal details."
 msgstr "পাঠালে Currency.Wiki-র সাথে আপনার উত্তর, প্লাগইন কতদিন ইনস্টল ছিল, কনভার্টার সাইটে ছিল কিনা এবং আপনার প্লাগইন, ওয়ার্ডপ্রেস ও সাইট-ভাষার ভার্সন শেয়ার হবে। কোনো সাইট ঠিকানা, ইমেইল বা ব্যক্তিগত তথ্য নয়।"
 
-#: includes/class-cwc-onboarding.php:777
+#: includes/class-cwc-onboarding.php:793
 msgid "Send and deactivate"
 msgstr "পাঠান এবং নিষ্ক্রিয় করুন"
 
-#: includes/class-cwc-onboarding.php:778
+#: includes/class-cwc-onboarding.php:794
 msgid "Skip and deactivate"
 msgstr "এড়িয়ে যান এবং নিষ্ক্রিয় করুন"
 
-#: includes/class-cwc-onboarding.php:779
+#: includes/class-cwc-onboarding.php:795
 msgid "Cancel"
 msgstr "বাতিল করুন"
 
-#: includes/class-cwc-onboarding.php:780
+#: includes/class-cwc-onboarding.php:796
 msgid "Deactivating…"
 msgstr "নিষ্ক্রিয় করা হচ্ছে…"
 
@@ -434,7 +432,7 @@ msgstr "উন্নত নির্মাতা"
 msgid "Widget Style"
 msgstr "উইজেট স্টাইল"
 
-#: templates/admin-page.php:254
+#: templates/admin-page.php:254 templates/setup-wizard.php:93
 msgid "New"
 msgstr "নতুন"
 
@@ -567,11 +565,13 @@ msgstr "দৃশ্যমানতা"
 msgid "Theme"
 msgstr "থিম"
 
-#: templates/admin-page.php:595 templates/setup-wizard.php:91
+#: templates/admin-page.php:595 templates/setup-wizard.php:39
+#: templates/setup-wizard.php:128
 msgid "Light"
 msgstr "হালকা"
 
-#: templates/admin-page.php:600 templates/setup-wizard.php:92
+#: templates/admin-page.php:600 templates/setup-wizard.php:43
+#: templates/setup-wizard.php:129
 msgid "Dark"
 msgstr "গা dark ়"
 
@@ -585,7 +585,8 @@ msgstr "অ্যাকসেন্ট রঙ"
 
 #: templates/admin-page.php:627 templates/admin-page.php:630
 #: templates/admin-page.php:631 templates/admin-page.php:637
-#: templates/setup-wizard.php:108 templates/setup-wizard.php:110
+#: templates/setup-wizard.php:116 templates/setup-wizard.php:118
+#: templates/setup-wizard.php:145 templates/setup-wizard.php:147
 msgid "Custom color"
 msgstr "কাস্টম রঙ"
 
@@ -598,11 +599,11 @@ msgid "Pick your site’s colors. Borders, softer text and button text are worke
 msgstr "আপনার সাইটের রঙ বেছে নিন। বর্ডার, হালকা টেক্সট ও বোতামের টেক্সট এসব থেকেই নির্ধারিত হয় যাতে সব পড়তে সুবিধা হয়।"
 
 #: templates/admin-page.php:661 templates/admin-page.php:663
-#: templates/setup-wizard.php:88
+#: templates/setup-wizard.php:105 templates/setup-wizard.php:125
 msgid "Background"
 msgstr "ব্যাকগ্রাউন্ড"
 
-#: templates/admin-page.php:668
+#: templates/admin-page.php:668 templates/setup-wizard.php:107
 msgid "Colors from your theme"
 msgstr "আপনার থিমের রঙ"
 
@@ -746,11 +747,11 @@ msgstr "সময়কাল"
 msgid "Save Settings"
 msgstr "সেটিংস সংরক্ষণ করুন"
 
-#: templates/admin-page.php:866 templates/setup-wizard.php:57
+#: templates/admin-page.php:866 templates/setup-wizard.php:74
 msgid "Where it appears"
 msgstr "এটি কোথায় প্রদর্শিত হবে"
 
-#: templates/admin-page.php:877 templates/setup-wizard.php:146
+#: templates/admin-page.php:877 templates/setup-wizard.php:183
 msgid "Floating button on every page"
 msgstr "প্রতিটি পৃষ্ঠায় ভাসমান বোতাম"
 
@@ -758,11 +759,11 @@ msgstr "প্রতিটি পৃষ্ঠায় ভাসমান বো
 msgid "A round button in the corner that opens the converter. Uses the settings above."
 msgstr "কোণায় একটি গোল বোতাম যা কনভার্টার খুলে। উপরের সেটিংস ব্যবহার করে।"
 
-#: templates/admin-page.php:882 templates/setup-wizard.php:151
+#: templates/admin-page.php:882 templates/setup-wizard.php:188
 msgid "Bottom right"
 msgstr "নিচের ডানদিকে"
 
-#: templates/admin-page.php:883 templates/setup-wizard.php:152
+#: templates/admin-page.php:883 templates/setup-wizard.php:189
 msgid "Bottom left"
 msgstr "নিচের বামদিকে"
 
@@ -778,11 +779,11 @@ msgstr "পাশ থেকে দূরত্ব"
 msgid "Move it up if it covers a chat button or cookie banner."
 msgstr "যদি এটি চ্যাট বোতাম বা কুকি ব্যানার ঢেকে দেয়, তাহলে উপরে সরান।"
 
-#: templates/admin-page.php:917
+#: templates/admin-page.php:917 templates/setup-wizard.php:281
 msgid "Preview of the button on your pages. Click it to try the converter."
 msgstr "আপনার পৃষ্ঠাগুলিতে বোতামের প্রিভিউ। কনভার্টার চেষ্টা করতে এটি ক্লিক করুন।"
 
-#: templates/admin-page.php:925 templates/setup-wizard.php:160
+#: templates/admin-page.php:925 templates/setup-wizard.php:197
 msgid "Below every blog post"
 msgstr "প্রতিটি ব্লগ পোস্টের নিচে"
 
@@ -790,11 +791,11 @@ msgstr "প্রতিটি ব্লগ পোস্টের নিচে"
 msgid "Posts that already include the converter are skipped."
 msgstr "যেসব পোস্টে ইতিমধ্যে কনভার্টার আছে, সেগুলো বাদ দেওয়া হবে।"
 
-#: templates/admin-page.php:930 templates/setup-wizard.php:165
+#: templates/admin-page.php:930 templates/setup-wizard.php:202
 msgid "Posts only"
 msgstr "শুধু পোস্ট"
 
-#: templates/admin-page.php:931 templates/setup-wizard.php:166
+#: templates/admin-page.php:931 templates/setup-wizard.php:203
 msgid "Posts and pages"
 msgstr "পোস্ট ও পৃষ্ঠা"
 
@@ -810,171 +811,183 @@ msgstr "এটি একবার যোগ করা হবে। পরে App
 msgid "Choose a widget area"
 msgstr "একটি উইজেট এলাকা নির্বাচন করুন"
 
-#: templates/admin-page.php:955
+#: templates/admin-page.php:956 templates/setup-wizard.php:226
+msgid "In a sidebar or footer"
+msgstr "সাইডবার বা ফুটারে"
+
+#: templates/admin-page.php:957 templates/setup-wizard.php:227
+msgid "Your theme builds its sidebar and footer in the Site Editor. Open it, choose the footer or the template that has a sidebar, and add the “Currency Converter” block."
+msgstr "আপনার থিম সাইট এডিটরে সাইডবার ও ফুটার তৈরি করে। এটি খুলুন, ফুটার বা যেই টেমপ্লেটে সাইডবার আছে সেটি বেছে নিন এবং “মুদ্রা রূপান্তরকারী” ব্লক যোগ করুন।"
+
+#: templates/admin-page.php:961 templates/setup-wizard.php:229
+msgid "Open the Site Editor"
+msgstr "সাইট এডিটর খুলুন"
+
+#: templates/admin-page.php:967
 msgid "Save placement"
 msgstr "অবস্থান সংরক্ষণ করুন"
 
-#: templates/admin-page.php:956
+#: templates/admin-page.php:968
 msgid "For a single page, use the shortcode or block below."
 msgstr "একটি নির্দিষ্ট পৃষ্ঠার জন্য, নিচের শর্টকোড বা ব্লক ব্যবহার করুন।"
 
-#: templates/admin-page.php:965
+#: templates/admin-page.php:977
 msgid "Shortcode"
 msgstr "শর্টকোড"
 
-#: templates/admin-page.php:968
+#: templates/admin-page.php:980
 msgid "Copy this shortcode and paste it into any post, page, or widget area:"
 msgstr "এই শর্টকোডটি কপি করুন এবং যেকোনো পোস্ট, পৃষ্ঠা, বা উইজেট এলাকায় পেস্ট করুন:"
 
-#: templates/admin-page.php:983
+#: templates/admin-page.php:995
 msgid "Theme Compatibility:"
 msgstr "থিম সামঞ্জস্য:"
 
-#: templates/admin-page.php:984
+#: templates/admin-page.php:996
 msgid "Some WordPress themes may conflict with the widget script. If you experience display issues, try using iframe mode:"
 msgstr "কিছু ওয়ার্ডপ্রেস থিম উইজেট স্ক্রিপ্টের সাথে সংঘর্ষ করতে পারে। যদি আপনি প্রদর্শনের সমস্যা অনুভব করেন, তাহলে আইফ্রেম মোড ব্যবহার করার চেষ্টা করুন:"
 
-#: templates/admin-page.php:999
+#: templates/admin-page.php:1011
 msgid "Iframe Limitations:"
 msgstr "আইফ্রেম সীমাবদ্ধতা:"
 
-#: templates/admin-page.php:1002 templates/admin-page.php:1085
+#: templates/admin-page.php:1014 templates/admin-page.php:1097
 msgid "Dropdown menus are contained within the widget area"
 msgstr "ড্রপডাউন মেনুগুলি উইজেট এলাকায় অন্তর্ভুক্ত রয়েছে"
 
-#: templates/admin-page.php:1003
+#: templates/admin-page.php:1015
 msgid "Long currency lists may require scrolling inside the widget"
 msgstr "দীর্ঘ মুদ্রার তালিকা উইজেটের ভিতরে স্ক্রল করার প্রয়োজন হতে পারে"
 
-#: templates/admin-page.php:1004
+#: templates/admin-page.php:1016
 msgid "Best suited for locked currency displays or viewer-style widgets"
 msgstr "লক করা মুদ্রার প্রদর্শন বা দর্শক-শৈলীর উইজেটের জন্য সবচেয়ে উপযুক্ত"
 
-#: templates/admin-page.php:1009
+#: templates/admin-page.php:1021
 msgid "Shortcode Examples"
 msgstr "শর্টকোড উদাহরণ"
 
-#: templates/admin-page.php:1011
+#: templates/admin-page.php:1023
 msgid "Basic:"
 msgstr "মৌলিক:"
 
-#: templates/admin-page.php:1015
+#: templates/admin-page.php:1027
 msgid "Short alias:"
 msgstr "সংক্ষিপ্ত উপনাম:"
 
-#: templates/admin-page.php:1019
+#: templates/admin-page.php:1031
 msgid "Custom currencies:"
 msgstr "কাস্টম মুদ্রা:"
 
-#: templates/admin-page.php:1023
+#: templates/admin-page.php:1035
 msgid "Dark theme:"
 msgstr "গা dark ় থিম:"
 
-#: templates/admin-page.php:1027
+#: templates/admin-page.php:1039
 msgid "Mini style:"
 msgstr "মিনি স্টাইল:"
 
-#: templates/admin-page.php:1031
+#: templates/admin-page.php:1043
 msgid "With chart:"
 msgstr "চার্ট সহ:"
 
-#: templates/admin-page.php:1041
+#: templates/admin-page.php:1053
 msgid "Embed Code (External Sites)"
 msgstr "এম্বেড কোড (বহিরাগত সাইট)"
 
-#: templates/admin-page.php:1044
+#: templates/admin-page.php:1056
 msgid "For embedding on non-WordPress websites (HTML, Shopify, Wix, etc.), use the code below:"
 msgstr "অ-ওয়ার্ডপ্রেস ওয়েবসাইটে এম্বেড করার জন্য (এইচটিএমএল, শপিফাই, উইক্স, ইত্যাদি), নিচের কোডটি ব্যবহার করুন:"
 
-#: templates/admin-page.php:1051
+#: templates/admin-page.php:1063
 msgid "Script (Recommended)"
 msgstr "স্ক্রিপ্ট (সুপারিশকৃত)"
 
-#: templates/admin-page.php:1055
+#: templates/admin-page.php:1067
 msgid "Iframe (Fallback)"
 msgstr "আইফ্রেম (ফলব্যাক)"
 
-#: templates/admin-page.php:1066
+#: templates/admin-page.php:1078
 msgid "Script Embed (Recommended)"
 msgstr "স্ক্রিপ্ট এম্বেড (সুপারিশকৃত)"
 
-#: templates/admin-page.php:1068
+#: templates/admin-page.php:1080
 msgid "Full-featured widget with dropdown menus that display in front of surrounding content. Best for interactive currency selection."
 msgstr "ড্রপডাউন মেনুর সাথে পূর্ণ-ফিচার্ড উইজেট যা চারপাশের কনটেন্টের সামনে প্রদর্শিত হয়। ইন্টারেক্টিভ মুদ্রা নির্বাচন করার জন্য সেরা।"
 
-#: templates/admin-page.php:1079
+#: templates/admin-page.php:1091
 msgid "Iframe Embed (Fallback Option)"
 msgstr "আইফ্রেম এম্বেড (ফলব্যাক অপশন)"
 
-#: templates/admin-page.php:1081
+#: templates/admin-page.php:1093
 msgid "Use this if the script embed causes conflicts with your website. Works in isolated sandbox."
 msgstr "যদি স্ক্রিপ্ট এম্বেড আপনার ওয়েবসাইটের সাথে সংঘর্ষ সৃষ্টি করে তবে এটি ব্যবহার করুন। বিচ্ছিন্ন স্যান্ডবক্সে কাজ করে।"
 
-#: templates/admin-page.php:1083
+#: templates/admin-page.php:1095
 msgid "Limitations:"
 msgstr "সীমাবদ্ধতা:"
 
-#: templates/admin-page.php:1086
+#: templates/admin-page.php:1098
 msgid "Long currency lists require scrolling inside the widget"
 msgstr "দীর্ঘ মুদ্রার তালিকা উইজেটের ভিতরে স্ক্রোলিং প্রয়োজন"
 
-#: templates/admin-page.php:1087
+#: templates/admin-page.php:1099
 msgid "Best suited for locked currencies or viewer-style widgets"
 msgstr "লক করা মুদ্রা বা দর্শক-শৈলীর উইজেটের জন্য সবচেয়ে উপযুক্ত"
 
-#: templates/admin-page.php:1106
+#: templates/admin-page.php:1118
 msgid "Gutenberg Block"
 msgstr "গুটেনবার্গ ব্লক"
 
-#: templates/admin-page.php:1109
+#: templates/admin-page.php:1121
 msgid "You can also add the widget using the Gutenberg block editor:"
 msgstr "আপনি গুটেনবার্গ ব্লক সম্পাদক ব্যবহার করে উইজেটও যোগ করতে পারেন:"
 
-#: templates/admin-page.php:1111
+#: templates/admin-page.php:1123
 msgid "Open the block editor in any post or page"
 msgstr "যেকোন পোস্ট বা পৃষ্ঠায় ব্লক সম্পাদক খুলুন"
 
-#: templates/admin-page.php:1112
+#: templates/admin-page.php:1124
 msgid "Click the + button to add a new block"
 msgstr "নতুন ব্লক যোগ করতে + বোতামে ক্লিক করুন"
 
-#: templates/admin-page.php:1113
+#: templates/admin-page.php:1125
 msgid "Search for \"Currency Converter\""
 msgstr "\"মুদ্রা রূপান্তরকারী\" এর জন্য অনুসন্ধান করুন"
 
-#: templates/admin-page.php:1114
+#: templates/admin-page.php:1126
 msgid "Configure the widget in the block settings sidebar"
 msgstr "ব্লক সেটিংস সাইডবারে উইজেট কনফিগার করুন"
 
-#: templates/admin-page.php:1125
+#: templates/admin-page.php:1137
 msgid "Need Help?"
 msgstr "সহায়তার প্রয়োজন?"
 
-#: templates/admin-page.php:1126
+#: templates/admin-page.php:1138
 msgid "Visit our documentation or contact support for assistance."
 msgstr "সাহায্যের জন্য আমাদের ডকুমেন্টেশন দেখুন বা সমর্থনের সাথে যোগাযোগ করুন।"
 
-#: templates/admin-page.php:1128
+#: templates/admin-page.php:1140
 msgid "View Documentation"
 msgstr "ডকুমেন্টেশন দেখুন"
 
-#: templates/admin-page.php:1141
+#: templates/admin-page.php:1153
 msgid "Live Preview"
 msgstr "লাইভ প্রিভিউ"
 
-#: templates/admin-page.php:1192
+#: templates/admin-page.php:1204
 msgid "All Widget Styles — Live Preview"
 msgstr "সব উইজেট স্টাইল — লাইভ প্রিভিউ"
 
-#: templates/admin-page.php:1196
+#: templates/admin-page.php:1208
 msgid "Every style with live rates, updating right here in your browser. Each preview uses a different accent color so you can see how any color looks — pick your own under Appearance above."
 msgstr "প্রতিটি স্টাইল লাইভ রেটসহ, আপনার ব্রাউজারেই আপডেট হয়। প্রতিটি প্রিভিউতে আলাদা অ্যাকসেন্ট রঙ ব্যবহার করা হয়েছে যাতে আপনি যেকোনো রঙ কেমন দেখায় দেখতে পারেন — উপরে Appearance-এ নিজেরটি বেছে নিন।"
 
-#: templates/admin-page.php:1259
+#: templates/admin-page.php:1271
 msgid "This text color may be hard to read on this background."
 msgstr "এই টেক্সট রঙটি এই ব্যাকগ্রাউন্ডে পড়তে কঠিন হতে পারে।"
 
-#: templates/admin-page.php:1260
+#: templates/admin-page.php:1272
 msgid "The accent is close to the background, so results use the text color instead."
 msgstr "অ্যাকসেন্টটি ব্যাকগ্রাউন্ডের কাছাকাছি, তাই ফলাফলে টেক্সট রঙ ব্যবহার করা হয়েছে।"
 
@@ -1006,123 +1019,127 @@ msgstr "গোলাপী"
 msgid "Slate"
 msgstr "স্লেট"
 
-#: templates/setup-wizard.php:47
+#: templates/setup-wizard.php:64
 msgid "Set up your currency converter"
 msgstr "আপনার মুদ্রা রূপান্তরকারী সেটআপ করুন"
 
-#: templates/setup-wizard.php:52
+#: templates/setup-wizard.php:69
 msgid "Set up your converter in three steps"
 msgstr "তিন ধাপে আপনার কনভার্টার সেটআপ করুন"
 
-#: templates/setup-wizard.php:54
+#: templates/setup-wizard.php:71
 msgid "Setup progress"
 msgstr "সেটআপ অগ্রগতি"
 
-#: templates/setup-wizard.php:55
+#: templates/setup-wizard.php:72
 msgid "Style"
 msgstr "শৈলী"
 
-#: templates/setup-wizard.php:56
+#: templates/setup-wizard.php:73
 msgid "Look"
 msgstr "দেখুন"
 
-#: templates/setup-wizard.php:70
+#: templates/setup-wizard.php:87
 msgid "Pick a style"
 msgstr "একটি স্টাইল বেছে নিন"
 
-#: templates/setup-wizard.php:71
+#: templates/setup-wizard.php:88
 msgid "You can change this at any time. The live preview shows your choice with real rates."
 msgstr "আপনি যেকোনো সময় এটি পরিবর্তন করতে পারেন। লাইভ প্রিভিউতে আপনার পছন্দ বাস্তব রেটসহ দেখানো হয়।"
 
-#: templates/setup-wizard.php:85
+#: templates/setup-wizard.php:102
 msgid "Match it to your site"
 msgstr "আপনার সাইটের সাথে মিলিয়ে নিন"
 
-#: templates/setup-wizard.php:90
+#: templates/setup-wizard.php:121
+msgid "Picking a background also picks an accent that goes with it. You can still change the accent below."
+msgstr "একটি ব্যাকগ্রাউন্ড নির্বাচন করলে তার সাথে মানানসই একটি অ্যাকসেন্টও নির্ধারিত হয়। আপনি নিচে থেকে অ্যাকসেন্ট পরিবর্তন করতে পারেন।"
+
+#: templates/setup-wizard.php:127
 msgid "Follow visitor’s device"
 msgstr "ভিজিটরের ডিভাইস অনুসরণ করুন"
 
-#: templates/setup-wizard.php:97
+#: templates/setup-wizard.php:134
 msgid "Accent color"
 msgstr "অ্যাকসেন্ট রঙ"
 
-#: templates/setup-wizard.php:99
+#: templates/setup-wizard.php:136
 msgid "The first colors come from your theme."
 msgstr "প্রথম কয়েকটি রঙ আপনার থিম থেকে নেওয়া হয়েছে।"
 
-#: templates/setup-wizard.php:117
+#: templates/setup-wizard.php:154
 msgid "Convert from"
 msgstr "থেকে রূপান্তর করুন"
 
-#: templates/setup-wizard.php:125
+#: templates/setup-wizard.php:162
 msgid "Convert to"
 msgstr "যাতে রূপান্তর করুন"
 
-#: templates/setup-wizard.php:133
+#: templates/setup-wizard.php:170
 msgid "Visitors can still pick any of 170+ currencies. More options (language, number format, chart period) are on the settings page."
 msgstr "ভিজিটররা এখনও ১৭০+ মুদ্রার যেকোনোটি বেছে নিতে পারবেন। আরও অপশন (ভাষা, নম্বর ফরম্যাট, চার্ট সময়কাল) সেটিংস পেজে আছে।"
 
-#: templates/setup-wizard.php:138
+#: templates/setup-wizard.php:175
 msgid "Where should it appear?"
 msgstr "এটি কোথায় প্রদর্শিত হবে?"
 
-#: templates/setup-wizard.php:139
+#: templates/setup-wizard.php:176
 msgid "Pick one or more. You can turn these off later on the settings page."
 msgstr "এক বা একাধিক বেছে নিন। পরে সেটিংস পেজে এগুলো বন্ধ করতে পারবেন।"
 
-#: templates/setup-wizard.php:147
+#: templates/setup-wizard.php:184
 msgid "A small round button in the corner. Visitors tap it to open the converter."
 msgstr "কোণায় ছোট গোল বোতাম। ভিজিটররা এটি ট্যাপ করে কনভার্টার খুলেন।"
 
-#: templates/setup-wizard.php:161
+#: templates/setup-wizard.php:198
 msgid "Shown at the end of the post text. Posts that already include the converter are skipped."
 msgstr "পোস্ট টেক্সটের শেষে দেখানো হয়। যেসব পোস্টে ইতিমধ্যে কনভার্টার আছে, সেগুলো বাদ দেওয়া হবে।"
 
-#: templates/setup-wizard.php:174
+#: templates/setup-wizard.php:211
 msgid "In a widget area"
 msgstr "একটি উইজেট এলাকায়"
 
-#: templates/setup-wizard.php:175
+#: templates/setup-wizard.php:212
 msgid "Adds it once to the area you choose, such as your sidebar or footer."
 msgstr "আপনি যে এলাকাটি বাছাই করবেন, যেমন সাইডবার বা ফুটার, সেখানে একবার যোগ করা হবে।"
 
-#: templates/setup-wizard.php:179
+#: templates/setup-wizard.php:216
 msgid "Widget area"
 msgstr "উইজেট এলাকা"
 
-#: templates/setup-wizard.php:180
+#: templates/setup-wizard.php:217
 msgid "Don’t add to a widget area"
 msgstr "উইজেট এলাকায় যোগ করবেন না"
 
-#: templates/setup-wizard.php:190
+#: templates/setup-wizard.php:235
 msgid "On a specific page"
 msgstr "নির্দিষ্ট একটি পৃষ্ঠায়"
 
-#: templates/setup-wizard.php:191
+#: templates/setup-wizard.php:236
 msgid "In the editor, add the “Currency Converter” block, or paste this shortcode:"
-msgstr "এডিটরে “Currency Converter” ব্লক যোগ করুন, অথবা এই শর্টকোডটি পেস্ট করুন:"
+msgstr "এডিটরে “মুদ্রা রূপান্তরকারী” ব্লক যোগ করুন, অথবা এই শর্টকোডটি পেস্ট করুন:"
 
-#: templates/setup-wizard.php:201
+#: templates/setup-wizard.php:246
 msgid "Skip setup"
 msgstr "সেটআপ এড়িয়ে যান"
 
-#: templates/setup-wizard.php:203
+#: templates/setup-wizard.php:248
 msgid "Back"
 msgstr "পেছনে"
 
-#: templates/setup-wizard.php:204
+#: templates/setup-wizard.php:249
 msgid "Next"
 msgstr "পরবর্তী"
 
-#: templates/setup-wizard.php:205
+#: templates/setup-wizard.php:250
 msgid "Finish setup"
 msgstr "সেটআপ শেষ করুন"
 
-#: templates/setup-wizard.php:210 templates/setup-wizard.php:211
+#: templates/setup-wizard.php:255 templates/setup-wizard.php:256
 msgid "Live preview"
 msgstr "লাইভ প্রিভিউ"
 
-#: templates/setup-wizard.php:213
+#: templates/setup-wizard.php:258
 msgid "Widget preview"
 msgstr "উইজেট প্রিভিউ"
 
